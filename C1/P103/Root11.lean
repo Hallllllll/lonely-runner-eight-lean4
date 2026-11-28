@@ -1,0 +1,13 @@
+-- SPDX-License-Identifier: Apache-2.0
+import C1.P103.CubeData
+import C1.Tree
+namespace LonelyRunner.Seven.Fast.P103
+open CoverTree
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 1000000
+theorem branch46 : cover 103 mask (layers 103 mask 3 103) 5 [1,3,5,6,7,8,9,10,11,12,13,14,15,16,18,20,22,24,26,27,28,29,30,31,32,33,34,35,36,37,39,41,43,45,46,47,48,49,50,51] [46] 39402607432505640224279578156821434274431270015322725905544938773440687869568529208552283042535425101116178719309824=true := by
+  apply top_sound (n:=2) neg_ok neg3_ok (dom_of_all (by decide +kernel))
+  decide +kernel
+
+end LonelyRunner.Seven.Fast.P103

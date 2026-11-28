@@ -1,0 +1,9 @@
+Eight.lean:8:59: error: Application type mismatch: The argument
+  v
+has type
+  Fin 7 → ℕ
+but is expected to have type
+  Fin 7 → ℕ+
+in the application
+  holds_seven_iff_positive.mp seven_grid_campaign_complete v
+'LonelyRunner.eight_unconditional' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

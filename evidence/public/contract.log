@@ -1,0 +1,3 @@
+LonelyRunner.eight_unconditional (v : Fin 7 → ℕ+) : ∃ t, ∀ (i : Fin 7), 1 / 8 ≤ Gap (t * ↑↑(v i))
+LonelyRunner.holds_seven_iff_positive : Holds 7 ↔ ∀ (v : Fin 7 → ℕ+), ∃ t, ∀ (i : Fin 7), 1 / 8 ≤ Gap (t * ↑↑(v i))
+LonelyRunner.eight_strict_gap_impossible {d : ℝ} (hd : 1 / 8 < d) : ¬∃ t, ∀ (i : Fin 7), d ≤ Gap (t * ↑(↑i + 1))

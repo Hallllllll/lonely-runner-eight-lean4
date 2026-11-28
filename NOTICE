@@ -1,0 +1,16 @@
+Licenses and notices
+
+This repository includes separately licensed source components. Retain
+the original copyright and license notices when redistributing them.
+
+* Conjectures sources: MIT. See LICENSE-Conjectures.
+* Research07 sources: Apache License 2.0. See LICENSE-Research07 and
+  research07-upstream.tsv.
+* Seven-speed Lean sources and certificates: Apache License 2.0.
+  See LICENSE-seven and the SPDX notices in the source.
+
+This index accompanies the original license texts and notices. See the
+source headers for file-specific attribution.
+
+The official Prove2Me definitions mirror is kept as supplied. See the
+official page linked in README.md for upstream provenance.

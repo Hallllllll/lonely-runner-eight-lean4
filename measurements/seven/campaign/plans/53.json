@@ -1,0 +1,169 @@
+{
+ "p": 53,
+ "modules": [
+  {
+   "name": "Campaign.P53.Data",
+   "deps": [
+    "PortableChunks"
+   ],
+   "sha256": "46bbeeed9fba300e1ffc245bddf591abac16512e6c4f6113d81ba14bc718c564"
+  },
+  {
+   "name": "Campaign.P53.Row000",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "9c8374a9f520cbd86c556ea7f96ae89200f1c1cd6977a12f6cae947ab2dd5bee"
+  },
+  {
+   "name": "Campaign.P53.Row001",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "e3990f8f55c9ee2a6a16eebb4980524df74ca4592888f11b478a6a4644a35564"
+  },
+  {
+   "name": "Campaign.P53.Row002",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "9fda8506c896c8786d3b298a34694f00aa29ad1b9ee2150f090db410cacfe230"
+  },
+  {
+   "name": "Campaign.P53.Row003",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "96f24eaa3f0013dc1dbe47881bdc1e7aa3ab4d69e3be5824e7ff5fdc3e3419df"
+  },
+  {
+   "name": "Campaign.P53.Row004",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "37920dc83a848d8ffb44c07888c38a93c0199638bae80d9686b110118cb49b8c"
+  },
+  {
+   "name": "Campaign.P53.Row005",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "7d3abe7cfca647b412f00fca35be4f82cd140bd85baeece34ffd6bdb1f205712"
+  },
+  {
+   "name": "Campaign.P53.Row006",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "3397728b61ebca7d95a2eca8def2e2a7a4850d26ad78ccdb714fca61fa7de01b"
+  },
+  {
+   "name": "Campaign.P53.Row007",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "17c4bebee841263bf4f5c3bbca02ca0031575d0ff50e5c4b5cdc112e747d24ac"
+  },
+  {
+   "name": "Campaign.P53.Row008",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "578f50164e5f4051bd54d553524268647e18f3a7ee876d4cdfac9f7537b55279"
+  },
+  {
+   "name": "Campaign.P53.Row009",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "beb4bf8ec27321baefb480688eee4f674f3e18a1fe8b3a880b989531503069b5"
+  },
+  {
+   "name": "Campaign.P53.Row010",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "c299a3ed864c116fc1d052a9801f803c55e62148018cf4a4368c08ae4eeaea12"
+  },
+  {
+   "name": "Campaign.P53.Row011",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "02a67a748d96d262bc5619f4e386c72d7ae76a9543b92565cb0bd49245704707"
+  },
+  {
+   "name": "Campaign.P53.Row012",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "670fb802c3e002d4aba00a529ba0bae031475bee0f04e341cdb387c9cac76472"
+  },
+  {
+   "name": "Campaign.P53.Row013",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "de80b443c428c9333e4567a6524ecec6c28c44f7eb5923c870fd3b2f2ccf647f"
+  },
+  {
+   "name": "Campaign.P53.Rows",
+   "deps": [
+    "Campaign.P53.Row000",
+    "Campaign.P53.Row001",
+    "Campaign.P53.Row002",
+    "Campaign.P53.Row003",
+    "Campaign.P53.Row004",
+    "Campaign.P53.Row005",
+    "Campaign.P53.Row006",
+    "Campaign.P53.Row007",
+    "Campaign.P53.Row008",
+    "Campaign.P53.Row009",
+    "Campaign.P53.Row010",
+    "Campaign.P53.Row011",
+    "Campaign.P53.Row012",
+    "Campaign.P53.Row013"
+   ],
+   "sha256": "404160cbd9774788f60fcccd1fd35a81f2dc0303fd73c87843c7e1e74daba745"
+  },
+  {
+   "name": "Campaign.P53.Leaf0016",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "7265622af822a023ca22f09f9a7e38c366da2fe479cbc4dbfe89f9d9906e644a"
+  },
+  {
+   "name": "Campaign.P53.Leaf0017",
+   "deps": [
+    "Campaign.P53.Data"
+   ],
+   "sha256": "177f8bb576922de4defb8436c10637cedc8cd2a4a94d21ddebf332412c345e49"
+  },
+  {
+   "name": "Campaign.P53.Join0018",
+   "deps": [
+    "Campaign.P53.Data",
+    "Campaign.P53.Leaf0017",
+    "Campaign.P53.Leaf0016"
+   ],
+   "sha256": "403ec30a0de57f4c9f337f71ce13bf37499146c44f43a0595c620aafd7984f03"
+  },
+  {
+   "name": "Campaign.P53.Seal",
+   "deps": [
+    "Campaign.P53.Rows",
+    "Campaign.P53.Join0018",
+    "Campaign.P47.Seal"
+   ],
+   "sha256": "b5b8d117660e1b2fa2e1086749b7fb702bc504b194221c93619331426b510063"
+  }
+ ],
+ "seal": "Campaign.P53.Seal",
+ "row_width": 32,
+ "row_blocks": 14,
+ "frontier": 6,
+ "joins": 1,
+ "max_depth": 1,
+ "peak_leaf_model_s": 19.80522
+}

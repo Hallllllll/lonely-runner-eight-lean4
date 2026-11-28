@@ -1,0 +1,1 @@
+'LonelyRunnerConjecture.rosenfeld_eight_runners' depends on axioms: [propext, Classical.choice, Quot.sound]

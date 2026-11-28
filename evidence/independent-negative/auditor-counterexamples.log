@@ -1,0 +1,7 @@
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'EightAudit.positive_interface_iff_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightAudit.declared_threshold_seven_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightAudit.declared_natural_speeds_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightAudit.threshold_seven_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightAudit.threshold_eight_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightAudit.zero_speed_false' depends on axioms: [propext, Classical.choice, Quot.sound]

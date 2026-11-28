@@ -1,0 +1,5 @@
+module	stage	wall	user_s	system_s	peak_KiB	exit
+Definitions.Def_LonelyRunnerConjecture_Defs	build	0:02.70	1.63	1.08	6760024	0
+Definitions.Def_LonelyRunnerConjecture_Defs	replay	0:06.79	1.42	5.35	6301696	0
+Prove2MeBridge	build	0:02.95	1.89	1.08	6913420	0
+Prove2MeBridge	replay	0:06.85	1.44	5.39	6436780	0

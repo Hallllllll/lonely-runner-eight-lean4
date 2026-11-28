@@ -1,0 +1,7 @@
+.lake/
+/replay-local/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tar.gz
+*.zip

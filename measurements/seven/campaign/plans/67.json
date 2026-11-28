@@ -1,0 +1,209 @@
+{
+ "p": 67,
+ "modules": [
+  {
+   "name": "Campaign.P67.Data",
+   "deps": [
+    "PortableChunks"
+   ],
+   "sha256": "8175c417a5aad266652b5919312367b87209539c999917bb03fa602872681611"
+  },
+  {
+   "name": "Campaign.P67.Row000",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "9120d1687ff6e9aac0d2a7af6fdb00cb5c80450f24aba99450e6c12c07c34163"
+  },
+  {
+   "name": "Campaign.P67.Row001",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "bb40536b60879dd843226d60bdb5b46d53ddb1b545ac67b74e207073ab91ad0d"
+  },
+  {
+   "name": "Campaign.P67.Row002",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "4f13bb358f625d31772be0afb855dcd473f18c5d875a12170da4ae6329c94ab4"
+  },
+  {
+   "name": "Campaign.P67.Row003",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "be9417a797eda2e605b3813228553252377d39bc75a3364a45d9d9b1758c65ed"
+  },
+  {
+   "name": "Campaign.P67.Row004",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "9bcf1675777ebca9f532bafeb8bb1130685f9147015d74a15d22069974c546f7"
+  },
+  {
+   "name": "Campaign.P67.Row005",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "273f0d5c0e62032168a922c480bf96b811a9ecaa47ffd3744486215d8630173d"
+  },
+  {
+   "name": "Campaign.P67.Row006",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "8834e3c70a250fae0b9a3eca806a5de8fbc5a667bd72a63255ece00bfb22a0ab"
+  },
+  {
+   "name": "Campaign.P67.Row007",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "333dc886d0e8bc9e0a42e353fe09a60984aa7af96079a22b25d64c68db3c3e32"
+  },
+  {
+   "name": "Campaign.P67.Row008",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "7e388fe1faaf6c15758b769b2fe989770d0cee8a12049ab5ca3dd6ed9401d2ea"
+  },
+  {
+   "name": "Campaign.P67.Row009",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "df08008dc3e7e428d4797e2c83098d3910c0ac00ba32f9ccde695024154b5d53"
+  },
+  {
+   "name": "Campaign.P67.Row010",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "022e755a664380de626a9f46e35f3cf283b992100bc05abfa705d5a40fd29976"
+  },
+  {
+   "name": "Campaign.P67.Row011",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "ac071248b817aaa2394a522db6527705d677db73166c046470a08a98167fcd1c"
+  },
+  {
+   "name": "Campaign.P67.Row012",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "07529487e0a8791d14261005e201d53c9e4b8c02975b0f57c1bc7c4acea7a39d"
+  },
+  {
+   "name": "Campaign.P67.Row013",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "f26e8b7ce4b3b19bb1ef04007eb9131279f98f0451499dfa57533690bbc77085"
+  },
+  {
+   "name": "Campaign.P67.Row014",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "05a7a33aae8cb11124c431ba252c47098d2aa8f933e82962b9099c10fe8b072e"
+  },
+  {
+   "name": "Campaign.P67.Row015",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "603cbe66481af813b1e4df70e1753154e6a2d9fc089f7c7c0197fbe8e8d0cc94"
+  },
+  {
+   "name": "Campaign.P67.Row016",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "24bd4ef4fdef3b2455805f883514ea9c71e171cc42196e69d73449bed7c1e4f3"
+  },
+  {
+   "name": "Campaign.P67.Rows",
+   "deps": [
+    "Campaign.P67.Row000",
+    "Campaign.P67.Row001",
+    "Campaign.P67.Row002",
+    "Campaign.P67.Row003",
+    "Campaign.P67.Row004",
+    "Campaign.P67.Row005",
+    "Campaign.P67.Row006",
+    "Campaign.P67.Row007",
+    "Campaign.P67.Row008",
+    "Campaign.P67.Row009",
+    "Campaign.P67.Row010",
+    "Campaign.P67.Row011",
+    "Campaign.P67.Row012",
+    "Campaign.P67.Row013",
+    "Campaign.P67.Row014",
+    "Campaign.P67.Row015",
+    "Campaign.P67.Row016"
+   ],
+   "sha256": "586495e6c646e1fa63df332edc33c2382879d83003c953074f0cf9a61730d3dd"
+  },
+  {
+   "name": "Campaign.P67.Leaf0019",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "08cc7c1fb0ceda8c067aed0234aa8a6c53df5d401a7b39abefdcf4c9494e78b0"
+  },
+  {
+   "name": "Campaign.P67.Leaf0020",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "f7de021aa9aba5ab97313a9616f366e3332a5709c225e1eed656398d3c575da9"
+  },
+  {
+   "name": "Campaign.P67.Leaf0021",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "a10b28e7344af212a714d367f2532fc09cc315e3a2fa8d010216040a284e4353"
+  },
+  {
+   "name": "Campaign.P67.Leaf0022",
+   "deps": [
+    "Campaign.P67.Data"
+   ],
+   "sha256": "fdf235ba9177041de17dbbe404d4a4bd42903e81e6b7e07fc959f012cc0a0887"
+  },
+  {
+   "name": "Campaign.P67.Join0023",
+   "deps": [
+    "Campaign.P67.Data",
+    "Campaign.P67.Leaf0022",
+    "Campaign.P67.Leaf0021",
+    "Campaign.P67.Leaf0020",
+    "Campaign.P67.Leaf0019"
+   ],
+   "sha256": "0517ea70c4ee3738fb0c061d5ae805db3d645a65e41aff7cc788e2e2f7d13476"
+  },
+  {
+   "name": "Campaign.P67.Seal",
+   "deps": [
+    "Campaign.P67.Rows",
+    "Campaign.P67.Join0023",
+    "Campaign.P61.Seal"
+   ],
+   "sha256": "a26e513e6fcf16e4215cf16ac87401a22b1e175ba788143a993a4520580950ad"
+  }
+ ],
+ "seal": "Campaign.P67.Seal",
+ "row_width": 32,
+ "row_blocks": 17,
+ "frontier": 8,
+ "joins": 1,
+ "max_depth": 1,
+ "peak_leaf_model_s": 40.96766
+}

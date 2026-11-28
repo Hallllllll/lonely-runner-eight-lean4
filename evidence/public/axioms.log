@@ -1,0 +1,5 @@
+'LonelyRunner.eight_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunner.holds_seven_iff_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunner.eight_strict_gap_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunner.seven_grid_campaign_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunner.Seven.Auxiliary.prefix127_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

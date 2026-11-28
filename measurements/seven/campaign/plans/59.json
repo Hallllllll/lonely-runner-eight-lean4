@@ -1,0 +1,177 @@
+{
+ "p": 59,
+ "modules": [
+  {
+   "name": "Campaign.P59.Data",
+   "deps": [
+    "PortableChunks"
+   ],
+   "sha256": "d21c0a27bf4126308a2c22aaeaa02f5bac2d53b90539b1242910d2999a13e639"
+  },
+  {
+   "name": "Campaign.P59.Row000",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "6e67dc8af52bd21230e497d79bc118d107bbaede1980d09e11bb676385a8a51a"
+  },
+  {
+   "name": "Campaign.P59.Row001",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "215ad4852ece430002789a730d19b0a0b8c714b4c99430ff176ad6ea158c7a06"
+  },
+  {
+   "name": "Campaign.P59.Row002",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "21ca6500bd3a3300f2c9d9ad5a3c03fcd1974de01b302e5b4e37c4c05db3529b"
+  },
+  {
+   "name": "Campaign.P59.Row003",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "4fc033722635f1eabc0311f68e2b9da8f9b4dd9a3027d698268ff14ce978190a"
+  },
+  {
+   "name": "Campaign.P59.Row004",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "cae66e292d9dc6a3004799cb43de8bd639b9482cd4191f0ebb629e6cf92701a6"
+  },
+  {
+   "name": "Campaign.P59.Row005",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "2c4eac246d6587b855c4fe87d3a7c52959c4fec519146563108dde6dc86ab844"
+  },
+  {
+   "name": "Campaign.P59.Row006",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "93f73831a5c4e443f86f490f21b405060a2b5910cee55938c272fe06cd3af37e"
+  },
+  {
+   "name": "Campaign.P59.Row007",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "8f4f9022962f3be8e1ec1141d306f3399a38857a7aaac4968556766c7396a62c"
+  },
+  {
+   "name": "Campaign.P59.Row008",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "f005c8b9c4a00c350d5be77570d22eb9f35e8096a065a21450d9959c145c43a7"
+  },
+  {
+   "name": "Campaign.P59.Row009",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "c7ba577f6d4780b28992ad8ffda9b90e7d77d2f655f09bc6525456e748f392cd"
+  },
+  {
+   "name": "Campaign.P59.Row010",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "9b7d794cf15388299b456a081e523a9a8457e501a14ddc5780b98daab7a6b8e0"
+  },
+  {
+   "name": "Campaign.P59.Row011",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "12c8350aac2b1d637338cf89fef325a71fbc014d522c029df4785bdca39ba974"
+  },
+  {
+   "name": "Campaign.P59.Row012",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "5cd10811e9a6309b29a6e9c2f7189f6592b4523ef09c141255f0e7fdb233bcc9"
+  },
+  {
+   "name": "Campaign.P59.Row013",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "e9cef3b9d1b93032ea66653705d61c7d0dda59423a620da97f7d7d9222ea6c07"
+  },
+  {
+   "name": "Campaign.P59.Row014",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "1946b791ed937ed34a8328c5fad05df2417b60952dd660d993f0e55339910595"
+  },
+  {
+   "name": "Campaign.P59.Rows",
+   "deps": [
+    "Campaign.P59.Row000",
+    "Campaign.P59.Row001",
+    "Campaign.P59.Row002",
+    "Campaign.P59.Row003",
+    "Campaign.P59.Row004",
+    "Campaign.P59.Row005",
+    "Campaign.P59.Row006",
+    "Campaign.P59.Row007",
+    "Campaign.P59.Row008",
+    "Campaign.P59.Row009",
+    "Campaign.P59.Row010",
+    "Campaign.P59.Row011",
+    "Campaign.P59.Row012",
+    "Campaign.P59.Row013",
+    "Campaign.P59.Row014"
+   ],
+   "sha256": "7b09c02bfd5017568565bcd084997a562de12a7ec4d608bcfdfa5617fd19dcd4"
+  },
+  {
+   "name": "Campaign.P59.Leaf0017",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "9ae6db26660260dba8bf0fb5b44acd55435c0d6e49c776177c1ed65261141886"
+  },
+  {
+   "name": "Campaign.P59.Leaf0018",
+   "deps": [
+    "Campaign.P59.Data"
+   ],
+   "sha256": "dbfdb74e58d6d495aaf1286286525d36e91de45b66782d43ab512ce1b393784d"
+  },
+  {
+   "name": "Campaign.P59.Join0019",
+   "deps": [
+    "Campaign.P59.Data",
+    "Campaign.P59.Leaf0018",
+    "Campaign.P59.Leaf0017"
+   ],
+   "sha256": "4018cbf38e1072c0a88fc7826f72fafa1d4d4915429c4f8ac29a94404e9c159f"
+  },
+  {
+   "name": "Campaign.P59.Seal",
+   "deps": [
+    "Campaign.P59.Rows",
+    "Campaign.P59.Join0019",
+    "Campaign.P53.Seal"
+   ],
+   "sha256": "e8d12d679ac9e736416e178e6c92192f73f233e636b6b75bb2e97cd46c615027"
+  }
+ ],
+ "seal": "Campaign.P59.Seal",
+ "row_width": 32,
+ "row_blocks": 15,
+ "frontier": 7,
+ "joins": 1,
+ "max_depth": 1,
+ "peak_leaf_model_s": 22.71544
+}

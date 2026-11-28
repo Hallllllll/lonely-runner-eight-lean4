@@ -1,0 +1,19 @@
+-- SPDX-License-Identifier: Apache-2.0
+import Campaign.P73.Data
+
+namespace LonelyRunner.Seven.Production.P73
+open CoverTree
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 2048
+
+theorem node25 : cover 73 mask (layers 73 mask 3 73) 5 [1,3,5,7,8,9,10,11,12,13,14,15,16,17,18,20,22,24,25,26,27,28,29,30,31,32,33,34,35,36] [25] 7618193589181202777353968163841203478593702746267064149333555767733139619004350464 = true := by
+  decide
+
+theorem node27 : cover 73 mask (layers 73 mask 3 73) 5 [1,3,5,7,8,9,10,11,12,13,14,15,16,17,18,20,22,24,26,27,28,29,30,31,32,33,34,35,36] [27] 7618309379510494775529167855778844199333114379177797012958575496772146879833112576 = true := by
+  decide
+
+theorem node29 : cover 73 mask (layers 73 mask 3 73) 5 [1,3,5,7,8,9,10,11,12,13,14,15,16,17,18,20,22,24,26,28,29,30,31,32,33,34,35,36] [29] 7588666604665741829499133022674095029826262144850695795406568138636907474629754880 = true := by
+  decide
+
+end LonelyRunner.Seven.Production.P73
