@@ -1,4 +1,6 @@
-# V1.1 independent audit
+# V1.1 internal adversarial audit
+
+The project assigned this adversarial review separately from proof integration and the release verification runs. The audit covers the mutation controls and source review described below.
 
 ## Certificate controls
 
@@ -24,6 +26,6 @@ This source review is bound to `LonelyRunner/RealSpeeds.lean` SHA-256 `3d82c6b56
 
 ## Source and publication boundaries
 
-The source scan checked 728 frozen modules and three publication modules, including the reviewed real-speed source. All 728 frozen digests match the local source and the prior release's exact-replay ledger. The import graph reaches all 728 from `Eight`, 729 local modules from `LonelyRunner.RealSpeeds`, and 730 from `Prove2MeBridge`. The scan strips comments and strings before looking for admissions, custom axioms, unsafe declarations, native shortcuts, or executable Lean directives. It found none. The options present are resource or elaboration limits. The dependency boundaries, scanned source hashes, and options are recorded in [source-closure.tsv](evidence/v11/mutations/source-closure.tsv), [source-inventory.tsv](evidence/v11/mutations/source-inventory.tsv), and [source-markers.tsv](evidence/v11/mutations/source-markers.tsv).
+The source scan checked 728 frozen modules and three publication modules, including the reviewed real-speed source. All 728 frozen digests match the local source and the prior release's exact-replay ledger. The import graph reaches all 728 from `Eight`, 729 local modules from `LonelyRunner.RealSpeeds`, and 730 from `Prove2MeBridge`. Together the entries reach all 731 pinned local modules. The scan strips comments and strings before looking for admissions, custom axioms, unsafe declarations, native shortcuts, or executable Lean directives. It found none. The options present are resource or elaboration limits. The dependency boundaries, scanned source hashes, and options are recorded in [source-closure.tsv](evidence/v11/mutations/source-closure.tsv), [source-inventory.tsv](evidence/v11/mutations/source-inventory.tsv), and [source-markers.tsv](evidence/v11/mutations/source-markers.tsv). Run `python3 -B scripts/source_closure.py` to compare the import tables against the pinned source files. Add `--write` to regenerate both tables.
 
 The local publication worktree and evidence scan covered 3,116 files, including 2,356 evidence, release-asset, measurement, and provenance files. It found zero typed IP addresses, account or connection markers, credential fields, or key material. The scan included the sanitized mutation logs and timing records. See [sensitive-scan.tsv](evidence/v11/mutations/sensitive-scan.tsv).

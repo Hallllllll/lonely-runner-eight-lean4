@@ -17,7 +17,7 @@ ASSETS = (
     *FROZEN_OVERRIDES.values(),
     *(V10_PUBLICATION + f for f in ("CITATION.cff", "publication.sha256", "publication-sources.sha256")),
     "release-assets/replay.tsv", "release-assets/twenty-heads.tsv", "release-assets/SHA256SUMS",
-    "scripts/check_release.py", "scripts/pin_publication.py", "sources.sha256",
+    "scripts/check_release.py", "scripts/pin_publication.py", "scripts/source_closure.py", "sources.sha256",
 )
 
 def write_pins(destination, names, directory=""):

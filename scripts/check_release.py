@@ -10,6 +10,7 @@ from pathlib import Path, PurePosixPath
 import re
 import runpy
 import tomllib
+from source_closure import imports, reports
 
 ROOT = Path(__file__).resolve().parent.parent
 FROZEN_OVERRIDES = {
@@ -136,6 +137,34 @@ def table(name, columns):
     rows = list(reader)
     require(all(None not in row and None not in row.values() for row in rows), f"malformed TSV: {name}")
     return rows
+
+def check_environment(packages):
+    name = "evidence/v11/fresh/environment.tsv"
+    rows = table(name, ("item", "value"))
+    observed = {row["item"]: row["value"] for row in rows}
+    require(len(observed) == len(rows), "duplicate environment item")
+    metadata = {"lean", "Model name", "Socket(s)", "Core(s) per socket",
+                "Thread(s) per core", "CPU(s)", "OS", "kernel", "memtotal"}
+    expected = {package["name"]: package["rev"] for package in packages}
+    require(len(expected) == len(packages) and not expected.keys() & metadata
+            and all(re.fullmatch("[a-f0-9]{40}", rev) for rev in expected.values()),
+            "invalid resolved dependency roster")
+    require(metadata <= observed.keys() and
+            {key: value for key, value in observed.items() if key not in metadata} == expected,
+            "environment dependency revisions differ from lake-manifest.json")
+    print(f"Verified {len(expected)} resolved dependency revisions.")
+
+def check_entry_hashes(sources):
+    rows = table("evidence/v11/fresh/entry-hashes.tsv", ("module", "source_sha256", "olean_sha256"))
+    entries = set(FRESH_MODULES) | {"Definitions.Def_LonelyRunnerConjecture_Defs"}
+    require(len(rows) == len(entries) and {row["module"] for row in rows} == entries,
+            "wrong entry hash roster")
+    for row in rows:
+        path = row["module"].replace(".", "/") + ".lean"
+        actual = hashlib.sha256(read(path)).hexdigest()
+        require(row["source_sha256"] == actual == sources.get(path), f"entry source hash mismatch: {path}")
+        require(re.fullmatch("[a-f0-9]{64}", row["olean_sha256"]), f"invalid entry object hash: {path}")
+    print(f"Verified {len(entries)} entry source hashes against the Lean files.")
 
 def timed(stem, status, commands):
     metrics = dict(line.strip().split(": ", 1) for line in read(stem + ".time").decode().splitlines()
@@ -295,7 +324,10 @@ def main(preflight=False):
         check_mutations()
     if not preflight or "evidence/v11/fresh/metrics.tsv" in names:
         check_fresh()
+        check_environment(lock["packages"])
+        check_entry_hashes(sources | (verify("publication-sources.sha256") if preflight else extra))
     strip_comments = runpy.run_path(str(ROOT / "provenance/inventory.py"))["code"]
+    graph = {}
     for name in sorted(names):
         require(".lake" not in PurePosixPath(name).parts and not name.endswith((".tar.gz", ".zip")),
                 f"build cache or archive in publication: {name}")
@@ -303,8 +335,19 @@ def main(preflight=False):
         require(not EXTRA_PRIVATE.search(data) and not PRIVATE_MARKER.search(data.decode()),
                 f"private marker in {name}")
         if name in present:
-            lexical = re.sub(r'"(?:[^"\\]|\\.)*"', " ", strip_comments(data.decode()))
+            code = strip_comments(data.decode())
+            lexical = re.sub(r'"(?:[^"\\]|\\.)*"', " ", code)
             require(not PROOF_ESCAPE.search(lexical), f"proof escape marker in {name}")
+            graph[name[:-5].replace("/", ".")] = imports(code)
+    if not preflight or "evidence/v11/mutations/source-closure.tsv" in names:
+        pins = sources | (verify("publication-sources.sha256") if preflight else extra)
+        local, tables = reports(pins, graph)
+        require(local["Eight"] == {name[:-5].replace("/", ".") for name in sources},
+                "Eight closure differs from the frozen source manifest")
+        for name, contents in tables.items():
+            require(read(name) == contents, f"stale import table: {name}")
+        print("Verified import closures: " + ", ".join(f"{head}={len(modules)}" for head, modules in local.items())
+              + f"; union={len(set.union(*local.values()))}.")
     exact = read("exact-modules.txt").decode().splitlines()
     expected = {name[:-5].replace("/", "."): digest for name, digest in sources.items()}
     require(sorted(exact) == sorted(expected), "exact module roster differs from source pins")
