@@ -1,0 +1,10 @@
+✖ [2/3] Building Cover43Tables (89s)
+trace: .> LEAN_PATH=<package-cache>/Cli/.lake/build/lib/lean:<package-cache>/batteries/.lake/build/lib/lean:<package-cache>/Qq/.lake/build/lib/lean:<package-cache>/aesop/.lake/build/lib/lean:<package-cache>/proofwidgets/.lake/build/lib/lean:<package-cache>/importGraph/.lake/build/lib/lean:<package-cache>/LeanSearchClient/.lake/build/lib/lean:<package-cache>/plausible/.lake/build/lib/lean:<package-cache>/mathlib/.lake/build/lib/lean:./.lake/build/lib/lean <toolchain>/lean ./Cover43Tables.lean -o ./.lake/build/lib/lean/Cover43Tables.olean -i ./.lake/build/lib/lean/Cover43Tables.ilean -c ./.lake/build/ir/Cover43Tables.c --setup ./.lake/build/ir/Cover43Tables.setup.json --json
+error: Cover43Tables.lean:26:2: Tactic `decide` proved that the proposition
+  ∀ (y : Point 43) (a : Fin (4 * 43 + 1)),
+    (mask 43 (↑y % 43)).testBit ↑a = true → 43 ≤ ↑a * ↑y % (8 * 43) ∧ ↑a * ↑y % (8 * 43) ≤ 7 * 43
+is false
+Some required targets logged failures:
+- Cover43Tables
+error: build failed
+Command exited with non-zero status 1

@@ -1,0 +1,5 @@
+control	phase	source_file	source_sha256	lake_exit	wall	peak_KiB	error_line_column	diagnostic
+missing-cover-branch	mutant	Cover37Cases.lean	4b3f8f264e1e565fd4ef3f2667d71e618067f52d10bf323985c7f3924cb46c6b	1	0:31.52	8490828	22:101	unsolved goals
+missing-cover-branch	restored	Cover37Cases.lean	d1b25d2c347abb835042398accedfdb5cd3e53a631917fde4e17d4ca0d151028	0	0:35.44	8496600		Build completed successfully
+leaf-bit-flip	mutant	Cover43Tables.lean	d1087abd27e1e68a5eebf4b8a78ae8fe2ba802f046c33e5c940cd28de51d8098	1	1:29.96	11331588	26:2	Tactic `decide` proved that the proposition
+leaf-bit-flip	restored	Cover43Tables.lean	ad8ea21daa09328fc1c30df6fe3b4a8dad9162d8fb025437a83e5c0175e23200	0	1:56.09	12378028		Build completed successfully

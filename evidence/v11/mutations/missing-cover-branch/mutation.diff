@@ -1,0 +1,9 @@
+--- Cover37Cases.lean
++++ Cover37Cases.lean
+@@ -8,3 +7,0 @@
+-
+-theorem branch2 : cover 37 mask (layers 37 mask 3 37) 5 [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] [2]
+-    341611615278671839456373218877779214336 = true := by decide
+@@ -27 +24 @@
+-  simp only [branch2,branch11,branch13,branch15,Bool.and_self]
++  simp only [branch11,branch13,branch15,Bool.and_self]

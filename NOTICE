@@ -14,3 +14,39 @@ source headers for file-specific attribution.
 
 The official Prove2Me definitions mirror is kept as supplied. See the
 official page linked in README.md for upstream provenance.
+
+Component origins
+
+Category                Components and attribution
+----------------------  ----------------------------------------------------
+Reused sources          The Conjectures directory incorporates Cinna Davis's
+                        lower-dimensional work, with the MIT license in
+                        LICENSE-Conjectures. Definitions contains the
+                        Prove2Me finite-set and distance definitions.
+Version ports           The Research07 integer leaves formalize the proof
+                        of Barajas and Serra for six moving speeds. Local
+                        adaptations include the Lean 4.36 valuation
+                        identities in Valuation436.lean. Two Conjectures
+                        files adapt induction case labels. See the upstream
+                        commits below and research07-upstream.tsv.
+Project lemmas          EGTriple, EGCutoff and EGSpread prove the staircase
+                        and product bounds used on this route. RealSpeeds
+                        specializes the project's earlier collision and
+                        rounding argument to the eight-runner theorem.
+Generated certificates  The prime tables, root proofs and branch data in C1,
+                        Campaign, the ExtraP and GuardP modules and the early
+                        grids are embedded in the Lean sources. The local
+                        readers and soundness proofs check the finite data.
+Integration             Eight, SixBase, Prove2MeBridge and the entry theorem
+                        in RealSpeeds connect checked results to their
+                        public statements. The release scripts bind sources
+                        and replay receipts to cryptographic digests.
+
+Matthieu Rosenfeld proved the original eight-runner result. The comparison
+with Allikvere's successive-minima estimate in PROOF.md cites a separate
+mathematical argument. See PROOF.md for the prime schedules and references.
+
+Conjectures upstream
+https://github.com/1337isnot1337/solved-conjectures/tree/23c9001e01a0af59f2d4899f45cdf72dad67e0af/lean/Conjectures
+Research07 upstream
+https://github.com/chlciallo/lean4-lonely-runner/tree/e790d70d2fac2fa2a92d5624091f01fdbd231a0a

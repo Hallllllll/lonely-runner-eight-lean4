@@ -1,0 +1,732 @@
+module	file	sha256	ledger	direct_imports	reachable_from_review_heads
+BaseFive	BaseFive.lean	89ff648ee18b00ba44476ffd66dc2b1855aee6658c50711ddeb497ebe368f3e4	match	BaseFour Conjectures.LonelinessFiveSpeedBound	yes
+BaseFour	BaseFour.lean	417c3d83d4fb8d944caf82191dc48f13c6c68b7fe9233ab76b73962bfd3186c1	match	ListBridge Conjectures.LonelinessFourSpeedGap	yes
+C1.Arithmetic	C1/Arithmetic.lean	6f767928d134605e966339b82f450467b2528da3a34b43489dd358ecdd1bd233	match	GridReader	yes
+C1.Columns	C1/Columns.lean	688937311c1b28dad7f5918b54c3a4be2e88a48c644d25c45b907fa523d8d545	match	C1.Pair	yes
+C1.P101.CubeData	C1/P101/CubeData.lean	1f6da64b1ad7fe10fc7369b6ee831d13a9bc22beec00eb41f43cd1c843a57590	match	C1.P101.Data C1.Triple	yes
+C1.P101.Data	C1/P101/Data.lean	05ffcb31f69ab855b23da73cde75373d6556ea9fba5b1485d727342b619cf258	match	C1.Columns	yes
+C1.P101.Grid	C1/P101/Grid.lean	29ab366416f2c6c5ad9214c25c093c834c4f6274cb6d77f83205b80fcb06347b	match	C1.P101.Root00 C1.P101.Root01 C1.P101.Root02 C1.P101.Root03 C1.P101.Root04 C1.P101.Root05 C1.P101.Root06 C1.P101.Root07 C1.P101.Root08 C1.P101.Root09 C1.P101.Root10 C1.P101.Root11 C1.P101.Reader	yes
+C1.P101.Reader	C1/P101/Reader.lean	321083d2099eb54508217631f41955f2c2ecf1615360372445b8cc0c274a5ef6	match	C1.P101.Word000 C1.P101.Word004 C1.P101.Word008 C1.P101.Word012	yes
+C1.P101.Root00	C1/P101/Root00.lean	c829a9646bf614c7e11ace2c9f1f2480d4c3fcfc9002f582562c4c145f7b9fe7	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root01	C1/P101/Root01.lean	3540eba390a1eed8a696242eb54781454994d03f17ff94fc583a9ce62d7eddb8	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root02	C1/P101/Root02.lean	280df038c3fbf64e9a4b1fbcafee24e430f0a7ec0d3508cdfa3c332daeb419d7	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root03	C1/P101/Root03.lean	351ff559a15660fa5fad4aebcc8fe103d5da131120b0c7e558ca8e25e28b6856	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root04	C1/P101/Root04.lean	878410c2ec8789ad7f72034f876207f1421bdffac01a06946aa4e42202b6c95f	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root05	C1/P101/Root05.lean	2961e891bec581aea99d6cc448ee21bd414ff744fc7d185e157e21c9364b2d3d	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root06	C1/P101/Root06.lean	da637ed1566ea799cf9df7c025758e2e816e655cea5893e85cc7ca742e9ca74d	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root07	C1/P101/Root07.lean	cd95e0f0eede7810ad95ef57456ea5e39f306b053603ff3594bb0c1d019efac9	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root08	C1/P101/Root08.lean	0e1813dfca1f88022aca2c8d7faf94c567fa619f8938469c3b94f6b743be5167	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root09	C1/P101/Root09.lean	534267e51b8f077a35f72c50878ef233570133c9f4167659f17d733463d6e779	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root10	C1/P101/Root10.lean	392de1e1ec1b2751d936f2937fc8d34fe6f6211dde84075732cb7dda6f542da4	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Root11	C1/P101/Root11.lean	4ec05d29c1e995fa6efccf07e96c15fe248b99afd752b6784f7b7339538390bb	match	C1.P101.CubeData C1.Tree	yes
+C1.P101.Word000	C1/P101/Word000.lean	438c0b051b2cca2a8f56181cf64382512a653a4f1479f10da9bb0c6141bae108	match	C1.P101.Data C1.Arithmetic	yes
+C1.P101.Word004	C1/P101/Word004.lean	bb806806b0aa85e818aaf5614e0d2da0b89ba1ba707c9e883829d17721282b70	match	C1.P101.Data C1.Arithmetic	yes
+C1.P101.Word008	C1/P101/Word008.lean	4dd0beb21c9e467204742b1d4ea76f28034c80e62b0cad746cd3adcf49cb3432	match	C1.P101.Data C1.Arithmetic	yes
+C1.P101.Word012	C1/P101/Word012.lean	302bace954eb9718cf4631b03f1b5cb8e11a7085005f947ba69372b1c51e3815	match	C1.P101.Data C1.Arithmetic	yes
+C1.P103.CubeData	C1/P103/CubeData.lean	0a1df523d22d02f7f2a4323051cd83de325ba02ba56a88ba92deaaa97ab0433b	match	C1.P103.Data C1.Triple	yes
+C1.P103.Data	C1/P103/Data.lean	8b807ef5c165c8b30db9bcd4ba8f86b08703485e59b9526a6ae7fce59eda92cf	match	C1.Columns	yes
+C1.P103.Grid	C1/P103/Grid.lean	9a140227e310e3c3742787d2277781b8f344578795e1a54eb5c24d9206403942	match	C1.P103.Root00 C1.P103.Root01 C1.P103.Root02 C1.P103.Root03 C1.P103.Root04 C1.P103.Root05 C1.P103.Root06 C1.P103.Root07 C1.P103.Root08 C1.P103.Root09 C1.P103.Root10 C1.P103.Root11 C1.P103.Reader	yes
+C1.P103.Reader	C1/P103/Reader.lean	7f3be9e0f39ee26ec665ee32370fccbaa1ce6cacef9e571b90c2a09e8a5ec1a4	match	C1.P103.Word000 C1.P103.Word004 C1.P103.Word008 C1.P103.Word012	yes
+C1.P103.Root00	C1/P103/Root00.lean	9219204b2abb479e8b8cd5d14c02022f1621666940257b6273cdd6baecbf3a87	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root01	C1/P103/Root01.lean	9223589bc61afc30a1f28cf519a68e0ec20ace80662ffc0a46894cf53795d8f5	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root02	C1/P103/Root02.lean	9a5c37784eefe1e8de54bfd712a02aeca0066445cb6d8fa507c35fe57cf36fe1	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root03	C1/P103/Root03.lean	657dd4a449c1357999bece0340fd859762c0bfc8a0d93d0e1449e07ef2db07f9	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root04	C1/P103/Root04.lean	42b23b62d5ca0a9c62ba001ec8b8ef28e206dbade13747fa3dc8f0023d05313a	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root05	C1/P103/Root05.lean	587ad4a56708740076331e022409fe155b27bce6e389631f8de709481fa08d96	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root06	C1/P103/Root06.lean	0772a9fa4c4c333d9c58aae2776500d4399e9636f0b7754f219e38075bb49839	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root07	C1/P103/Root07.lean	59aac00dc4c0007286a5b439ca9507985c25bc267b51df9633ff588291d3bbdc	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root08	C1/P103/Root08.lean	6cc0c034faf9ebd21ecfc9c910bcff0c82f6f6b0ac9830cc74728f44d942d99b	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root09	C1/P103/Root09.lean	12b525396ca73553273a134bad9b24c88a07e57a89724ef65a625fe1061194f9	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root10	C1/P103/Root10.lean	16da77156b28ad9893258a43d006d6907eaf8f7aabe05a613e7bbb49ec156296	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Root11	C1/P103/Root11.lean	bde646b6ba495397ed41c2c562d539577c5100bf017e38bb2575a418a3f3385d	match	C1.P103.CubeData C1.Tree	yes
+C1.P103.Word000	C1/P103/Word000.lean	1949731ad6f7c6e3ce18b3b30c24e239ddfc52303100ce25bb3ec15033320b83	match	C1.P103.Data C1.Arithmetic	yes
+C1.P103.Word004	C1/P103/Word004.lean	9279e02a8606ea1e8a2fff38810fdb59405b848d7cc042a0cbd6509cf398ee96	match	C1.P103.Data C1.Arithmetic	yes
+C1.P103.Word008	C1/P103/Word008.lean	94558dc8834e65929bad28ab40942475f8795eafbf9d515c1404a5ccb1919e5a	match	C1.P103.Data C1.Arithmetic	yes
+C1.P103.Word012	C1/P103/Word012.lean	df6eb05f45ad3807ae73561cd105058e337ed091b6ab21ccfe71130960667945	match	C1.P103.Data C1.Arithmetic	yes
+C1.P107.CubeData	C1/P107/CubeData.lean	bc750b1d9b9468ca145bf989fc84114ec3e37e899e1e6459be546c2f20ca389a	match	C1.P107.Data C1.Triple	yes
+C1.P107.Data	C1/P107/Data.lean	c5e56fdd7b5b089d8b8f259ea2935ce66de4df86923716d67331e26e8928ce67	match	C1.Columns	yes
+C1.P107.Grid	C1/P107/Grid.lean	34b6392a19c1c49b2644780ceb7e0f897dbcd719316fe554cbbd8ffa216319a5	match	C1.P107.Root00 C1.P107.Root01 C1.P107.Root02 C1.P107.Root03 C1.P107.Root04 C1.P107.Root05 C1.P107.Root06 C1.P107.Root07 C1.P107.Root08 C1.P107.Root09 C1.P107.Root10 C1.P107.Root11 C1.P107.Root12 C1.P107.Reader	yes
+C1.P107.Reader	C1/P107/Reader.lean	41e4e0508632447af06912243a6a688719d396bf9230254d20fb0dce761f5ee3	match	C1.P107.Word000 C1.P107.Word004 C1.P107.Word008 C1.P107.Word012	yes
+C1.P107.Root00	C1/P107/Root00.lean	3c63fdf4917a6056cdcd6b2b3bb1676c7940ddf4c899c8b01748e7436adfadbf	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root01	C1/P107/Root01.lean	5c8f1e9b18586de40429a0805b4a08202598d7274e6c4c0dd8cf6258efe1cfee	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root02	C1/P107/Root02.lean	ca3e6004d9512b369813c80ab736a9cab0437c69d37a1fba362951ab75b658b5	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root03	C1/P107/Root03.lean	20e500c2e3f084a0531ac513e99a00e3a2013d6858589064056387c65abf5aca	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root04	C1/P107/Root04.lean	faf6c834d01bd8aeebda722595efb30f505edbb524e5f82f94fb004aace8b232	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root05	C1/P107/Root05.lean	1391087fc64aa631f9a19913a20d3a6ed8a596206ec6e7f1093aa03674e2b1cf	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root06	C1/P107/Root06.lean	1e1f597a19cfc66280bedff17db188f36e665231778a474fdfab5447833551b9	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root07	C1/P107/Root07.lean	c3b42ddeefff580351432b5cf86e1d86a8539d750bda62b8eafd41104d1d7469	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root08	C1/P107/Root08.lean	272ff1c3f17451981b767a9890a5339b92c29ac325831b9403f852097307a728	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root09	C1/P107/Root09.lean	1e8a7066e2196e4f8bdba6c63e145187fe8aab87b7e06c6a177c94b74ef33b06	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root10	C1/P107/Root10.lean	ae3de9eb61a51ae873af3fe2d8001b8de9ba459ad8a29f904585de4c3e309b79	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root11	C1/P107/Root11.lean	382fa779aa744443404fffc785b372ae3d76fc3f95dae3e668bf18a5e9d24142	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Root12	C1/P107/Root12.lean	5b661a8017607e666ed625f7a1b4d93bb5d501b0679a2198977f5843c9d43352	match	C1.P107.CubeData C1.Tree	yes
+C1.P107.Word000	C1/P107/Word000.lean	47d399feec727ce4376690512ad286262f880f1b161ab64e6d8c529496973fdb	match	C1.P107.Data C1.Arithmetic	yes
+C1.P107.Word004	C1/P107/Word004.lean	d06304736cef51b066cb1b1f47d29f543f432812f6adb3164851ea332bcd027a	match	C1.P107.Data C1.Arithmetic	yes
+C1.P107.Word008	C1/P107/Word008.lean	1b3b939ecd5c7ebfde9cc9f14d6db7ddfc64a9cd4ee08ab9c1a663ff02f29834	match	C1.P107.Data C1.Arithmetic	yes
+C1.P107.Word012	C1/P107/Word012.lean	4911550a8cec4b59b85403e4735eefcf43424bce2ce7b0fada9a8e032d55b1d2	match	C1.P107.Data C1.Arithmetic	yes
+C1.P109.CubeData	C1/P109/CubeData.lean	5da9e8fdb9138ff881db8125bd0b604d2697874ecf77d4a7bb3fdbf84062d64c	match	C1.P109.Data C1.Triple	yes
+C1.P109.Data	C1/P109/Data.lean	301238c7bda41b32b2e8617380ad658837de7df7576ee6f6043d4f674fc1f787	match	C1.Columns	yes
+C1.P109.Grid	C1/P109/Grid.lean	91674ae9ac88b32ded4ed29359c672d8a86b871d76eca5e085a05c5f4ede2313	match	C1.P109.Root00 C1.P109.Root01 C1.P109.Root02 C1.P109.Root03 C1.P109.Root04 C1.P109.Root05 C1.P109.Root06 C1.P109.Root07 C1.P109.Root08 C1.P109.Root09 C1.P109.Root10 C1.P109.Root11 C1.P109.Root12 C1.P109.Reader	yes
+C1.P109.Reader	C1/P109/Reader.lean	5580ffb3bbbbbcde97f795f9d14a4326f6395a9f26c92729611ada0b2f246cd4	match	C1.P109.Word000 C1.P109.Word004 C1.P109.Word008 C1.P109.Word012	yes
+C1.P109.Root00	C1/P109/Root00.lean	976128d5fb5a7165e095468b8afc9aec8ae4ff449dd37a8c4470ae163afdaade	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root01	C1/P109/Root01.lean	0472613d544a20b704ac601ceca6c746e05eb14a33037e2b8ae330f728781cc5	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root02	C1/P109/Root02.lean	efdf152e65f6978e4a3cd5076390556b5b97ed6087d7dee01d4aa941db4e2981	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root03	C1/P109/Root03.lean	a8721187f51ccd0cb4a8d5d1eafde0dc3ba933927be1f39ea38d5c001275fd70	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root04	C1/P109/Root04.lean	bd8f14bc5a1b0957c3ba70cbb11ba12ca4bf3a0484b79390c1cbd10a60707078	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root05	C1/P109/Root05.lean	262503d06928562647b013f3de237e739e6e150f8b19327dd04b6b1c65469487	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root06	C1/P109/Root06.lean	dbcebd83214395d0878e6fcbac28246b5a6be85150d84d2ab8f841ecec8bfa38	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root07	C1/P109/Root07.lean	50d592f7af39d11fc05d0c76c841160fb558e46461b7191a6ca533ec2db69e5a	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root08	C1/P109/Root08.lean	956c57d3fc36230296a57232755df90abb53db49962354459277a227a96d79d5	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root09	C1/P109/Root09.lean	8badaf1f1c6713ff521b1c902d6022187cd5374983fdca22a7c2e703fb48f21b	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root10	C1/P109/Root10.lean	d2642b523cd0346d53acc16b25d18ed1df93be1ef12c843a6ab1f4aa906638c4	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root11	C1/P109/Root11.lean	53341dbb56834eed5f51982db46f08448d05def9d26a2ad21cc8d5af8168d03a	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Root12	C1/P109/Root12.lean	6d9b9b630afbbe25c93f76f29089330da04814ecb84d22452f3ceb01353148c1	match	C1.P109.CubeData C1.Tree	yes
+C1.P109.Word000	C1/P109/Word000.lean	d1808eb2a5e48b364f2a823950bd221209330be86fe35c2e7c2b50c81518b2e5	match	C1.P109.Data C1.Arithmetic	yes
+C1.P109.Word004	C1/P109/Word004.lean	098f35387391f8106035cbbf5812f83707678f30ca2e621ddbe6a7eb64d2f91c	match	C1.P109.Data C1.Arithmetic	yes
+C1.P109.Word008	C1/P109/Word008.lean	2ffc0c8fa604d61fff046260ee8a102c03f7362a91fdaf350bd76cf2e9a76fb8	match	C1.P109.Data C1.Arithmetic	yes
+C1.P109.Word012	C1/P109/Word012.lean	da0e03b6d93d36d5ce46fbc1c01d83f54b56d97323a25459581dcc17a432a849	match	C1.P109.Data C1.Arithmetic	yes
+C1.P113.CubeData	C1/P113/CubeData.lean	2d313919163c2bb6e961a69c677b8cb85414f71bc16d20ddf0fc67938afc9c3f	match	C1.P113.Data C1.Triple	yes
+C1.P113.Data	C1/P113/Data.lean	abdd8e706a424cf5bcd14c9105380a5dc3918526f92043b4a893db5a592d07e6	match	C1.Columns	yes
+C1.P113.Grid	C1/P113/Grid.lean	3070f7c1375952346988fca0e6e2580c1b26f85388cbdd65f01015e2fa98da65	match	C1.P113.Root00 C1.P113.Root01 C1.P113.Root02 C1.P113.Root03 C1.P113.Root04 C1.P113.Root05 C1.P113.Root06 C1.P113.Root07 C1.P113.Root08 C1.P113.Root09 C1.P113.Root10 C1.P113.Root11 C1.P113.Root12 C1.P113.Root13 C1.P113.Reader	yes
+C1.P113.Reader	C1/P113/Reader.lean	0eb78d15883f8a5455ec032f2367ae7936fe19783887ab974ca51fc7a3d29885	match	C1.P113.Word000 C1.P113.Word004 C1.P113.Word008 C1.P113.Word012	yes
+C1.P113.Root00	C1/P113/Root00.lean	db0f9ea0ce8b774e2c912806bddf8c18743d98867f9b63a32fd08ad8b7bd6ba9	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root01	C1/P113/Root01.lean	00842e1920016bbfec24270da04ab2da40887c57121ea36abe8792a989006f2d	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root02	C1/P113/Root02.lean	aa95b4e14f46ea340dfa54cb3b99bcf95abac02eeffd25d5199a8f81b1e87c30	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root03	C1/P113/Root03.lean	b0a4d5326e702a7436738a4acc5d78aa6fe832ab6bdf6ed90a20ae6c40e2b081	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root04	C1/P113/Root04.lean	3ccbb49d20fcae79216b8ad309a84b08261b21a0efcffffd13d56574c6274a35	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root05	C1/P113/Root05.lean	cafadc3aead45b02ba208ed0aa3dd544db924ba9f4a55807f949d4a4f16e27f6	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root06	C1/P113/Root06.lean	e9189c795709a3014352d830ec4f7cf80f70cb214ee62348d9bb4628830ffbaf	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root07	C1/P113/Root07.lean	4b4e4ac57bf2abc2685a3fb70fae4d1c6f39ccd6b9f5223eb13f62c4dd0e1c5f	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root08	C1/P113/Root08.lean	be8b7c44056c952791492cae89baedddef0fef556a3797965604caec2f010d43	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root09	C1/P113/Root09.lean	eb398dcafb03d3a08c89099fba4c1ce68918a9fca6ced1107ec498970ba99cf9	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root10	C1/P113/Root10.lean	b909ae202640710f8224cdb57f130d7c987ede797c0e617d65a67e20596a5c5b	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root11	C1/P113/Root11.lean	0792afb04d4bf9935f3fc411810ff37349b94cbe55add27bb765f7377b56dbf5	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root12	C1/P113/Root12.lean	ca199041fe5c82e28d462ea0845b3d46a825f6b2a42e3dcadbb5b4c1cd27cfd9	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Root13	C1/P113/Root13.lean	ff5fab3e6e0a6cc9faee60e333e6271a6ac09dfdec262a5360f09d018ddf8e67	match	C1.P113.CubeData C1.Tree	yes
+C1.P113.Word000	C1/P113/Word000.lean	479c39f6e3a110b8dc9426cb925fbba8a68ae693fad1b4a7802c234ef68ad019	match	C1.P113.Data C1.Arithmetic	yes
+C1.P113.Word004	C1/P113/Word004.lean	6c8ecafea57b02ac1ded9eb3635fd17d5330378bfa0124b2e3cc500a98d1775c	match	C1.P113.Data C1.Arithmetic	yes
+C1.P113.Word008	C1/P113/Word008.lean	e88628ba447e6191d41fc5bda88cf8356dc654c315c96be2ea4314dc311bcf85	match	C1.P113.Data C1.Arithmetic	yes
+C1.P113.Word012	C1/P113/Word012.lean	a58f5028af8c5dfadf290c22438012fdbf27f4499fc1dc6e5ae08718d37928ba	match	C1.P113.Data C1.Arithmetic	yes
+C1.P127.CubeData	C1/P127/CubeData.lean	b3e3add6d544ba1599833690a02a507498a028571399c5f98c6d82eb24abc45a	match	C1.P127.Data C1.Triple	yes
+C1.P127.Data	C1/P127/Data.lean	8c1c97b43f8b7505a1e3f9f31f4599ce0a8fb771137a6d82df4ffcb65aa36c63	match	C1.Columns	yes
+C1.P127.Grid	C1/P127/Grid.lean	416eac028999a359b9bd6aaed5c310cf5bdc0dae4ed179b412efb7be81338ca9	match	C1.P127.Root00 C1.P127.Root01 C1.P127.Root02 C1.P127.Root03 C1.P127.Root04 C1.P127.Root05 C1.P127.Root06 C1.P127.Root07 C1.P127.Root08 C1.P127.Root09 C1.P127.Root10 C1.P127.Root11 C1.P127.Root12 C1.P127.Root13 C1.P127.Root14 C1.P127.Reader	yes
+C1.P127.Reader	C1/P127/Reader.lean	09d9d41071be9038825d0f0ed8fa5885a567d2093f3db3215d6a21e7f6a117a2	match	C1.P127.Word000 C1.P127.Word004 C1.P127.Word008 C1.P127.Word012	yes
+C1.P127.Root00	C1/P127/Root00.lean	a5c3c0a500ad16792f034ffe122e4051baa96f9ce7dd7f0159f598cfa7074fd0	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root01	C1/P127/Root01.lean	a1281790c216cfc6e80ec0964ab9f8c62dc9e07239320bea63f8afcddb1ac317	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root02	C1/P127/Root02.lean	6fd4aa2819d5609786bfa63f94624eec015c56c8ea0a907b993cc1c8f9b85912	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root03	C1/P127/Root03.lean	6d8ca4ff0274010603a757712d6a149db95f00922797214b92cadd36bdaa5e39	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root04	C1/P127/Root04.lean	0d7b66dea1fe0980609e26d8c8b3d3f3919e94324f91bb9e1ec3693873e0f10d	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root05	C1/P127/Root05.lean	f9827646fb01f7c339da9b289e2d5a9803872359cc5bcd4a54feec761a480988	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root06	C1/P127/Root06.lean	1d494f8a9dff64a813c97c57dd216da6b2ca3770830ce9ad2a21f0aa44b0af3d	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root07	C1/P127/Root07.lean	73336f46618a826a90236666ee80eab856402adb462f2772f0f9553c421b875e	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root08	C1/P127/Root08.lean	bc4599d0892dfad9aafa6df7b087e15f5084d5a4b6ab602034825d5ab8702c63	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root09	C1/P127/Root09.lean	76036d15314789c37181d8df613b4c562a23f7c2536251a887cc2a681f5fc27f	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root10	C1/P127/Root10.lean	15d3e7a5a188789d922d4ea65d26daf79c04c8cb6c2baa29b1adf27626ae42c2	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root11	C1/P127/Root11.lean	e26bc32684c200f51f21a5ce056d805cee9b71e343f6d117f9d37a5ec825da2e	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root12	C1/P127/Root12.lean	65a20ba2645879ac3a4d2d11225647eacb14163da06636d595bfc3fce1c4b24c	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root13	C1/P127/Root13.lean	507601599527213fe19e6a9e44cc1e4443980fda321799acae7297a10208716a	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Root14	C1/P127/Root14.lean	1578993feb51eadc4f4262b378b39532bdabdaa61ef8cdf2e16c52419ab06442	match	C1.P127.CubeData C1.Tree	yes
+C1.P127.Word000	C1/P127/Word000.lean	2726d874f62bba77afe727e4a4a46047f5a516a6823666eb00fade950a6c3e8e	match	C1.P127.Data C1.Arithmetic	yes
+C1.P127.Word004	C1/P127/Word004.lean	eb49af4fc3831ad3168c2c48b266b076c898eec301b249c6dd40994610acc8e2	match	C1.P127.Data C1.Arithmetic	yes
+C1.P127.Word008	C1/P127/Word008.lean	4a665477c97071fe1d96589225a7003ea41097e8aab4eb19b6808e187f0db980	match	C1.P127.Data C1.Arithmetic	yes
+C1.P127.Word012	C1/P127/Word012.lean	74161c87b1910757dcff4dfcf1a4a651b48f2f0c08277badbec46df03851d673	match	C1.P127.Data C1.Arithmetic	yes
+C1.P79.CubeData	C1/P79/CubeData.lean	3488a9b565736689615469d12d2c499280dcceac4d99bd94c49e659bd8d20ab5	match	C1.P79.Data C1.Triple	yes
+C1.P79.Data	C1/P79/Data.lean	93fd4c6f8f6b3c06f1ebb0ba9efade70f7a5c1c2956831638bb9a89613178e98	match	C1.Columns	yes
+C1.P79.Grid	C1/P79/Grid.lean	b3d2f87dee8958671dcbb841fc3f91c04426fe7163e0424673f21b26a6549803	match	C1.P79.Root00 C1.P79.Root01 C1.P79.Root02 C1.P79.Root03 C1.P79.Root04 C1.P79.Root05 C1.P79.Root06 C1.P79.Root07 C1.P79.Root08 C1.P79.Reader	yes
+C1.P79.Reader	C1/P79/Reader.lean	fbada9421e46de2f24b088e1fb82543516aae7fc04d36031b837f39a4b98d920	match	C1.P79.Word000 C1.P79.Word004 C1.P79.Word008	yes
+C1.P79.Root00	C1/P79/Root00.lean	2325ec86adac6214b8880d6db299e5876139362eac0469ccaaa48fe21ff5c4d5	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root01	C1/P79/Root01.lean	2edbf9126eb14c8ef2bd94b81b77f6d301c38c902f8abb93a8aa78e238fc30b0	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root02	C1/P79/Root02.lean	670fc147a61be2a7057d0e4e242243055d91f958a883711c67f81edbbe7ec6df	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root03	C1/P79/Root03.lean	eec24291e1e45bea07ec4a6b841f81f54faefffdbcfad00dfef7f36837a40b76	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root04	C1/P79/Root04.lean	6357689b60279f10a9b7ba7624a22471d8654194f99435959db7b14c68ba06b2	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root05	C1/P79/Root05.lean	d94dc8dabc12511ef5bde68df2c23e3800225f6010c160d528e9d3f9f571bad2	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root06	C1/P79/Root06.lean	8576f0a977462fc96924f75bab8429a1f345caae408af579a2b84a76409326c2	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root07	C1/P79/Root07.lean	209edbdb0c486e770df7a9c208656d52b19e6ef67d07c31173d79047c0b130a5	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Root08	C1/P79/Root08.lean	7a2ac16f92f885bdc572c306aaa6c617927e5ae8734e06b02c098bc1b5e632ae	match	C1.P79.CubeData C1.Tree	yes
+C1.P79.Word000	C1/P79/Word000.lean	61710d39fb445f89f41c567643c223a007f3e46594ca53523780873292db939d	match	C1.P79.Data C1.Arithmetic	yes
+C1.P79.Word004	C1/P79/Word004.lean	4e7fbe77d0b9ffffee9234ac3027a138ed0f6329ffe90c994b95543762b75cc4	match	C1.P79.Data C1.Arithmetic	yes
+C1.P79.Word008	C1/P79/Word008.lean	1e642b4cba10d64b39660ac632e4b88f10ca72a034fa21a8df903ede01083318	match	C1.P79.Data C1.Arithmetic	yes
+C1.P83.CubeData	C1/P83/CubeData.lean	5fa3ca8c373e8517b8b85a70270631562bc5a8d64abfe99c0cf5086395393fc8	match	C1.P83.Data C1.Triple	yes
+C1.P83.Data	C1/P83/Data.lean	71774fbf779d3c8172610b2e860eada4815dbe7c5f528b16bd4d63c5de81284b	match	C1.Columns	yes
+C1.P83.Grid	C1/P83/Grid.lean	01ae604c50efb7ec7f97d5440ad4fce4cb3190e70f3bf22bd30eb7a4037fc3d3	match	C1.P83.Root00 C1.P83.Root01 C1.P83.Root02 C1.P83.Root03 C1.P83.Root04 C1.P83.Root05 C1.P83.Root06 C1.P83.Root07 C1.P83.Root08 C1.P83.Root09 C1.P83.Reader	yes
+C1.P83.Reader	C1/P83/Reader.lean	bfa01e81d4a0f6291cbe35c5bfc4382b8be6f8aed358c985fe1b8c24bd768f9b	match	C1.P83.Word000 C1.P83.Word004 C1.P83.Word008	yes
+C1.P83.Root00	C1/P83/Root00.lean	ba38f1a08c2a3bb2f4512a3240595afa2b144f4397723e86d42773c373cabf57	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root01	C1/P83/Root01.lean	5e7cd925ee767abbf62f3d9ea9420d04862e9eb4f7757fef359584de73a35814	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root02	C1/P83/Root02.lean	7480c3a49179c3b13c5fb4a8b36ca6cb6ab8d0d9d974d73411d4517bb3846e00	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root03	C1/P83/Root03.lean	730780e2a98569e8aa26ad139b70f39a997c4251daf711f5c2f82c8f39d18ed6	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root04	C1/P83/Root04.lean	efccd8c3529b46324c253ff19149627bce048a84b44f60f1ebe8e77e01a96a30	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root05	C1/P83/Root05.lean	969154f511c0571d33347b7f3725f84b6436e8042af0eee961b79b80ccce2957	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root06	C1/P83/Root06.lean	bc1336a4a41bb5ce0919759d2d475f927899e275b010742d1ae9ea7bcdf66a35	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root07	C1/P83/Root07.lean	6a0b85490227cfbbb72426227098231535269545576d51e4c261c730e53da25f	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root08	C1/P83/Root08.lean	84566530c8f3c89700561513a7b05b6b5c84d682b936f370a89c15eed1990c81	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Root09	C1/P83/Root09.lean	c49aa41efe079e7794bf0420a2a19e23fffa59bbcf4f9984fcedc7f17fa16b9a	match	C1.P83.CubeData C1.Tree	yes
+C1.P83.Word000	C1/P83/Word000.lean	7f321df7cd5c864c773745b7a674d1dfdafc2ecc1da592dedb62cf77ea928c16	match	C1.P83.Data C1.Arithmetic	yes
+C1.P83.Word004	C1/P83/Word004.lean	8e43ce0ebf67ad5731aad6435a5a9c04f853088746ed055616e0c72cdb376f34	match	C1.P83.Data C1.Arithmetic	yes
+C1.P83.Word008	C1/P83/Word008.lean	089293d3e5ab460bc6e60cb7c1d3563161131b8514fe0161e19c6276824584da	match	C1.P83.Data C1.Arithmetic	yes
+C1.P89.CubeData	C1/P89/CubeData.lean	2208c017be2aed7a7b715332fb817c0c79fefac4667d17109c2c722af216d51c	match	C1.P89.Data C1.Triple	yes
+C1.P89.Data	C1/P89/Data.lean	cb40a1007950b4263d04ac792adc5772fb92ff5aef6ad65bb585117c7ade1248	match	C1.Columns	yes
+C1.P89.Grid	C1/P89/Grid.lean	fba5c14ce5b6db9b7eeb7caba541125004914c0a6d19fc5b2f51bb067c52a26d	match	C1.P89.Root00 C1.P89.Root01 C1.P89.Root02 C1.P89.Root03 C1.P89.Root04 C1.P89.Root05 C1.P89.Root06 C1.P89.Root07 C1.P89.Root08 C1.P89.Root09 C1.P89.Root10 C1.P89.Reader	yes
+C1.P89.Reader	C1/P89/Reader.lean	ca9dba558ead2961277636df848a5486a75bcf5aaeb9aa145e6d47df3b05933d	match	C1.P89.Word000 C1.P89.Word004 C1.P89.Word008	yes
+C1.P89.Root00	C1/P89/Root00.lean	ad476bcea7cf86db66934a8dc18c64092fcd839734eae03a895646602b51b6ee	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root01	C1/P89/Root01.lean	bb0388bd198150be0602c70860978141d45499d32b737753aa17d309979feb35	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root02	C1/P89/Root02.lean	cd6718e9d60b2575f19a7dc03b83d290fde908658140ed046506a50a2a69f8bf	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root03	C1/P89/Root03.lean	6e5285230a13fe187b05db5cf3a53b3e579f90ef74b0882660cd1e8f64886104	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root04	C1/P89/Root04.lean	63df25a17239036ed56cc6426e518c68b01ac81e961501fbebbaed188a35a3d1	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root05	C1/P89/Root05.lean	9aef63db16218093dd73b0cda30559f30dc543c6cac7968a07987bbc4e0c57e0	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root06	C1/P89/Root06.lean	2fe73d95cfda52a0de1e132b838315c6beede0d0d0afc275c0863d5dd36ec569	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root07	C1/P89/Root07.lean	2b1d28caf071306a6d2479ffc771f06edcd314f129ca1e9d68b75d7bfb763aad	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root08	C1/P89/Root08.lean	f352cfa4529c00b8adb70cafce4df27acd15f94aec6115d6bfab75a4adc7dc56	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root09	C1/P89/Root09.lean	a87956d1a3018e2d7ab5cfa8a7762977154f706cfeaf8cfa7605485d15d247b1	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Root10	C1/P89/Root10.lean	1e6f4d808da2c77f78f64c5032c91c6def67379eabdb40f2f1ea03b1dc9adca4	match	C1.P89.CubeData C1.Tree	yes
+C1.P89.Word000	C1/P89/Word000.lean	a904693960b089e660b4c96aa4a0f6b99117bfcab3169e9748fa52cf431db409	match	C1.P89.Data C1.Arithmetic	yes
+C1.P89.Word004	C1/P89/Word004.lean	4ceac435ab81fc6d9e791025ebd853971cefb103f72d5651652bbe39d48dfa24	match	C1.P89.Data C1.Arithmetic	yes
+C1.P89.Word008	C1/P89/Word008.lean	710916281a50308c6342ccfe71e0690bb1c5668f68a128d8f09d42b25e0e8ce4	match	C1.P89.Data C1.Arithmetic	yes
+C1.P97.CubeData	C1/P97/CubeData.lean	2f42e3698aac6df689ffe94fdcffea4ed2a7586cb7207200e63f810663aece5a	match	C1.P97.Data C1.Triple	yes
+C1.P97.Data	C1/P97/Data.lean	371d7692472c4b704424ac6a3b1a10837e9751af5466c2156cfcd01f78870758	match	C1.Columns	yes
+C1.P97.Grid	C1/P97/Grid.lean	bcc7c1a616325be010eb7a696fd8e49af63f2b84c3db9ef73ec244e6ee3d2ee9	match	C1.P97.Root00 C1.P97.Root01 C1.P97.Root02 C1.P97.Root03 C1.P97.Root04 C1.P97.Root05 C1.P97.Root06 C1.P97.Root07 C1.P97.Root08 C1.P97.Root09 C1.P97.Root10 C1.P97.Root11 C1.P97.Reader	yes
+C1.P97.Reader	C1/P97/Reader.lean	7b3905eabe3e4ebb8e4ad962677c79c63ffd082429bc0c5ef0d9d82e59f92f5e	match	C1.P97.Word000 C1.P97.Word004 C1.P97.Word008 C1.P97.Word012	yes
+C1.P97.Root00	C1/P97/Root00.lean	9707dddf40bd5a24ab396b61f5f3efc172c3cc8733c10b6b6a92afd9be6d7718	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root01	C1/P97/Root01.lean	6347c175de6d38c8ebb025488202d8152e042e09b635db01d1d8ae76948f8e0c	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root02	C1/P97/Root02.lean	3324f8a50757c563bfc8a0dc2afc7285323fdb0b362c4ea987313b396677a273	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root03	C1/P97/Root03.lean	07a627ba9b77cce30dfbec9d20edf6d35a5e3a22035ebe55ecc53b0a58cb1f03	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root04	C1/P97/Root04.lean	b67dd263874637a53cedc7fd66d5a8573fc69df6cd4066cee5332f05e6b8c858	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root05	C1/P97/Root05.lean	c8ee16757560c8c5de85c1842ad452b90d17f934521d7a4ca94db43056aef987	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root06	C1/P97/Root06.lean	4ee1dc35bac9982232ad64a2d71dec99380b8b14e4b9a35872e71e8a749e2b29	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root07	C1/P97/Root07.lean	890a5b66b2544004e6f6ffb018804159eafc74f84d180ce378ec79d8142db5ba	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root08	C1/P97/Root08.lean	92e052597d451b46e564fc3c8e04dc9004d88bf8c72e3507b44e55d513206b06	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root09	C1/P97/Root09.lean	9fabdf6f1e913d49927afacd182b8c782a9bddc74ab45b7816b9478d24d0f24d	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root10	C1/P97/Root10.lean	13e7821d6696a4b5f17ffde80be74861516e36a5aad3b88b842721826b7b6a15	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Root11	C1/P97/Root11.lean	645c0dc1f4312badc4c238be024305ac14ef243bd60a1ad8c27071b1661b85a0	match	C1.P97.CubeData C1.Tree	yes
+C1.P97.Word000	C1/P97/Word000.lean	6025887357722401d37c5b0bff2a955169398e6e18d768640a9b45af9d75167c	match	C1.P97.Data C1.Arithmetic	yes
+C1.P97.Word004	C1/P97/Word004.lean	7a6e7d59b128f008386a61fa6b40d50d1df5d32cfc5ed4751495cc2f8fdd335b	match	C1.P97.Data C1.Arithmetic	yes
+C1.P97.Word008	C1/P97/Word008.lean	7fd68a496c98a4a65f1201a3dcdd0334319d9c595c6fd39fa01d2a4d0b6bac01	match	C1.P97.Data C1.Arithmetic	yes
+C1.P97.Word012	C1/P97/Word012.lean	7a846752c256fbc6589e85404aea387a1a24fc66e287118523b068fee2c35248	match	C1.P97.Data C1.Arithmetic	yes
+C1.Pair	C1/Pair.lean	60430e05553d44c53fd5f1e2dedfc2e2538303e0134fbdeefe2bef57b9984007	match	GridReader	yes
+C1.Tree	C1/Tree.lean	3eac720b813f7ff18bada8ee1999f3a3ae6ab2fb28eee7fb02cf611d4092f6e6	match	C1.Triple	yes
+C1.Triple	C1/Triple.lean	5d401c3dbe1766e3fd0600209481a596cc6387167babfc824749363aa09699e6	match	C1.Columns	yes
+Campaign.P47.Data	Campaign/P47/Data.lean	146d682d062ee875b4d25153bed03f669aa25c1799f13a01b24082c8121fe7fa	match	PortableChunks	yes
+Campaign.P47.Join0020	Campaign/P47/Join0020.lean	3a8b0c35ec58488f2ec9e93301a8f4d09f9d74916b33dcf55e3ba9b16232e2f4	match	Campaign.P47.Data Campaign.P47.Leaf0014 Campaign.P47.Leaf0015	yes
+Campaign.P47.Join0021	Campaign/P47/Join0021.lean	875b516b134dc293873f11f27789d84795fd2e4cd94410fb25dc154b7d375f7c	match	Campaign.P47.Data Campaign.P47.Join0020	yes
+Campaign.P47.Join0022	Campaign/P47/Join0022.lean	632415aa06cf79f2ea69f464ccccf941b50a460ba32f2b0973a1eedc253ab791	match	Campaign.P47.Data Campaign.P47.Leaf0019 Campaign.P47.Leaf0018 Campaign.P47.Leaf0017 Campaign.P47.Leaf0016 Campaign.P47.Join0021	yes
+Campaign.P47.Leaf0014	Campaign/P47/Leaf0014.lean	8c2a6a8c321ddc1d5becf204bbb2d4e3373e0489e04f2ecb28468de311009056	match	Campaign.P47.Data	yes
+Campaign.P47.Leaf0015	Campaign/P47/Leaf0015.lean	3141da3b664972e29a5a6dfa1e0b3660ec6587c076ffaa9a837fc0804db2a51b	match	Campaign.P47.Data	yes
+Campaign.P47.Leaf0016	Campaign/P47/Leaf0016.lean	e17b273f271c23ca3fdde8e41468b1016662b8267d9fcdda7ab25266f3a1f99b	match	Campaign.P47.Data	yes
+Campaign.P47.Leaf0017	Campaign/P47/Leaf0017.lean	222ec654828bd904a46e044c9a84b948908e26d0ba2ce03fbf04c13f5f30af1f	match	Campaign.P47.Data	yes
+Campaign.P47.Leaf0018	Campaign/P47/Leaf0018.lean	fbd6c5bc202db01fb8c571346aad820a932248d2db9e29f0ce2a95df8c8a1474	match	Campaign.P47.Data	yes
+Campaign.P47.Leaf0019	Campaign/P47/Leaf0019.lean	9a9ce724e4445a3cedc8c6d2bc84071064459e1f99e543ef66a775c036243954	match	Campaign.P47.Data	yes
+Campaign.P47.Row000	Campaign/P47/Row000.lean	60cd6ba1052943ca7d98885a2d0bb569d9c8c3377e401b8b076b7e8ac17c0a4b	match	Campaign.P47.Data	yes
+Campaign.P47.Row001	Campaign/P47/Row001.lean	7c1034950dcd1291fbe9a1f0909e2b2f0e02b90762884c7f8834160c0a5a2b05	match	Campaign.P47.Data	yes
+Campaign.P47.Row002	Campaign/P47/Row002.lean	6a10b2a3188a66fb655dd0247e96c3c7017f8f2ce4c667fe0400227fd309c280	match	Campaign.P47.Data	yes
+Campaign.P47.Row003	Campaign/P47/Row003.lean	c2a7a15ab81656ef46ba924b2a58b6df69909090ef627f1c09ffa3901e8a4c62	match	Campaign.P47.Data	yes
+Campaign.P47.Row004	Campaign/P47/Row004.lean	4d32142104ebba8f48114b989566eccb9a2ad01ace394eec251ce99cd9569c7d	match	Campaign.P47.Data	yes
+Campaign.P47.Row005	Campaign/P47/Row005.lean	5241fbcf75ce998fad9dad88b8e1be35f27bf117d5a576a05fff77a4300b9c3f	match	Campaign.P47.Data	yes
+Campaign.P47.Row006	Campaign/P47/Row006.lean	9b8d5d567b87f2281e1806b20bd641f5b0852c9942898e7ecdbb9da258950959	match	Campaign.P47.Data	yes
+Campaign.P47.Row007	Campaign/P47/Row007.lean	5fdeb07741daf05fc96d5ef65da8dbab6b1e172a1732c4783e392d81121403ff	match	Campaign.P47.Data	yes
+Campaign.P47.Row008	Campaign/P47/Row008.lean	da1b78315e3e46b6a7f74ade3896ca70611bd023a3c61dcc7de370417b367fe5	match	Campaign.P47.Data	yes
+Campaign.P47.Row009	Campaign/P47/Row009.lean	9710f2eb9c2211fef82506a399499b67a9cc053085bf8f1a76b5110e25bdcae2	match	Campaign.P47.Data	yes
+Campaign.P47.Row010	Campaign/P47/Row010.lean	71a2e473bf13b67e6992529640e6114f1dbb1f7e2b595deef8dc6dc96d28e8ed	match	Campaign.P47.Data	yes
+Campaign.P47.Row011	Campaign/P47/Row011.lean	d817679a3d7e25ddd8b45ec533bb346bc259d28d99d8843959b8cc273c661c8c	match	Campaign.P47.Data	yes
+Campaign.P47.Rows	Campaign/P47/Rows.lean	fe635f1b96aef7175f24d9571ac6fbb72e464fc8a0d1d6b515b5989ff32782ce	match	Campaign.P47.Row000 Campaign.P47.Row001 Campaign.P47.Row002 Campaign.P47.Row003 Campaign.P47.Row004 Campaign.P47.Row005 Campaign.P47.Row006 Campaign.P47.Row007 Campaign.P47.Row008 Campaign.P47.Row009 Campaign.P47.Row010 Campaign.P47.Row011	yes
+Campaign.P47.Seal	Campaign/P47/Seal.lean	aad420bb811fe9c51889a5580101ed73f44ba30ea282920186d26643cc102533	match	Campaign.P47.Rows Campaign.P47.Join0022 Cover43	yes
+Campaign.P53.Data	Campaign/P53/Data.lean	46bbeeed9fba300e1ffc245bddf591abac16512e6c4f6113d81ba14bc718c564	match	PortableChunks	yes
+Campaign.P53.Join0018	Campaign/P53/Join0018.lean	403ec30a0de57f4c9f337f71ce13bf37499146c44f43a0595c620aafd7984f03	match	Campaign.P53.Data Campaign.P53.Leaf0017 Campaign.P53.Leaf0016	yes
+Campaign.P53.Leaf0016	Campaign/P53/Leaf0016.lean	7265622af822a023ca22f09f9a7e38c366da2fe479cbc4dbfe89f9d9906e644a	match	Campaign.P53.Data	yes
+Campaign.P53.Leaf0017	Campaign/P53/Leaf0017.lean	177f8bb576922de4defb8436c10637cedc8cd2a4a94d21ddebf332412c345e49	match	Campaign.P53.Data	yes
+Campaign.P53.Row000	Campaign/P53/Row000.lean	9c8374a9f520cbd86c556ea7f96ae89200f1c1cd6977a12f6cae947ab2dd5bee	match	Campaign.P53.Data	yes
+Campaign.P53.Row001	Campaign/P53/Row001.lean	e3990f8f55c9ee2a6a16eebb4980524df74ca4592888f11b478a6a4644a35564	match	Campaign.P53.Data	yes
+Campaign.P53.Row002	Campaign/P53/Row002.lean	9fda8506c896c8786d3b298a34694f00aa29ad1b9ee2150f090db410cacfe230	match	Campaign.P53.Data	yes
+Campaign.P53.Row003	Campaign/P53/Row003.lean	96f24eaa3f0013dc1dbe47881bdc1e7aa3ab4d69e3be5824e7ff5fdc3e3419df	match	Campaign.P53.Data	yes
+Campaign.P53.Row004	Campaign/P53/Row004.lean	37920dc83a848d8ffb44c07888c38a93c0199638bae80d9686b110118cb49b8c	match	Campaign.P53.Data	yes
+Campaign.P53.Row005	Campaign/P53/Row005.lean	7d3abe7cfca647b412f00fca35be4f82cd140bd85baeece34ffd6bdb1f205712	match	Campaign.P53.Data	yes
+Campaign.P53.Row006	Campaign/P53/Row006.lean	3397728b61ebca7d95a2eca8def2e2a7a4850d26ad78ccdb714fca61fa7de01b	match	Campaign.P53.Data	yes
+Campaign.P53.Row007	Campaign/P53/Row007.lean	17c4bebee841263bf4f5c3bbca02ca0031575d0ff50e5c4b5cdc112e747d24ac	match	Campaign.P53.Data	yes
+Campaign.P53.Row008	Campaign/P53/Row008.lean	578f50164e5f4051bd54d553524268647e18f3a7ee876d4cdfac9f7537b55279	match	Campaign.P53.Data	yes
+Campaign.P53.Row009	Campaign/P53/Row009.lean	beb4bf8ec27321baefb480688eee4f674f3e18a1fe8b3a880b989531503069b5	match	Campaign.P53.Data	yes
+Campaign.P53.Row010	Campaign/P53/Row010.lean	c299a3ed864c116fc1d052a9801f803c55e62148018cf4a4368c08ae4eeaea12	match	Campaign.P53.Data	yes
+Campaign.P53.Row011	Campaign/P53/Row011.lean	02a67a748d96d262bc5619f4e386c72d7ae76a9543b92565cb0bd49245704707	match	Campaign.P53.Data	yes
+Campaign.P53.Row012	Campaign/P53/Row012.lean	670fb802c3e002d4aba00a529ba0bae031475bee0f04e341cdb387c9cac76472	match	Campaign.P53.Data	yes
+Campaign.P53.Row013	Campaign/P53/Row013.lean	de80b443c428c9333e4567a6524ecec6c28c44f7eb5923c870fd3b2f2ccf647f	match	Campaign.P53.Data	yes
+Campaign.P53.Rows	Campaign/P53/Rows.lean	404160cbd9774788f60fcccd1fd35a81f2dc0303fd73c87843c7e1e74daba745	match	Campaign.P53.Row000 Campaign.P53.Row001 Campaign.P53.Row002 Campaign.P53.Row003 Campaign.P53.Row004 Campaign.P53.Row005 Campaign.P53.Row006 Campaign.P53.Row007 Campaign.P53.Row008 Campaign.P53.Row009 Campaign.P53.Row010 Campaign.P53.Row011 Campaign.P53.Row012 Campaign.P53.Row013	yes
+Campaign.P53.Seal	Campaign/P53/Seal.lean	b5b8d117660e1b2fa2e1086749b7fb702bc504b194221c93619331426b510063	match	Campaign.P53.Rows Campaign.P53.Join0018 Campaign.P47.Seal	yes
+Campaign.P59.Data	Campaign/P59/Data.lean	d21c0a27bf4126308a2c22aaeaa02f5bac2d53b90539b1242910d2999a13e639	match	PortableChunks	yes
+Campaign.P59.Join0019	Campaign/P59/Join0019.lean	4018cbf38e1072c0a88fc7826f72fafa1d4d4915429c4f8ac29a94404e9c159f	match	Campaign.P59.Data Campaign.P59.Leaf0018 Campaign.P59.Leaf0017	yes
+Campaign.P59.Leaf0017	Campaign/P59/Leaf0017.lean	9ae6db26660260dba8bf0fb5b44acd55435c0d6e49c776177c1ed65261141886	match	Campaign.P59.Data	yes
+Campaign.P59.Leaf0018	Campaign/P59/Leaf0018.lean	dbfdb74e58d6d495aaf1286286525d36e91de45b66782d43ab512ce1b393784d	match	Campaign.P59.Data	yes
+Campaign.P59.Row000	Campaign/P59/Row000.lean	6e67dc8af52bd21230e497d79bc118d107bbaede1980d09e11bb676385a8a51a	match	Campaign.P59.Data	yes
+Campaign.P59.Row001	Campaign/P59/Row001.lean	215ad4852ece430002789a730d19b0a0b8c714b4c99430ff176ad6ea158c7a06	match	Campaign.P59.Data	yes
+Campaign.P59.Row002	Campaign/P59/Row002.lean	21ca6500bd3a3300f2c9d9ad5a3c03fcd1974de01b302e5b4e37c4c05db3529b	match	Campaign.P59.Data	yes
+Campaign.P59.Row003	Campaign/P59/Row003.lean	4fc033722635f1eabc0311f68e2b9da8f9b4dd9a3027d698268ff14ce978190a	match	Campaign.P59.Data	yes
+Campaign.P59.Row004	Campaign/P59/Row004.lean	cae66e292d9dc6a3004799cb43de8bd639b9482cd4191f0ebb629e6cf92701a6	match	Campaign.P59.Data	yes
+Campaign.P59.Row005	Campaign/P59/Row005.lean	2c4eac246d6587b855c4fe87d3a7c52959c4fec519146563108dde6dc86ab844	match	Campaign.P59.Data	yes
+Campaign.P59.Row006	Campaign/P59/Row006.lean	93f73831a5c4e443f86f490f21b405060a2b5910cee55938c272fe06cd3af37e	match	Campaign.P59.Data	yes
+Campaign.P59.Row007	Campaign/P59/Row007.lean	8f4f9022962f3be8e1ec1141d306f3399a38857a7aaac4968556766c7396a62c	match	Campaign.P59.Data	yes
+Campaign.P59.Row008	Campaign/P59/Row008.lean	f005c8b9c4a00c350d5be77570d22eb9f35e8096a065a21450d9959c145c43a7	match	Campaign.P59.Data	yes
+Campaign.P59.Row009	Campaign/P59/Row009.lean	c7ba577f6d4780b28992ad8ffda9b90e7d77d2f655f09bc6525456e748f392cd	match	Campaign.P59.Data	yes
+Campaign.P59.Row010	Campaign/P59/Row010.lean	9b7d794cf15388299b456a081e523a9a8457e501a14ddc5780b98daab7a6b8e0	match	Campaign.P59.Data	yes
+Campaign.P59.Row011	Campaign/P59/Row011.lean	12c8350aac2b1d637338cf89fef325a71fbc014d522c029df4785bdca39ba974	match	Campaign.P59.Data	yes
+Campaign.P59.Row012	Campaign/P59/Row012.lean	5cd10811e9a6309b29a6e9c2f7189f6592b4523ef09c141255f0e7fdb233bcc9	match	Campaign.P59.Data	yes
+Campaign.P59.Row013	Campaign/P59/Row013.lean	e9cef3b9d1b93032ea66653705d61c7d0dda59423a620da97f7d7d9222ea6c07	match	Campaign.P59.Data	yes
+Campaign.P59.Row014	Campaign/P59/Row014.lean	1946b791ed937ed34a8328c5fad05df2417b60952dd660d993f0e55339910595	match	Campaign.P59.Data	yes
+Campaign.P59.Rows	Campaign/P59/Rows.lean	7b09c02bfd5017568565bcd084997a562de12a7ec4d608bcfdfa5617fd19dcd4	match	Campaign.P59.Row000 Campaign.P59.Row001 Campaign.P59.Row002 Campaign.P59.Row003 Campaign.P59.Row004 Campaign.P59.Row005 Campaign.P59.Row006 Campaign.P59.Row007 Campaign.P59.Row008 Campaign.P59.Row009 Campaign.P59.Row010 Campaign.P59.Row011 Campaign.P59.Row012 Campaign.P59.Row013 Campaign.P59.Row014	yes
+Campaign.P59.Seal	Campaign/P59/Seal.lean	e8d12d679ac9e736416e178e6c92192f73f233e636b6b75bb2e97cd46c615027	match	Campaign.P59.Rows Campaign.P59.Join0019 Campaign.P53.Seal	yes
+Campaign.P61.Data	Campaign/P61/Data.lean	41aacdd326d1a1c31ebbc969567accf4f0e3d941f773b79f5daba5f2194968f7	match	PortableChunks	yes
+Campaign.P61.Join0020	Campaign/P61/Join0020.lean	9f688b0af9066fcdaf5089a1c7e01660235ab148c99f4f1d046fcce7aa30f859	match	Campaign.P61.Data Campaign.P61.Leaf0019 Campaign.P61.Leaf0018	yes
+Campaign.P61.Leaf0018	Campaign/P61/Leaf0018.lean	be1ec8fe69a02e0865c21f54e5f22b9bbc31c66780de3cf8036cbaa0630ba2f7	match	Campaign.P61.Data	yes
+Campaign.P61.Leaf0019	Campaign/P61/Leaf0019.lean	0161832d1fa212be7a5c2c30fefb0c4b3ebc4a2e538faf083109169dec392db5	match	Campaign.P61.Data	yes
+Campaign.P61.Row000	Campaign/P61/Row000.lean	321a3016c94d3d6b9e4947cb24ce03043fd5223099c8b55868d216634d78e131	match	Campaign.P61.Data	yes
+Campaign.P61.Row001	Campaign/P61/Row001.lean	64b3ea6fac79c0dfa3239336425decc1ec62b1d1339b2e60df4fd4cd38166940	match	Campaign.P61.Data	yes
+Campaign.P61.Row002	Campaign/P61/Row002.lean	2ca10b18a5f0335506660298a2f5cd1e64d881ba6f939650cc0783232acc087b	match	Campaign.P61.Data	yes
+Campaign.P61.Row003	Campaign/P61/Row003.lean	8cf2bc998e6a907f4bd6211937b6006c851ffde5396ca9cbd1fac688a49fa9af	match	Campaign.P61.Data	yes
+Campaign.P61.Row004	Campaign/P61/Row004.lean	6d4199953c1560b9af6fb1ff6a0a540ed5c2cf4574ea5dad00cc85654518b2a0	match	Campaign.P61.Data	yes
+Campaign.P61.Row005	Campaign/P61/Row005.lean	e65b96cab17797d828e5c667fbb9d9ab32c27dd1e275a7aef3a2893ef7d359a8	match	Campaign.P61.Data	yes
+Campaign.P61.Row006	Campaign/P61/Row006.lean	40e51c0dd56ccd2a600a4c58a545e22e1e413e5f078f2de09166e444b07ace46	match	Campaign.P61.Data	yes
+Campaign.P61.Row007	Campaign/P61/Row007.lean	a8a5eaa2343d0e0a003999338b807d4ea8cdcf84f87ff1004f42c2a94ca93991	match	Campaign.P61.Data	yes
+Campaign.P61.Row008	Campaign/P61/Row008.lean	3bced47582cfa2b5e4aa4fd6cac048782a0f317c9172a5d386a18dbb98fd97bb	match	Campaign.P61.Data	yes
+Campaign.P61.Row009	Campaign/P61/Row009.lean	3a5554044073df98956d5c3061242801cfa49e28d603894e00b1b95efe7a5d3d	match	Campaign.P61.Data	yes
+Campaign.P61.Row010	Campaign/P61/Row010.lean	0786d0467eb65d3a1213c6654d439aa04a4606898c3b17a1588dd5cb3f5d8045	match	Campaign.P61.Data	yes
+Campaign.P61.Row011	Campaign/P61/Row011.lean	a0bc3c0a4a053d2e644cc90515ba4770d4418ed893796c4e09259b2b70efac83	match	Campaign.P61.Data	yes
+Campaign.P61.Row012	Campaign/P61/Row012.lean	62590a721c79fcded1364a2f11c7c8d20d5c111029be2b62fa79a1a753165ad8	match	Campaign.P61.Data	yes
+Campaign.P61.Row013	Campaign/P61/Row013.lean	e5f37d6a8318e3261a21548eccce1a71fb459ea84d22641c330d4158c27c09ad	match	Campaign.P61.Data	yes
+Campaign.P61.Row014	Campaign/P61/Row014.lean	8b8acd15042eb2e58266e7e7f0d36ca66d7511e1d80a6786101f2ac0c71bff22	match	Campaign.P61.Data	yes
+Campaign.P61.Row015	Campaign/P61/Row015.lean	fd228ebd3449105427e1672c50cb048fef2df4ad5ac9b95db679b8413af2a9ea	match	Campaign.P61.Data	yes
+Campaign.P61.Rows	Campaign/P61/Rows.lean	2b0d1f9cc39da6e9f244282d906d570dce2d684cd9024f62d9dd9474b8b3540b	match	Campaign.P61.Row000 Campaign.P61.Row001 Campaign.P61.Row002 Campaign.P61.Row003 Campaign.P61.Row004 Campaign.P61.Row005 Campaign.P61.Row006 Campaign.P61.Row007 Campaign.P61.Row008 Campaign.P61.Row009 Campaign.P61.Row010 Campaign.P61.Row011 Campaign.P61.Row012 Campaign.P61.Row013 Campaign.P61.Row014 Campaign.P61.Row015	yes
+Campaign.P61.Seal	Campaign/P61/Seal.lean	9a25862d08e88d19a3f1be9854729233f76a595969f2e6a8ce3ba9c8f9adc002	match	Campaign.P61.Rows Campaign.P61.Join0020 Campaign.P59.Seal	yes
+Campaign.P67.Data	Campaign/P67/Data.lean	8175c417a5aad266652b5919312367b87209539c999917bb03fa602872681611	match	PortableChunks	yes
+Campaign.P67.Join0023	Campaign/P67/Join0023.lean	0517ea70c4ee3738fb0c061d5ae805db3d645a65e41aff7cc788e2e2f7d13476	match	Campaign.P67.Data Campaign.P67.Leaf0022 Campaign.P67.Leaf0021 Campaign.P67.Leaf0020 Campaign.P67.Leaf0019	yes
+Campaign.P67.Leaf0019	Campaign/P67/Leaf0019.lean	08cc7c1fb0ceda8c067aed0234aa8a6c53df5d401a7b39abefdcf4c9494e78b0	match	Campaign.P67.Data	yes
+Campaign.P67.Leaf0020	Campaign/P67/Leaf0020.lean	f7de021aa9aba5ab97313a9616f366e3332a5709c225e1eed656398d3c575da9	match	Campaign.P67.Data	yes
+Campaign.P67.Leaf0021	Campaign/P67/Leaf0021.lean	a10b28e7344af212a714d367f2532fc09cc315e3a2fa8d010216040a284e4353	match	Campaign.P67.Data	yes
+Campaign.P67.Leaf0022	Campaign/P67/Leaf0022.lean	fdf235ba9177041de17dbbe404d4a4bd42903e81e6b7e07fc959f012cc0a0887	match	Campaign.P67.Data	yes
+Campaign.P67.Row000	Campaign/P67/Row000.lean	9120d1687ff6e9aac0d2a7af6fdb00cb5c80450f24aba99450e6c12c07c34163	match	Campaign.P67.Data	yes
+Campaign.P67.Row001	Campaign/P67/Row001.lean	bb40536b60879dd843226d60bdb5b46d53ddb1b545ac67b74e207073ab91ad0d	match	Campaign.P67.Data	yes
+Campaign.P67.Row002	Campaign/P67/Row002.lean	4f13bb358f625d31772be0afb855dcd473f18c5d875a12170da4ae6329c94ab4	match	Campaign.P67.Data	yes
+Campaign.P67.Row003	Campaign/P67/Row003.lean	be9417a797eda2e605b3813228553252377d39bc75a3364a45d9d9b1758c65ed	match	Campaign.P67.Data	yes
+Campaign.P67.Row004	Campaign/P67/Row004.lean	9bcf1675777ebca9f532bafeb8bb1130685f9147015d74a15d22069974c546f7	match	Campaign.P67.Data	yes
+Campaign.P67.Row005	Campaign/P67/Row005.lean	273f0d5c0e62032168a922c480bf96b811a9ecaa47ffd3744486215d8630173d	match	Campaign.P67.Data	yes
+Campaign.P67.Row006	Campaign/P67/Row006.lean	8834e3c70a250fae0b9a3eca806a5de8fbc5a667bd72a63255ece00bfb22a0ab	match	Campaign.P67.Data	yes
+Campaign.P67.Row007	Campaign/P67/Row007.lean	333dc886d0e8bc9e0a42e353fe09a60984aa7af96079a22b25d64c68db3c3e32	match	Campaign.P67.Data	yes
+Campaign.P67.Row008	Campaign/P67/Row008.lean	7e388fe1faaf6c15758b769b2fe989770d0cee8a12049ab5ca3dd6ed9401d2ea	match	Campaign.P67.Data	yes
+Campaign.P67.Row009	Campaign/P67/Row009.lean	df08008dc3e7e428d4797e2c83098d3910c0ac00ba32f9ccde695024154b5d53	match	Campaign.P67.Data	yes
+Campaign.P67.Row010	Campaign/P67/Row010.lean	022e755a664380de626a9f46e35f3cf283b992100bc05abfa705d5a40fd29976	match	Campaign.P67.Data	yes
+Campaign.P67.Row011	Campaign/P67/Row011.lean	ac071248b817aaa2394a522db6527705d677db73166c046470a08a98167fcd1c	match	Campaign.P67.Data	yes
+Campaign.P67.Row012	Campaign/P67/Row012.lean	07529487e0a8791d14261005e201d53c9e4b8c02975b0f57c1bc7c4acea7a39d	match	Campaign.P67.Data	yes
+Campaign.P67.Row013	Campaign/P67/Row013.lean	f26e8b7ce4b3b19bb1ef04007eb9131279f98f0451499dfa57533690bbc77085	match	Campaign.P67.Data	yes
+Campaign.P67.Row014	Campaign/P67/Row014.lean	05a7a33aae8cb11124c431ba252c47098d2aa8f933e82962b9099c10fe8b072e	match	Campaign.P67.Data	yes
+Campaign.P67.Row015	Campaign/P67/Row015.lean	603cbe66481af813b1e4df70e1753154e6a2d9fc089f7c7c0197fbe8e8d0cc94	match	Campaign.P67.Data	yes
+Campaign.P67.Row016	Campaign/P67/Row016.lean	24bd4ef4fdef3b2455805f883514ea9c71e171cc42196e69d73449bed7c1e4f3	match	Campaign.P67.Data	yes
+Campaign.P67.Rows	Campaign/P67/Rows.lean	586495e6c646e1fa63df332edc33c2382879d83003c953074f0cf9a61730d3dd	match	Campaign.P67.Row000 Campaign.P67.Row001 Campaign.P67.Row002 Campaign.P67.Row003 Campaign.P67.Row004 Campaign.P67.Row005 Campaign.P67.Row006 Campaign.P67.Row007 Campaign.P67.Row008 Campaign.P67.Row009 Campaign.P67.Row010 Campaign.P67.Row011 Campaign.P67.Row012 Campaign.P67.Row013 Campaign.P67.Row014 Campaign.P67.Row015 Campaign.P67.Row016	yes
+Campaign.P67.Seal	Campaign/P67/Seal.lean	a26e513e6fcf16e4215cf16ac87401a22b1e175ba788143a993a4520580950ad	match	Campaign.P67.Rows Campaign.P67.Join0023 Campaign.P61.Seal	yes
+Campaign.P71.Data	Campaign/P71/Data.lean	d1999b0fd687945d0643c19daddf69c811d46caf2fd2b8ab7afa13991c704d30	match	PortableChunks	yes
+Campaign.P71.Join0023	Campaign/P71/Join0023.lean	0372c48c1e869217838a67e1b9b6620ca14810f5504fc78aad8eea491b6778a5	match	Campaign.P71.Data Campaign.P71.Leaf0022 Campaign.P71.Leaf0021 Campaign.P71.Leaf0020	yes
+Campaign.P71.Leaf0020	Campaign/P71/Leaf0020.lean	12da2c857266d949d8b69de40027ec0756eb9f454c75a7d07464a16637dea024	match	Campaign.P71.Data	yes
+Campaign.P71.Leaf0021	Campaign/P71/Leaf0021.lean	176d685901f07e3b06175e42d429b95466cf087ffd8593522d4bae0ad7ae3299	match	Campaign.P71.Data	yes
+Campaign.P71.Leaf0022	Campaign/P71/Leaf0022.lean	3f2187e03836703c93f83afdd8bd203a3cb4a6e564f547ef729c1e16cf9977eb	match	Campaign.P71.Data	yes
+Campaign.P71.Row000	Campaign/P71/Row000.lean	e61fbe21174a4f37ebd2967916f116958c9b848117dbcab78e91d0407a9c03b3	match	Campaign.P71.Data	yes
+Campaign.P71.Row001	Campaign/P71/Row001.lean	7ae094f8b1d0654fae06b88730c5b80555088947fec060bd89d2132dfb04f28a	match	Campaign.P71.Data	yes
+Campaign.P71.Row002	Campaign/P71/Row002.lean	2c15041520d592e397214192687d7ac4c1c020db1ef1803fb1da6816cf61645c	match	Campaign.P71.Data	yes
+Campaign.P71.Row003	Campaign/P71/Row003.lean	7676060c923925e62ab24c8db03c979c120a2f2841eaa2fa68869d27db94c625	match	Campaign.P71.Data	yes
+Campaign.P71.Row004	Campaign/P71/Row004.lean	73eb9d9d96cc9f3d43b13bdfaaccf468dfae0b870d9654c68dfad0b01285c216	match	Campaign.P71.Data	yes
+Campaign.P71.Row005	Campaign/P71/Row005.lean	c1977cb605e8e78c89dc8ae58ad68bb6b0eef063cfb0f2e28d77991bc87e2357	match	Campaign.P71.Data	yes
+Campaign.P71.Row006	Campaign/P71/Row006.lean	bd70f8ce4736bd9f362af72575087a8a68177c96ef67afeecf9ecf626e393d41	match	Campaign.P71.Data	yes
+Campaign.P71.Row007	Campaign/P71/Row007.lean	8aaa0ab22614729c08d929efde6bf40a8402c59533279dee23c14b29e4b1312e	match	Campaign.P71.Data	yes
+Campaign.P71.Row008	Campaign/P71/Row008.lean	c5a2d5d364330c124c175db82803d8fce2aae5c7ff6d9547df050f462357f308	match	Campaign.P71.Data	yes
+Campaign.P71.Row009	Campaign/P71/Row009.lean	a216711913af8426104944e6b3b0453d153d048e7e5c4df57c4395d718120b6e	match	Campaign.P71.Data	yes
+Campaign.P71.Row010	Campaign/P71/Row010.lean	979321682efa6126e9b45dfbb40cc5cf12a1be7a234cb6c68003e4b3a65e9d53	match	Campaign.P71.Data	yes
+Campaign.P71.Row011	Campaign/P71/Row011.lean	df1127804912de3a97d64d53da4d8774bda4f83efe17ec62b079905b3f31cac5	match	Campaign.P71.Data	yes
+Campaign.P71.Row012	Campaign/P71/Row012.lean	70c106d54dd9340118cef92de35c6f29cbebb45d85c57771f4fbb6efefc2f6fc	match	Campaign.P71.Data	yes
+Campaign.P71.Row013	Campaign/P71/Row013.lean	e60d792fb6fa1d4bf0204ee7b06558f11123232ca7dc56bbb14fac24e90ad35a	match	Campaign.P71.Data	yes
+Campaign.P71.Row014	Campaign/P71/Row014.lean	6c9fc0dfceb31ba2585b847bfb5e30fd2b252759971b872b6454dd18b9b33b23	match	Campaign.P71.Data	yes
+Campaign.P71.Row015	Campaign/P71/Row015.lean	8ca961a605eefd8ef60c61f22ada86aba4aaab88d25c9c929149a36e07e67efe	match	Campaign.P71.Data	yes
+Campaign.P71.Row016	Campaign/P71/Row016.lean	8d9869fd07ee9d1a1234049b5447565dbf1c713c3caee4df8f674e495e738d7a	match	Campaign.P71.Data	yes
+Campaign.P71.Row017	Campaign/P71/Row017.lean	b8d654ab6d4692ddee2f5111aca0bf78327ed4f5bdab19cf4c4d2bcf7a153725	match	Campaign.P71.Data	yes
+Campaign.P71.Rows	Campaign/P71/Rows.lean	c23e1df8f9811e04211bc8f7b65eea9b6fd99c0e251e8eb803854e26da642500	match	Campaign.P71.Row000 Campaign.P71.Row001 Campaign.P71.Row002 Campaign.P71.Row003 Campaign.P71.Row004 Campaign.P71.Row005 Campaign.P71.Row006 Campaign.P71.Row007 Campaign.P71.Row008 Campaign.P71.Row009 Campaign.P71.Row010 Campaign.P71.Row011 Campaign.P71.Row012 Campaign.P71.Row013 Campaign.P71.Row014 Campaign.P71.Row015 Campaign.P71.Row016 Campaign.P71.Row017	yes
+Campaign.P71.Seal	Campaign/P71/Seal.lean	74f66ceb75556045b03432af853c81ae804616c2c9620d7033c3a44936d427d7	match	Campaign.P71.Rows Campaign.P71.Join0023 Campaign.P67.Seal	yes
+Campaign.P73.Data	Campaign/P73/Data.lean	2230c068acf3d6d087cba38664c7d7e680beaaef11ed74366f4238eb106a7f79	match	PortableChunks	yes
+Campaign.P73.Join0027	Campaign/P73/Join0027.lean	808beb42a2a6342a6ab2c669bf47cd73d610affdf5ba98b92d6367b6dd77d06a	match	Campaign.P73.Data Campaign.P73.Leaf0026 Campaign.P73.Leaf0025 Campaign.P73.Leaf0024 Campaign.P73.Leaf0023 Campaign.P73.Leaf0022 Campaign.P73.Leaf0021	yes
+Campaign.P73.Leaf0021	Campaign/P73/Leaf0021.lean	c743989ae432326fff0f890b5edb6462d9614bda8a7cd3e023c13308b89a4f24	match	Campaign.P73.Data	yes
+Campaign.P73.Leaf0022	Campaign/P73/Leaf0022.lean	f6b2c65b065b8c6ae06d6d1cdcad99388d8489122ffd1d185a03ac006ee163a9	match	Campaign.P73.Data	yes
+Campaign.P73.Leaf0023	Campaign/P73/Leaf0023.lean	02ce9916bbd4afc66b81508a4331f696dbf7fcf6f4edfdea4cc73f2c111562b2	match	Campaign.P73.Data	yes
+Campaign.P73.Leaf0024	Campaign/P73/Leaf0024.lean	d3ac82ea182d34bdd568a7436ff51ed9503f681e8045ccfae8514c124e7a286d	match	Campaign.P73.Data	yes
+Campaign.P73.Leaf0025	Campaign/P73/Leaf0025.lean	9ffc0f31b58693f74ba4ea5e94258f472347849b8eb725af884018592f72afc8	match	Campaign.P73.Data	yes
+Campaign.P73.Leaf0026	Campaign/P73/Leaf0026.lean	4bee0c3f56ebc220ee414d53055e5ceb2b7cd413a5388c55adb9ebb30eab576a	match	Campaign.P73.Data	yes
+Campaign.P73.Row000	Campaign/P73/Row000.lean	02078b5bc3214edd4941ca717dcdeca111170a1bf8e45fa7785b26e72b63f1fe	match	Campaign.P73.Data	yes
+Campaign.P73.Row001	Campaign/P73/Row001.lean	d70b13c02f5f16643bcb9bb8c2079734eee10a58e9acd820de80766d33eb75df	match	Campaign.P73.Data	yes
+Campaign.P73.Row002	Campaign/P73/Row002.lean	bc9be1e9ddc9ec62ba01d95fdc7b9911eb598fb7b95106988cbdda646ed781a0	match	Campaign.P73.Data	yes
+Campaign.P73.Row003	Campaign/P73/Row003.lean	df6051196ee1ce84f2c860c555515e77d09e187a4eec4517ca6978ff4c722669	match	Campaign.P73.Data	yes
+Campaign.P73.Row004	Campaign/P73/Row004.lean	0d6290457e2c6400c6214127cb20fe56b7e6614fc8ee6fbaf29cf58851b22e3a	match	Campaign.P73.Data	yes
+Campaign.P73.Row005	Campaign/P73/Row005.lean	b2af938849784d0bb4f83b5253538cadbf3d2ee09e06f3389d36d7fcc6a007dd	match	Campaign.P73.Data	yes
+Campaign.P73.Row006	Campaign/P73/Row006.lean	32e9e38894d01b6e6eb36f1af6262830e4de6e644547d4dd0774877fadf2c8c2	match	Campaign.P73.Data	yes
+Campaign.P73.Row007	Campaign/P73/Row007.lean	e3d8538c5e78fca29e63e3aeae99e76c6c6dc966dde6a4c4cb9f4c520b704204	match	Campaign.P73.Data	yes
+Campaign.P73.Row008	Campaign/P73/Row008.lean	86260f41f4e6b97cc5761b8733db483e7303378d36ce956e31ffa45c2bf76743	match	Campaign.P73.Data	yes
+Campaign.P73.Row009	Campaign/P73/Row009.lean	08a7c7ba030c4544b718d208f1a8c652bd82811627ffcebbc927cb81ab7616e7	match	Campaign.P73.Data	yes
+Campaign.P73.Row010	Campaign/P73/Row010.lean	2998a2d9a7b683248d5a9f302075c8dc7ca4c0978fe0dd8b81d9d226bb5d5933	match	Campaign.P73.Data	yes
+Campaign.P73.Row011	Campaign/P73/Row011.lean	89ebc060a376a27532760279d102f2add9ed824d43575d9881efcff0c8b07c22	match	Campaign.P73.Data	yes
+Campaign.P73.Row012	Campaign/P73/Row012.lean	a4f8e7558ea3bb08c98aa67bc58efb9cbc1f975531bf8295baccc157b0841ac9	match	Campaign.P73.Data	yes
+Campaign.P73.Row013	Campaign/P73/Row013.lean	1f06d226f98c312e4dbb5587f4d10088c8eacfd9e7a1ae941de2ca50e2e43fdb	match	Campaign.P73.Data	yes
+Campaign.P73.Row014	Campaign/P73/Row014.lean	b6098bca9f48268b46617eda51286e20e2b1ed56355704da4747827f6b11d5b3	match	Campaign.P73.Data	yes
+Campaign.P73.Row015	Campaign/P73/Row015.lean	f6358ba770475f670cbe6ab80fbb95190acc5f6bb98d6482cb9a1076c11d8281	match	Campaign.P73.Data	yes
+Campaign.P73.Row016	Campaign/P73/Row016.lean	86e525c6fb1bd6a4ca3ec51738b5497edff189e2d02558e45f18cb5388441431	match	Campaign.P73.Data	yes
+Campaign.P73.Row017	Campaign/P73/Row017.lean	4ab7504801faf83122ca65c92dc51908b7483cc7cbec8929c6742575918ac667	match	Campaign.P73.Data	yes
+Campaign.P73.Row018	Campaign/P73/Row018.lean	25e6ba86c1458d012808929a1259132cb639267a4e5ac78c076069b231cd020a	match	Campaign.P73.Data	yes
+Campaign.P73.Rows	Campaign/P73/Rows.lean	54f7b12ef98f0913a414a1e9ef797db75e5ab3f8999939870f3d28984d2f30c9	match	Campaign.P73.Row000 Campaign.P73.Row001 Campaign.P73.Row002 Campaign.P73.Row003 Campaign.P73.Row004 Campaign.P73.Row005 Campaign.P73.Row006 Campaign.P73.Row007 Campaign.P73.Row008 Campaign.P73.Row009 Campaign.P73.Row010 Campaign.P73.Row011 Campaign.P73.Row012 Campaign.P73.Row013 Campaign.P73.Row014 Campaign.P73.Row015 Campaign.P73.Row016 Campaign.P73.Row017 Campaign.P73.Row018	yes
+Campaign.P73.Seal	Campaign/P73/Seal.lean	45e2d0a14ad7d5eb168b6e03d47417649eb9996eb841df80c4cad705b1e5ece5	match	Campaign.P73.Rows Campaign.P73.Join0027 Campaign.P71.Seal	yes
+Conjectures.HaralambisCounting	Conjectures/HaralambisCounting.lean	b315781d9fed35b6490547c52ba416033d8fa1ce74e234d1ca75c1c08947165f	match	Conjectures.HaralambisIntervals Conjectures.LonelinessPacking Mathlib.Algebra.BigOperators.Ring.Finset	yes
+Conjectures.HaralambisDefects	Conjectures/HaralambisDefects.lean	e97a0a15cbcbfc7962aaac1409051fed8b363f1475b728d20f61117cc363e9c3	match	Conjectures.HaralambisOrientation Conjectures.HaralambisFaces Mathlib.Algebra.Ring.Int.Parity Mathlib.Tactic.NormNum	yes
+Conjectures.HaralambisDensity	Conjectures/HaralambisDensity.lean	6f5c1d408c7e017f5c1bb60d832a8a566267f137c932498df0826f6a35e1ab25	match	Conjectures.HaralambisCounting Conjectures.LonelinessNormalization Conjectures.NonmixedGapResidues	yes
+Conjectures.HaralambisFaces	Conjectures/HaralambisFaces.lean	bb71842e0b01a8975d847e8011c72e25e6f171f5aecba2865a9f1497caf0aedd	match	Mathlib.Data.Fintype.BigOperators Mathlib.Tactic.FinCases Lean.Elab.Tactic.Omega	yes
+Conjectures.HaralambisIntervals	Conjectures/HaralambisIntervals.lean	8d5a75119a748f371493d1d47508136f2793d4e13ca74b52435e662c5aef7219	match	Conjectures.LonelinessCriticalBase Mathlib.Data.Finset.Max Mathlib.Algebra.Ring.Int.Parity Mathlib.Tactic.FinCases	yes
+Conjectures.HaralambisOrientation	Conjectures/HaralambisOrientation.lean	007a67ae5c701ad51e7d9957f5066490941c1d00ced13b7a251d94916d7d64a8	match	Mathlib.Combinatorics.Hall.Finite Mathlib.Data.Fintype.EquivFin Mathlib.Data.Fintype.BigOperators Mathlib.Algebra.BigOperators.Group.Finset.Piecewise Mathlib.Algebra.BigOperators.Ring.Finset Lean.Elab.Tactic.Omega Mathlib.Tactic.Ring	yes
+Conjectures.HaralambisPairSum	Conjectures/HaralambisPairSum.lean	032549371a9c2d24599a2f090e848dc7f7f9cfaeb79dacbbfc8d6c0c14c10998	match	Conjectures.HaralambisCounting	yes
+Conjectures.HaralambisPeriods	Conjectures/HaralambisPeriods.lean	a8e3ada09e8d9cac8e2e816de5b55739c3a36c73bb2caebccc9bcb2fa3ba6daa	match	Mathlib.Data.Int.GCD Mathlib.Algebra.Order.BigOperators.Group.Finset Mathlib.Algebra.BigOperators.Fin Mathlib.Algebra.BigOperators.ModEq Mathlib.Data.Fin.VecNotation Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.Ring Mathlib.Tactic.NormNum	yes
+Conjectures.HaralambisTheorem	Conjectures/HaralambisTheorem.lean	a99e2c6d08677c459e0e405a211468c8fa192e2a6f9ed0078619f00d8e7d8fd8	match	Conjectures.HaralambisDefects Conjectures.HaralambisPeriods Conjectures.HaralambisDensity Conjectures.HaralambisPairSum	yes
+Conjectures.Loneliness	Conjectures/Loneliness.lean	fee48a4b788c9b570f1edf4400fc929066227f65b86633fb5b9b331d85a07fce	match	Mathlib.Algebra.Order.Round Mathlib.Algebra.Order.Archimedean.Real.Basic Mathlib.Data.Rat.Cast.Order Mathlib.Order.ConditionallyCompleteLattice.Basic Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp	yes
+Conjectures.LonelinessCertificate	Conjectures/LonelinessCertificate.lean	7eccb4390fe8a11a0447a4c69e187d74665dfd31c8e59b8b068f3a7bcb78a99d	match	Conjectures.LonelinessMax	yes
+Conjectures.LonelinessCoalescence	Conjectures/LonelinessCoalescence.lean	5518fdfed0369763c2ba701272edb25fbaafde2d230c869f4412f2c441ef9d1d	match	Mathlib.Algebra.Module.Submodule.Union Mathlib.Basic.Real.Basic Mathlib.LinearAlgebra.Dual.Lemmas Mathlib.LinearAlgebra.FiniteDimensional.Basic Mathlib.Data.Fintype.Lattice Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring	yes
+Conjectures.LonelinessCoalescenceAvoiding	Conjectures/LonelinessCoalescenceAvoiding.lean	bcdb57b0b68a1d1eb2dddb4626f1a11ffb21d82e7106004d5638c499a1acdc81	match	Conjectures.LonelinessCoalescence	yes
+Conjectures.LonelinessCoalescenceValue	Conjectures/LonelinessCoalescenceValue.lean	b2b7037f036e3fdeb5e52e0314fd7126db2ae921c6c182abf6175c5884a5bcb7	match	Conjectures.LonelinessRationalSubspace Conjectures.LonelinessSubspaceDensity	yes
+Conjectures.LonelinessContinuity	Conjectures/LonelinessContinuity.lean	449d8c2ea53227bd7e6b03fa137d267646de2bc0ba179e2500254b51a2b4b7ae	match	Conjectures.Loneliness Mathlib.Topology.MetricSpace.Lipschitz Mathlib.Topology.Order.Compact Mathlib.Topology.Algebra.Order.Archimedean Mathlib.Topology.Algebra.Ring.Real	yes
+Conjectures.LonelinessCoordinateClasses	Conjectures/LonelinessCoordinateClasses.lean	8d70771e6a3f62b7d474c258da46f2bee3aa25101ba0349d20f29da4f5195e35	match	Conjectures.LonelinessCoordinateSubspace Mathlib.SetTheory.Cardinal.Finite Mathlib.Data.Quot	yes
+Conjectures.LonelinessCoordinateSubspace	Conjectures/LonelinessCoordinateSubspace.lean	a6a58ef2dfb5262e43641aae3e18c9d7ddcc8163aebad18cf6eb2416ae46bfea	match	Conjectures.LonelinessCoalescence Mathlib.LinearAlgebra.Pi Mathlib.Algebra.Module.Submodule.Map	yes
+Conjectures.LonelinessCriticalBase	Conjectures/LonelinessCriticalBase.lean	3808e247b0a7a2e18f4f1e47b56fc8fa7ba842b6359f6d1dd41f034a8e8a2a24	match	Conjectures.LonelinessFiveFamily Mathlib.Data.Int.GCD Mathlib.Data.List.Perm.Subperm	yes
+Conjectures.LonelinessCriticalFamilies	Conjectures/LonelinessCriticalFamilies.lean	5af9b0de9ff77080a5004dec137d5732954d24e645aa630be86a8d5a875e70fa	match	Conjectures.LonelinessCriticalBase Conjectures.LonelinessCriticalSecond Mathlib.Data.List.Nodup	yes
+Conjectures.LonelinessCriticalSecond	Conjectures/LonelinessCriticalSecond.lean	0e35e354cecf67c33ada97aa20c1d5064209e770adea093cd522327ea47710cf	match	Conjectures.LonelinessFiveFamily	yes
+Conjectures.LonelinessExamples	Conjectures/LonelinessExamples.lean	715a3b52bb3fb5747e07883cd1d1417764dab7c52848807b9f50e28c3f929dd9	match	Conjectures.LonelinessCertificate	yes
+Conjectures.LonelinessFiveFamily	Conjectures/LonelinessFiveFamily.lean	512358c18c0b6701b4467a59cd74c0c15215e74d58e7571c5a770c98ffa1bf96	match	Conjectures.Loneliness	yes
+Conjectures.LonelinessFiveSpeedBound	Conjectures/LonelinessFiveSpeedBound.lean	a340a7b393627121d3aa3e702b6aff5c3f630619f6bd7c592b192da9bb53f498	match	Conjectures.LonelinessRenaultFiveSpeed Conjectures.LonelinessFourSpeedGap	yes
+Conjectures.LonelinessFourSpeedCertificate	Conjectures/LonelinessFourSpeedCertificate.lean	c8c71760020ee6912d027a3f0af9230746b24bb8a74f6f31e75e09eedc809ae3	match	Conjectures.LonelinessFourSpeedEnumeration Conjectures.LonelinessModularRationalWitness Mathlib.Data.Finset.Sort Mathlib.Data.Fintype.EquivFin	yes
+Conjectures.LonelinessFourSpeedCertificate17	Conjectures/LonelinessFourSpeedCertificate17.lean	4b9d7d9432102c5193b123c3941bfebe38ede5ac7f8979103cece2234fadb7ed	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate29	Conjectures/LonelinessFourSpeedCertificate29.lean	b6388955465498eddcc5bd01e751850ae116e6dc60ff66c5233842e12d572c7a	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate31	Conjectures/LonelinessFourSpeedCertificate31.lean	d746a8f1528c517b601c2d5f7b8914418aae9ff329e1f02d42289b403e8067a5	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate37	Conjectures/LonelinessFourSpeedCertificate37.lean	76dfb54688d04619c1f782a290edd421cdf8b9ac269921d9e8eb82c399bcb814	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate41	Conjectures/LonelinessFourSpeedCertificate41.lean	e58e996cd39e733028298e50f4b036ef68f318ead25b0aa6b9568abebda58532	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate43	Conjectures/LonelinessFourSpeedCertificate43.lean	d45f85d4b04ac07580d2f3f0e64683a74a9c7417c02db6869e27f48a8652989d	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedCertificate47	Conjectures/LonelinessFourSpeedCertificate47.lean	24fdf0a84cb6d9ce333d609e231ab1b96879d175a8e05cfd4456a146f325514c	match	Conjectures.LonelinessFourSpeedCertificateChunks Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedCertificate53	Conjectures/LonelinessFourSpeedCertificate53.lean	91e0e489abc7418bd58b06c876c68de51d7594710af60c68d3462df878caee7e	match	Conjectures.LonelinessFourSpeedCertificateChunks Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedCertificate59	Conjectures/LonelinessFourSpeedCertificate59.lean	de8509036b87614f8adbd9d441f41c501e0e17056b63b161b201be559585699c	match	Conjectures.LonelinessFourSpeedCertificateChunks Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedCertificate61	Conjectures/LonelinessFourSpeedCertificate61.lean	b51f6ad7759b62ef9f2b9788d96dcabc7ee2b40bdd3e2fcf621efab73875a0e8	match	Conjectures.LonelinessFourSpeedCertificateChunks Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedCertificateAll	Conjectures/LonelinessFourSpeedCertificateAll.lean	ecd0373752b5c5102b807f26f709346dd3c59d8b6ef4002559850f1bbac2c3ef	match	Conjectures.LonelinessFourSpeedCertificate17 Conjectures.LonelinessFourSpeedCertificate29 Conjectures.LonelinessFourSpeedCertificate31 Conjectures.LonelinessFourSpeedCertificate37 Conjectures.LonelinessFourSpeedCertificate41 Conjectures.LonelinessFourSpeedCertificate43 Conjectures.LonelinessFourSpeedCertificate47 Conjectures.LonelinessFourSpeedCertificate53 Conjectures.LonelinessFourSpeedCertificate59 Conjectures.LonelinessFourSpeedCertificate61 Conjectures.LonelinessModularPrimes	yes
+Conjectures.LonelinessFourSpeedCertificateChunks	Conjectures/LonelinessFourSpeedCertificateChunks.lean	ead6d12af568f24184d922b719b92b480819998a8401691f410a48c88aacd3ac	match	Conjectures.LonelinessFourSpeedFastEnumeration	yes
+Conjectures.LonelinessFourSpeedClassification	Conjectures/LonelinessFourSpeedClassification.lean	6dc0b0aab4825bb25761abf5e09692c21329ff6bafa2ce3686a9adf96b0d84a1	match	Conjectures.LonelinessPlaneGap Conjectures.LonelinessNormalization	yes
+Conjectures.LonelinessFourSpeedClassificationFinite	Conjectures/LonelinessFourSpeedClassificationFinite.lean	6266273a57068a73f86ded6a3a6d930d0b2c8211dcb2985bdcfc676b3ed92129	match	Conjectures.LonelinessFourSpeedClassification Conjectures.LonelinessFourSpeedFinite	yes
+Conjectures.LonelinessFourSpeedCutoff	Conjectures/LonelinessFourSpeedCutoff.lean	0567fbf94feee0a9542ed76dc7e22d6f5b45287e073b5e796e3bba18a27c5d27	match	Conjectures.LonelinessPigeonholePlane Mathlib.Data.Fintype.Perm	yes
+Conjectures.LonelinessFourSpeedEnumeration	Conjectures/LonelinessFourSpeedEnumeration.lean	9d5b2d0d609465a5616f4317d1781ceedf67a94375165024f93cf46cc48d0acc	match	Conjectures.LonelinessModularNormalize Mathlib.Data.Finset.Powerset Mathlib.Order.Interval.Finset.Nat	yes
+Conjectures.LonelinessFourSpeedFastEnumeration	Conjectures/LonelinessFourSpeedFastEnumeration.lean	92462a9f16c062b8ca8adbee567aefb758d347736c22f420c870adf592c0f765	match	Conjectures.LonelinessFourSpeedCertificate	yes
+Conjectures.LonelinessFourSpeedFinite	Conjectures/LonelinessFourSpeedFinite.lean	20f0b73809b6451930a7cb36a6d11ebd4bab07117a7feb4f572355735c2f19c3	match	Conjectures.LonelinessFourSpeedCertificateAll Conjectures.LonelinessFourSpeedLift17 Conjectures.LonelinessFourSpeedLift29 Conjectures.LonelinessFourSpeedLift31 Conjectures.LonelinessFourSpeedLift37 Conjectures.LonelinessFourSpeedLift41 Conjectures.LonelinessFourSpeedLift43 Conjectures.LonelinessFourSpeedLift47 Conjectures.LonelinessFourSpeedLift53 Conjectures.LonelinessFourSpeedLift59 Conjectures.LonelinessFourSpeedLift61	yes
+Conjectures.LonelinessFourSpeedFoldedGeometry	Conjectures/LonelinessFourSpeedFoldedGeometry.lean	99415ef9aaa691a6ae436b006200d58cbd57a3063935c9d75285cbd13243274d	match	Conjectures.LonelinessFourSpeedGeometry Conjectures.LonelinessModularNormalize	yes
+Conjectures.LonelinessFourSpeedGap	Conjectures/LonelinessFourSpeedGap.lean	fa37f69bedec54ab992ac8bcfdf41cc6dbc99d27264693f8657be1c556aa6632	match	Conjectures.LonelinessFourSpeedClassificationFinite Conjectures.LonelinessFourSpeedCutoff Conjectures.LonelinessExamples Conjectures.LonelinessPairBridge	yes
+Conjectures.LonelinessFourSpeedGeometry	Conjectures/LonelinessFourSpeedGeometry.lean	0bc1cc4e408b21f2dd79acb3f8447b2244105285c95e8509efe8c5a4647bd780	match	Conjectures.LonelinessSmallRunner Conjectures.LonelinessModularDirections Mathlib.LinearAlgebra.FiniteDimensional.Lemmas	yes
+Conjectures.LonelinessFourSpeedLift17	Conjectures/LonelinessFourSpeedLift17.lean	78eac074d028c81844c32a3150d5581dbb768b9736a165f0d844b85846f0c706	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate17 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift29	Conjectures/LonelinessFourSpeedLift29.lean	573fbefb8f96ee0d4442e5116c34c6fe87ffa15abe99db2f20e7e044846ffa2b	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate29 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift31	Conjectures/LonelinessFourSpeedLift31.lean	b3079a99886a4d65971dce61c506fd64eb75bc0b1af71c79e41704e9e0e5ba70	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate31 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift37	Conjectures/LonelinessFourSpeedLift37.lean	86fb7512c7ac0d2d10a9b31f4dd8e8785a0865e0d23ed862339d98ecb7dd1401	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate37 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift41	Conjectures/LonelinessFourSpeedLift41.lean	2d9a71a7cc5e44afee2385c652a6ab188a287d41f37d696542480a16b3500851	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate41 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift43	Conjectures/LonelinessFourSpeedLift43.lean	c372622838b25277a9411437f0dd603a6b1b43c3807ab47724045f888a23cf45	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate43 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift47	Conjectures/LonelinessFourSpeedLift47.lean	25f629462ac3ca0f04f3a0dd5c376b17c5f0dd353ada7543b6c7870662398ffa	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate47 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift53	Conjectures/LonelinessFourSpeedLift53.lean	6d737dd79bba696041f9d76d2a9ca54221fd418cdadef9286cfc26c7c70d3984	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate53 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift59	Conjectures/LonelinessFourSpeedLift59.lean	9e7d0aadb944afb4dc69e4ab6bed80a8be9ba15ef8e558aa441c6ccc2b5b2c2c	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate59 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLift61	Conjectures/LonelinessFourSpeedLift61.lean	0795afb196980e5859e63a4e11dbdb221cd57b58677ac88fc8cc5689a3dd5eef	match	Conjectures.LonelinessFourSpeedLiftSound Conjectures.LonelinessFourSpeedCertificate61 Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessFourSpeedLiftDirections	Conjectures/LonelinessFourSpeedLiftDirections.lean	fd21df299b309eee1b92edbc22cfe6c4ce536d662791a95701831e707cf2022a	match	Conjectures.LonelinessModularRationalWitness	yes
+Conjectures.LonelinessFourSpeedLiftSound	Conjectures/LonelinessFourSpeedLiftSound.lean	acad28ead29e4dbabedcaf959ed26758840784b760ce485bc2326bbedec39aff	match	Conjectures.LonelinessModularFoldedSearch Conjectures.LonelinessFourSpeedFoldedGeometry Conjectures.LonelinessFourSpeedLiftDirections Mathlib.Data.List.GetD	yes
+Conjectures.LonelinessIntegerDirection	Conjectures/LonelinessIntegerDirection.lean	a767f65ddcdc4d4fab25fc1cf3a26e11577b507292976380307a618f6ecda5d6	match	Conjectures.LonelinessCoordinateClasses Mathlib.RingTheory.Localization.Integer Mathlib.RingTheory.Localization.FractionRing Mathlib.Algebra.Order.Ring.Int Mathlib.Algebra.CharZero.Infinite	yes
+Conjectures.LonelinessMax	Conjectures/LonelinessMax.lean	db988be330f37e6ec119204b24738bc9daa7eff40f86bcd8845ce164612ec4b9	match	Mathlib.Analysis.Normed.Group.AddCircle Mathlib.Topology.Order.Compact Mathlib.Topology.Order.Lattice Mathlib.Tactic.Linarith Mathlib.Tactic.FieldSimp Mathlib.Tactic.Positivity	yes
+Conjectures.LonelinessModularDirections	Conjectures/LonelinessModularDirections.lean	f838c441e3a59593cfa43fe55edb5d63db43af22a3e0f60d730d75b1d7664dd4	match	Conjectures.LonelinessNormalization Conjectures.LonelinessModularShortVector Mathlib.Data.List.FinRange Mathlib.Data.List.Sort	yes
+Conjectures.LonelinessModularFoldedSearch	Conjectures/LonelinessModularFoldedSearch.lean	cc76390b7ec93c197ae40e79e9f31d9e786aaaffbf1445c4b5c39df5a21ea463	match	Conjectures.LonelinessModularNormalize Conjectures.LonelinessModularRationalWitness Conjectures.LonelinessModularSearch	yes
+Conjectures.LonelinessModularLift	Conjectures/LonelinessModularLift.lean	e3c6bf7662d7b91594b4de880bbfc0e1d017eeaf220edd67a151ccf43b9c8b4e	match	Conjectures.LonelinessModularWitness	yes
+Conjectures.LonelinessModularNormalize	Conjectures/LonelinessModularNormalize.lean	93319020c093c8dc10302410c6ca95846652ebd4bfa5697c8f3710477ddf5508	match	Conjectures.LonelinessModularWitness Mathlib.Data.Finset.Max Mathlib.Data.Finset.Card	yes
+Conjectures.LonelinessModularPrimes	Conjectures/LonelinessModularPrimes.lean	8d8ae90bfce29bdb6e8f9732920c6b9771b7fa312160ec8b51b4e52384a8579a	match	Mathlib.Data.Nat.Prime.Basic Mathlib.Data.Nat.GCD.BigOperators Mathlib.Data.Int.Basic Mathlib.Algebra.Order.BigOperators.GroupWithZero.List Mathlib.Algebra.BigOperators.Fin Mathlib.Analysis.MeanInequalities Mathlib.Tactic	yes
+Conjectures.LonelinessModularRationalWitness	Conjectures/LonelinessModularRationalWitness.lean	0f8af917565c97f64e0155aa07817bbd06a40cd2486ac26f036eaa9c12c0f7c5	match	Conjectures.LonelinessModularWitness	yes
+Conjectures.LonelinessModularSearch	Conjectures/LonelinessModularSearch.lean	08fcc8f0513133412310f0ef76b299524e35d2c241a89c693ddf9477c29e376e	match	Conjectures.LonelinessModularLift Conjectures.LonelinessNormalization	yes
+Conjectures.LonelinessModularShortVector	Conjectures/LonelinessModularShortVector.lean	d75206b95714a27fc37768daae09f450bdd7acac45130d62278521d4891bf6a3	match	Conjectures.LonelinessSubspaceDensity	yes
+Conjectures.LonelinessModularWitness	Conjectures/LonelinessModularWitness.lean	c5329d2e079f6d04d0079ab3fe90d814d1f3393b2381c74be6375ce091b569fb	match	Conjectures.LonelinessRational Conjectures.LonelinessCriticalBase	yes
+Conjectures.LonelinessNormalization	Conjectures/LonelinessNormalization.lean	c89287e3561d2692be2c6a68098bcc27c34da7fd0e962522dcc4c890d2c993a7	match	Conjectures.LonelinessCriticalFamilies	yes
+Conjectures.LonelinessPacking	Conjectures/LonelinessPacking.lean	61ae885750aec875160f7e1ea522a581aa18a576871fe89baf70f1c11f026d7d	match	Conjectures.LonelinessRational Conjectures.NonmixedGapPeriodic	yes
+Conjectures.LonelinessPackingLower	Conjectures/LonelinessPackingLower.lean	c9bd26dd3ae91a4e2b8513bd755936c5fdaf6d2faa31fe353b87498d0a200ca3	match	Conjectures.LonelinessPacking Mathlib.Data.Finset.Max Mathlib.Algebra.Order.BigOperators.Group.List	yes
+Conjectures.LonelinessPairBridge	Conjectures/LonelinessPairBridge.lean	eb4326c07d8695b97b4874e08b15f902338491769d85f77a5b1bd926b09e5435	match	Conjectures.LonelinessCertificate Conjectures.Loneliness	yes
+Conjectures.LonelinessPigeonhole	Conjectures/LonelinessPigeonhole.lean	815a4333f8bcba2ff98851d7a18fa097d3bcc742c19a6317d42de277a08b576a	match	Mathlib.Basic.Real.Basic Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Pi Mathlib.Data.Fintype.BigOperators Mathlib.Data.Int.GCD Mathlib.Data.Fin.Tuple.Basic Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring	yes
+Conjectures.LonelinessPigeonholePlane	Conjectures/LonelinessPigeonholePlane.lean	0c65453463177354cd81ade8a568c717d560c5c4a9914a35c9f7940574a1cfb5	match	Conjectures.LonelinessPigeonhole Conjectures.LonelinessSubspaceExtension Conjectures.LonelinessSmallRunner	yes
+Conjectures.LonelinessPlaneDirections	Conjectures/LonelinessPlaneDirections.lean	af14f52d921cf44c1ff423d222007e5991a32efd4a024e24ff17ab257545907c	match	Conjectures.LonelinessTwoDirections	yes
+Conjectures.LonelinessPlaneGap	Conjectures/LonelinessPlaneGap.lean	78cad68e4587af398e088d2e6e0a124c919a9b31cae3b8b0e80bacfdd12923d0	match	Conjectures.LonelinessPlaneDirections Conjectures.LonelinessSmallRunner	yes
+Conjectures.LonelinessProductFamily	Conjectures/LonelinessProductFamily.lean	5bfba7ae7276035a3c5247b982f11493a287d9a7d68c1f56c1dca15ce2ea9fb1	match	Conjectures.LonelinessNormalization Conjectures.LonelinessModularWitness	yes
+Conjectures.LonelinessRational	Conjectures/LonelinessRational.lean	8125c580202f3fa6b33e1297d2b4fc628b4bb5397860892c0c4b0cbdbd733684	match	Conjectures.LonelinessContinuity	yes
+Conjectures.LonelinessRationalSubspace	Conjectures/LonelinessRationalSubspace.lean	514cfa022c82e38b40048ce5c5dbbb06a2976f5017865b095f708acd864f1e88	match	Conjectures.LonelinessIntegerDirection Mathlib.LinearAlgebra.LinearIndependent.BaseChange Mathlib.LinearAlgebra.Dimension.Free Mathlib.Algebra.Algebra.Rat	yes
+Conjectures.LonelinessRenaultAffine	Conjectures/LonelinessRenaultAffine.lean	0e3395596b28fc2e0b9100d7efed6ac1c32d7a61a164a8bccbc792212f86d5a6	match	Conjectures.LonelinessCriticalBase	yes
+Conjectures.LonelinessRenaultAssembly	Conjectures/LonelinessRenaultAssembly.lean	087db652fa92f222037aa7e05d18fa5a80f0749fac16d385259b6153708b262c	match	Conjectures.LonelinessRenaultOrdering Conjectures.LonelinessRenaultReindex	yes
+Conjectures.LonelinessRenaultFiveSpeed	Conjectures/LonelinessRenaultFiveSpeed.lean	0aaac595e86826906901a6ba928d97de9dd0689fb756c4dd995222b29403e990	match	Conjectures.LonelinessRenaultAssembly Conjectures.LonelinessRenaultNormalization Conjectures.LonelinessRenaultParityCases Conjectures.LonelinessRenaultThreeEven Conjectures.LonelinessRenaultTwoMultiplesFinal	yes
+Conjectures.LonelinessRenaultGcdOrbit	Conjectures/LonelinessRenaultGcdOrbit.lean	06d89f853af6d8704f6a7723f67c98b8f76a69c9dc11a9dfe7ad2bb86a413932	match	Conjectures.LonelinessCriticalBase	yes
+Conjectures.LonelinessRenaultMaximizer	Conjectures/LonelinessRenaultMaximizer.lean	f553b3d3aee91064c1fe4454ae86b0123db5eca2de4108267f88ebd2f1bac404	match	Conjectures.LonelinessContinuity Conjectures.LonelinessCriticalBase Mathlib.Data.Finset.Lattice.Fold	yes
+Conjectures.LonelinessRenaultNormalization	Conjectures/LonelinessRenaultNormalization.lean	8ce8cb21f32e08e3b19bb3750f69343bd1a966b4433bbdc97cea14df18824141	match	Conjectures.LonelinessNormalization Conjectures.LonelinessCoalescenceValue Conjectures.LonelinessRenaultPreliminaries	yes
+Conjectures.LonelinessRenaultOrdering	Conjectures/LonelinessRenaultOrdering.lean	11a52fd691c346ce75e6af1057bb48b7bf958b7b0a24cf8419a22e7e2447d7cb	match	Mathlib.Data.Fin.VecNotation Mathlib.Data.Fintype.Powerset	yes
+Conjectures.LonelinessRenaultParityCases	Conjectures/LonelinessRenaultParityCases.lean	29fc67ac757f14ddc92f1fc02212055627864211f9b9f2da52b56956387a4181	match	Conjectures.LonelinessRenaultMaximizer Conjectures.LonelinessRenaultAffine Conjectures.LonelinessRenaultPhaseCertificates Mathlib.Data.Fin.SuccPred Mathlib.Tactic.IntervalCases	yes
+Conjectures.LonelinessRenaultPhaseCells	Conjectures/LonelinessRenaultPhaseCells.lean	a4c059dba2fd0f25ba8225fcc0da9c523ecf83d320265a5297e4e6956b889aef	match	Conjectures.LonelinessCriticalBase Mathlib.Data.Nat.BitIndices Mathlib.Data.Nat.Bitwise	yes
+Conjectures.LonelinessRenaultPhaseCertificates	Conjectures/LonelinessRenaultPhaseCertificates.lean	1888e3c26ce94be7add602e1cf49388e313dcabf7265bf7b9d420ec70b8a94d9	match	Conjectures.LonelinessRenaultPhaseCells	yes
+Conjectures.LonelinessRenaultPreliminaries	Conjectures/LonelinessRenaultPreliminaries.lean	5373d79187c3c7b6a36280dbf3d24e2eb140fd501a6b4cb82a55638215f3c31c	match	Conjectures.LonelinessContinuity Conjectures.LonelinessCriticalBase Mathlib.Data.Finset.Card Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessRenaultRationalOrbit	Conjectures/LonelinessRenaultRationalOrbit.lean	7f2139457fbc0f2f708a48ca90e4e886e8fec00ecc16bedaec240d27226e90eb	match	Conjectures.LonelinessRenaultPreliminaries Conjectures.LonelinessCoalescenceValue Conjectures.LonelinessProductFamily	yes
+Conjectures.LonelinessRenaultReindex	Conjectures/LonelinessRenaultReindex.lean	2f3a8a8c9c0ab5528ad103a64e8ee69032f9ea19719844a586afb544018128fe	match	Conjectures.LonelinessRenaultPreliminaries Conjectures.LonelinessNormalization Mathlib.Logic.Equiv.Basic	yes
+Conjectures.LonelinessRenaultSmallPhases	Conjectures/LonelinessRenaultSmallPhases.lean	b231bc50f2608b02d862a3bf318f178365d0bab47b9c9ed5b971e12b36b738bc	match	Conjectures.LonelinessRenaultPhaseCells	yes
+Conjectures.LonelinessRenaultThirdObstructions	Conjectures/LonelinessRenaultThirdObstructions.lean	b1ff70130250a36be8fbdde94ab7ea1a8fbe9a9eede0a99202021becb06e83d3	match	Conjectures.LonelinessRenaultPreliminaries	yes
+Conjectures.LonelinessRenaultThreeEven	Conjectures/LonelinessRenaultThreeEven.lean	a584638915a5d469e1e04df9b04f62ac91e5e53bb67aec25156ae91970d6314c	match	Conjectures.LonelinessRenaultAffine Conjectures.LonelinessRenaultPhaseCells Conjectures.LonelinessRenaultGcdOrbit Conjectures.LonelinessRenaultThirdObstructions Conjectures.LonelinessRenaultSmallPhases Mathlib.Tactic.FinCases	yes
+Conjectures.LonelinessRenaultTwoMultiples	Conjectures/LonelinessRenaultTwoMultiples.lean	6c835730a334fb91807e414a98189448e714244c288181fd7946f38b50f90c50	match	Conjectures.LonelinessRenaultAffine Conjectures.LonelinessContinuity	yes
+Conjectures.LonelinessRenaultTwoMultiplesCase	Conjectures/LonelinessRenaultTwoMultiplesCase.lean	a18d3a601ad5371cfc0f0394204fd663d2efa3b6d41877052a1de070af277bf3	match	Conjectures.LonelinessRenaultTwoMultiplesPhase	yes
+Conjectures.LonelinessRenaultTwoMultiplesFinal	Conjectures/LonelinessRenaultTwoMultiplesFinal.lean	d0d9cbe8f08b864beb19350009a4816bcdac6c9d599666795cc32bd80771cf26	match	Conjectures.LonelinessRenaultTwoMultiplesCase Conjectures.LonelinessRenaultRationalOrbit Conjectures.LonelinessRenaultReindex	yes
+Conjectures.LonelinessRenaultTwoMultiplesPhase	Conjectures/LonelinessRenaultTwoMultiplesPhase.lean	0e4ed28c55f169c5cd594e1fd0aa4b2983e8661cb75a8a4382f7b840e3eae0e0	match	Conjectures.LonelinessRenaultTwoMultiples Conjectures.LonelinessRenaultPhaseCells	yes
+Conjectures.LonelinessSmallRunner	Conjectures/LonelinessSmallRunner.lean	f8ac5325642e26f9c2570293a6b3032dff53d8511f1a3af4c92d8469918ed343	match	Conjectures.HaralambisTheorem Conjectures.LonelinessCoalescenceValue Conjectures.LonelinessPackingLower	yes
+Conjectures.LonelinessSubspaceDensity	Conjectures/LonelinessSubspaceDensity.lean	26133697b51a104f873f5b05d7f057ad7bf1097d4825fbcfa18a3d9f7f10528f	match	Conjectures.LonelinessContinuity Conjectures.LonelinessCriticalBase Mathlib.Data.Finset.Lattice.Fold Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.Algebra.Order.BigOperators.Group.Finset Mathlib.Analysis.Normed.Group.Constructions Mathlib.Analysis.Normed.Group.Real	yes
+Conjectures.LonelinessSubspaceExtension	Conjectures/LonelinessSubspaceExtension.lean	7c2d1387a23f9645b19b5a51994ada69a22898c7ddc61c348900411daa5fac6f	match	Conjectures.LonelinessRationalSubspace Conjectures.LonelinessSubspaceDensity Mathlib.LinearAlgebra.FiniteDimensional.Lemmas	yes
+Conjectures.LonelinessTwoDirections	Conjectures/LonelinessTwoDirections.lean	bc5068105b096a573a618bb46a2c3c0263dfad2c9ef1cd1c979a99d56324d454	match	Conjectures.LonelinessCoalescenceAvoiding Conjectures.LonelinessRationalSubspace Conjectures.LonelinessCoalescenceValue	yes
+Conjectures.NonmixedGapDensity	Conjectures/NonmixedGapDensity.lean	f5e7ef8de9121e544ec4b48630ac06bea7a224c6a5f7d3747dda58455c3c42ec	match	Mathlib.Data.Int.Interval Mathlib.Data.Int.ModEq Mathlib.Data.Finset.Sort Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Algebra.Ring.Periodic Mathlib.Analysis.SpecificLimits.Basic Mathlib.Topology.Order.LiminfLimsup Mathlib.Analysis.Normed.Group.Continuity Mathlib.Analysis.Normed.Group.Real Mathlib.Tactic.Linarith Mathlib.Tactic.Ring Mathlib.Tactic.Positivity Mathlib.Tactic.NormNum	yes
+Conjectures.NonmixedGapPeriodic	Conjectures/NonmixedGapPeriodic.lean	dc479ec5fab7c8912231e3b972f794e2e1558120512666f939b139e8411cc180	match	Conjectures.NonmixedGapDensity Mathlib.RingTheory.Coprime.Lemmas Mathlib.Tactic.FieldSimp	yes
+Conjectures.NonmixedGapResidues	Conjectures/NonmixedGapResidues.lean	98f3fe3c1fa443c68c8b5d5f80f4e7fc2ec8f6698fc273fc188d9e91b979b737	match	Conjectures.NonmixedGapDensity	yes
+Cover37	Cover37.lean	615b6f45078e6be037c976427c0263dd6ac3a9297db800fc2fdd65db342a9edb	match	Cover37Cases Read37	yes
+Cover37Cases	Cover37Cases.lean	d1b25d2c347abb835042398accedfdb5cd3e53a631917fde4e17d4ca0d151028	match	Cover37Tables	yes
+Cover37Tables	Cover37Tables.lean	c7042c124bc1343c69a5ea636ab65db60963c6afc8951fcf9a89fc19a81ae9ac	match	CoverTree	yes
+Cover43	Cover43.lean	2abe7a261e5718a08ac47302eb14ccaa399cc94618068333cb25a4ed18bb4e00	match	Cover37 Cover43Cases Read43	yes
+Cover43Cases	Cover43Cases.lean	6f3205b2b345009033b0b7893b30684d4ce2131df53af1ecbed10de302cb2541	match	Cover43Tables	yes
+Cover43Tables	Cover43Tables.lean	ad8ea21daa09328fc1c30df6fe3b4a8dad9162d8fb025437a83e5c0175e23200	match	CoverTree	yes
+CoverTree	CoverTree.lean	489c876588262c7730ffecb19acb887050e275e3ab31e5fa29fb879a65f959d8	match	Seven31	yes
+Definitions.Def_LonelyRunnerConjecture_Defs	Definitions/Def_LonelyRunnerConjecture_Defs.lean	f61fd3d28df6412302276d45a749ea15e38fc5819f6a7fafb0589d7462606c39	match	Mathlib	yes
+EGCharge	EGCharge.lean	7f1e328eda76cb4443009b7867df475d8cf86fd012386446d2305ea2170d2a80	match	GridSplit all GridSplit	yes
+EGCutoff	EGCutoff.lean	d88dc6808b37f0a6488638ae69206478da115aa96b71b04a928bf1cec379e716	match	EGLine EGRound EGTriple BaseFive SixBase	yes
+EGFew	EGFew.lean	1b07593272bb233c467f706a13db5fb0cecd3421e18e8618f7be563443145839	match	EGSevenCharge	yes
+EGLine	EGLine.lean	02f9915c52e3e65bd80a09b47a6dc3cce648eec6f42a763324a3392b23bf8445	match	EGPlane	yes
+EGMass	EGMass.lean	f2b51ca3aaa28d256c836a53b428234a13805fafea1f8ace7dec2c48656be515	match	EGSpread	yes
+EGMassSix	EGMassSix.lean	79cbecdcc109752db167a5a4de474d61ce567cb59bf5843d49aa25fdba04e5fd	match	EGMass	yes
+EGPlane	EGPlane.lean	1ff6f9679afea5f5fedab6adec8ac4ee4e71103cdf5a8149b952612e9fedf5e7	match	PlaneCutoff all PlaneCutoff	yes
+EGPrimes	EGPrimes.lean	31aa61f9c9b884b8f1d75c7417185500a78137305599ba753958976ae4c54105	match	EGCutoff Seven31	yes
+EGRound	EGRound.lean	fa350188a63563c6cc76eacb3eeaa36c3cf9f66a6072ed9a8bda5ee91d055c6b	match	LonelyRunner.Core	yes
+EGSevenCharge	EGSevenCharge.lean	dd223459a618712757ae46c5c728b0d45093beffec57d66b1af309a0852f70c4	match	EGCharge SixBase	yes
+EGSpread	EGSpread.lean	d88a5c71cdafc61c0b68937fc61f9b15f48565e9e65cb4d0a9d2194f74d4e705	match	EGPrimes	yes
+EGTriple	EGTriple.lean	b8de1b6ae62c59fa92545afe663f68128368ae7b2cc852d95e59b337021dec10	match	Staircase all Staircase Mathlib.Combinatorics.Pigeonhole	yes
+Eight	Eight.lean	9952ed377b9b1272ceff532986f836c70ad3ca3a1cb01fe118bb90656aad29b0	match	EightSpec SevenCompletion	yes
+EightSpec	EightSpec.lean	902a5ec38ceb22225bfddcbed01fa3c2d9a776723623ab79c0a3da97b9d67cf4	match	LonelyRunner.Core	yes
+ExtraP13.Data	ExtraP13/Data.lean	2a3fbfb1863f8b4f5a143b2335dc64f64648a8af09e79941fb4915f9ba8c85a8	match	ExtraReader PortableChunks	yes
+ExtraP13.Grid	ExtraP13/Grid.lean	38881ebd71fff5202ff4849a30b65bc4b569a52bd6de78484bb2e69c05a68290	match	ExtraP13.Row0 ExtraP13.Row1 ExtraP13.Row2 ExtraP13.Row3 ExtraP13.Row4 ExtraP13.Row5 ExtraP13.Row6 ExtraP13.Row7 ExtraP13.Row8 ExtraP13.Row9 ExtraP13.Row10 ExtraP13.Row11 ExtraP13.Row12 ExtraP13.Tree8 ExtraP13.Tree16	yes
+ExtraP13.Row0	ExtraP13/Row0.lean	14c948ac6966a334db1d7671309100b2454d9560b6d1e82a777ac439cae49189	match	ExtraP13.Data	yes
+ExtraP13.Row1	ExtraP13/Row1.lean	f7137c3b0171d5f53b60b6471806060a5a1fe3362d880386bd5c4f36fdf7b96e	match	ExtraP13.Data	yes
+ExtraP13.Row10	ExtraP13/Row10.lean	f6b95a1a10564841d39e3882e32f632cb145b336a705727021468c974b9979c8	match	ExtraP13.Data	yes
+ExtraP13.Row11	ExtraP13/Row11.lean	7436a92b83427dfc5fad86c6a0108a5aba14299a2b7f36f186c864d37e26c3b6	match	ExtraP13.Data	yes
+ExtraP13.Row12	ExtraP13/Row12.lean	4dd882af620c9ada76496a8487a6d90d29b6b370187edbc5a8536c69ead55399	match	ExtraP13.Data	yes
+ExtraP13.Row2	ExtraP13/Row2.lean	47e57d12928fcb2f107f35cac3f53344173edfa95a19563cf99758ca261552b3	match	ExtraP13.Data	yes
+ExtraP13.Row3	ExtraP13/Row3.lean	77ff82f42ac01a9641bdef999946e3f6de31a835779e2f175db3aa11dfc86ce1	match	ExtraP13.Data	yes
+ExtraP13.Row4	ExtraP13/Row4.lean	9a0f083680afd5e557f9d6f92d6fa01f9e9316ee1b73fb3eaccacab43e9a889c	match	ExtraP13.Data	yes
+ExtraP13.Row5	ExtraP13/Row5.lean	5ca719368e24775044118b144a69c3668b9873a3ce03ac91b7800b6c5bc3a5d9	match	ExtraP13.Data	yes
+ExtraP13.Row6	ExtraP13/Row6.lean	d4d97caf38274dd7c8611b4a91ec82af27509c42a4b76470492de58d4d301547	match	ExtraP13.Data	yes
+ExtraP13.Row7	ExtraP13/Row7.lean	14580b7c99e67e98610b0b4836c79e766a111b03516ac1a58e89179847a39b7d	match	ExtraP13.Data	yes
+ExtraP13.Row8	ExtraP13/Row8.lean	50507234cc56fcf224ac4413007ba367a313a9675521569344e167cccca1ca64	match	ExtraP13.Data	yes
+ExtraP13.Row9	ExtraP13/Row9.lean	ae2a028f4bb9771fe6792b5bfcc9a92371c9d49dafebbaa14f3e8e5268ac60d9	match	ExtraP13.Data	yes
+ExtraP13.Tree16	ExtraP13/Tree16.lean	f00c69961c9edadc9d295a7e4b25c698c18c2d87b978be7ae26e3c044288e732	match	ExtraP13.Data	yes
+ExtraP13.Tree8	ExtraP13/Tree8.lean	ff74205e798cbd44634fe1b6af54bf777b4111102f9a777b665df5be6f8e6100	match	ExtraP13.Data	yes
+ExtraP23.Data	ExtraP23/Data.lean	5be617a32eee0ffb54315e8078c0f06f1d30692a32b95e6becd725dc046f9be1	match	ExtraReader PortableChunks	yes
+ExtraP23.Grid	ExtraP23/Grid.lean	a21862f4a53d95a1c5f78b7cd8c164d0d1bd4cb37d80f2cedfa44fe3d3be7a78	match	ExtraP23.Row0 ExtraP23.Row1 ExtraP23.Row2 ExtraP23.Row3 ExtraP23.Row4 ExtraP23.Row5 ExtraP23.Row6 ExtraP23.Row7 ExtraP23.Row8 ExtraP23.Row9 ExtraP23.Row10 ExtraP23.Row11 ExtraP23.Row12 ExtraP23.Row13 ExtraP23.Row14 ExtraP23.Row15 ExtraP23.Row16 ExtraP23.Row17 ExtraP23.Row18 ExtraP23.Row19 ExtraP23.Row20 ExtraP23.Row21 ExtraP23.Row22 ExtraP23.Tree8 ExtraP23.Tree16	yes
+ExtraP23.Row0	ExtraP23/Row0.lean	7f60995bd3a756e7cf1ab39e028d3b43743c3bccb42ca57a8b44ea5cc01a3bc5	match	ExtraP23.Data	yes
+ExtraP23.Row1	ExtraP23/Row1.lean	083f21c3f1f32394463a4e785ae1ebcd496ffb6a66248d780faccac0796afcd1	match	ExtraP23.Data	yes
+ExtraP23.Row10	ExtraP23/Row10.lean	fef9ad6ca29ef3b1d0df0a47af46a05426ba6074a64029dec90ff0c3235f0e7e	match	ExtraP23.Data	yes
+ExtraP23.Row11	ExtraP23/Row11.lean	a027777347b17e1bf028ec9f827c29d4cfaf889d43a8efb2d69c01a8aff02409	match	ExtraP23.Data	yes
+ExtraP23.Row12	ExtraP23/Row12.lean	857ef9e95c56e0513ccbe7e237d172775fb5e4f78ce9ed30d3aeaaa1910ccf00	match	ExtraP23.Data	yes
+ExtraP23.Row13	ExtraP23/Row13.lean	e90d1ea23303468a01acd57ed765dff1a713ee3d9b5f459a20538918ce50cd2d	match	ExtraP23.Data	yes
+ExtraP23.Row14	ExtraP23/Row14.lean	bf0e96b4e62d9511d2883ca3d4ad2ea5a064d07dce925950d4fd5e60d69b636a	match	ExtraP23.Data	yes
+ExtraP23.Row15	ExtraP23/Row15.lean	87c7a98165ace3f499d214321bf0668201ba44a03788c46ae9a576ba24a7c6ba	match	ExtraP23.Data	yes
+ExtraP23.Row16	ExtraP23/Row16.lean	35323bdb3070c6632ca907f089fae6b0784c55d6133c76a285f616bad5e1cc1a	match	ExtraP23.Data	yes
+ExtraP23.Row17	ExtraP23/Row17.lean	7bdcbd9fd718784a3d0d5a3eb0916a99796e9a406f2fcad2ebfac88d7cc96777	match	ExtraP23.Data	yes
+ExtraP23.Row18	ExtraP23/Row18.lean	8ad94079713c4a4d341e1c0e59a1315fc885dc1e2aefda4622b3b016f75275ac	match	ExtraP23.Data	yes
+ExtraP23.Row19	ExtraP23/Row19.lean	a10476c9d7a1bd7666116ac0ea1e01b39c5fb8e2c84577500a0e4697aef40864	match	ExtraP23.Data	yes
+ExtraP23.Row2	ExtraP23/Row2.lean	01d58ad6fe8da2de07a918ec5de1f88847081a336748e5f2b9ed81955342a935	match	ExtraP23.Data	yes
+ExtraP23.Row20	ExtraP23/Row20.lean	c95c3a7b4082a577b38faa576e488eab9f948278758bbf1929b10fd1af54eacd	match	ExtraP23.Data	yes
+ExtraP23.Row21	ExtraP23/Row21.lean	469782d5dc8987a12aad8276e35582220c764b6d5d8f3afc12011ba0dc69db8f	match	ExtraP23.Data	yes
+ExtraP23.Row22	ExtraP23/Row22.lean	4404b8fe0b10f370e32a78aa8b9367fb2afee0401f6c9b35b04503623e7bed1d	match	ExtraP23.Data	yes
+ExtraP23.Row3	ExtraP23/Row3.lean	05cda954b1c02056f49ce0d65208aa77e78d55b427ba42995892a9e603ce31e8	match	ExtraP23.Data	yes
+ExtraP23.Row4	ExtraP23/Row4.lean	2e7b63468922f0ae3c91054bcabdc3754d789f33569863c13ae48dae38cdfb43	match	ExtraP23.Data	yes
+ExtraP23.Row5	ExtraP23/Row5.lean	a5538364347c63d2d9ba5fec3dd4d61cc3473b4dae5b0c3dfc6c59133fdaf958	match	ExtraP23.Data	yes
+ExtraP23.Row6	ExtraP23/Row6.lean	715bd2f82bc0490ccfb2edb7e710d4933d1d376b5b1d91ee4816e27a2a32e4bc	match	ExtraP23.Data	yes
+ExtraP23.Row7	ExtraP23/Row7.lean	4d140fd8501109f3a7346be81cc24da8d7e9c92de00e894dacd73deb25bc20ac	match	ExtraP23.Data	yes
+ExtraP23.Row8	ExtraP23/Row8.lean	47a63ea5c995d10778b493744707cd0ed30b9b57c4ab570d61976f1fabc8c4ab	match	ExtraP23.Data	yes
+ExtraP23.Row9	ExtraP23/Row9.lean	cd191e9cc27b70ef057e7a1e6d071c3cf7c41d7a4b70568ae6ed420512b30d9b	match	ExtraP23.Data	yes
+ExtraP23.Tree16	ExtraP23/Tree16.lean	242725947005848488f0cf52cd1c350654a75ae6d768897e64b489cd1dd5bce9	match	ExtraP23.Data	yes
+ExtraP23.Tree8	ExtraP23/Tree8.lean	900b3b7176bb8e8be3f3edbc3c1a0db4ce98184f5dd4c0263c452b142a98ae67	match	ExtraP23.Data	yes
+ExtraP29.Data	ExtraP29/Data.lean	7e2f2121de734fcf828c509676e6f874276ab67d5b7916e047d4258894858b3f	match	ExtraReader PortableChunks	yes
+ExtraP29.Grid	ExtraP29/Grid.lean	45378f4542296f5188929234ab6084c2623e47ec69ec316053189b7b8356083b	match	ExtraP29.Row0 ExtraP29.Row1 ExtraP29.Row2 ExtraP29.Row3 ExtraP29.Row4 ExtraP29.Row5 ExtraP29.Row6 ExtraP29.Row7 ExtraP29.Row8 ExtraP29.Row9 ExtraP29.Row10 ExtraP29.Row11 ExtraP29.Row12 ExtraP29.Row13 ExtraP29.Row14 ExtraP29.Row15 ExtraP29.Row16 ExtraP29.Row17 ExtraP29.Row18 ExtraP29.Row19 ExtraP29.Row20 ExtraP29.Row21 ExtraP29.Row22 ExtraP29.Row23 ExtraP29.Row24 ExtraP29.Row25 ExtraP29.Row26 ExtraP29.Row27 ExtraP29.Row28 ExtraP29.Tree8 ExtraP29.Tree16	yes
+ExtraP29.Row0	ExtraP29/Row0.lean	0091848195e7cc456eefeb1421283499ba3f4941b594239717de1eba9bfbed57	match	ExtraP29.Data	yes
+ExtraP29.Row1	ExtraP29/Row1.lean	403010d6f6343c7eb3cf5fa935d2ee4c3fbbad863026bd32c19b14cc4b106774	match	ExtraP29.Data	yes
+ExtraP29.Row10	ExtraP29/Row10.lean	c02ef074135be291c58a1262d09614395e062f3b3271505210ce302f882ca4a9	match	ExtraP29.Data	yes
+ExtraP29.Row11	ExtraP29/Row11.lean	233c7ecbf542cca564f2bbf35bdeba04dae115cef7f688ae65af2bbb32967fed	match	ExtraP29.Data	yes
+ExtraP29.Row12	ExtraP29/Row12.lean	815c04d8261695796f31b8ddadb56350649a0e64697bb3d8c5cd4c9e66385e35	match	ExtraP29.Data	yes
+ExtraP29.Row13	ExtraP29/Row13.lean	2c50d2664204b6bf742047274910ce696815d4e11c94f125c6e75b1a6e9fc136	match	ExtraP29.Data	yes
+ExtraP29.Row14	ExtraP29/Row14.lean	2c59e22e4c82992128f2530a6b8a5b7e0727576fff82d3bf9500c62fe1c617a9	match	ExtraP29.Data	yes
+ExtraP29.Row15	ExtraP29/Row15.lean	db12067f865bf365545f3c766ac0868be5e4869ec6cf08356096c409f91e7e42	match	ExtraP29.Data	yes
+ExtraP29.Row16	ExtraP29/Row16.lean	787fd3cce3a297eeb5de438ce27e9d75b7c543ed0cfcc5be41d9aaed02a4127d	match	ExtraP29.Data	yes
+ExtraP29.Row17	ExtraP29/Row17.lean	febfee09664133288cd49a1482102eaf2dcd5043dd12ee123a362baf42b6b2c6	match	ExtraP29.Data	yes
+ExtraP29.Row18	ExtraP29/Row18.lean	27746338acb502616065530b7998288ae7f29ee2f6a9ba0218ee30a3126da28d	match	ExtraP29.Data	yes
+ExtraP29.Row19	ExtraP29/Row19.lean	f23f0993c2583aa13cedead0d9cd92585950af3163db3c9adbe84cc8e0cd6cb5	match	ExtraP29.Data	yes
+ExtraP29.Row2	ExtraP29/Row2.lean	6286447de8d27695f9e947bbdd05117833a55cde2fe78315c405b252d6d9df35	match	ExtraP29.Data	yes
+ExtraP29.Row20	ExtraP29/Row20.lean	986e44da850a7f1ed4de32498d5e0614b5c9f0ea459c9c6d1c390a58978724f5	match	ExtraP29.Data	yes
+ExtraP29.Row21	ExtraP29/Row21.lean	9f021c4b7928ca2e94728673ec012575dfcb1ce0fd5c0282b66db288234b3c11	match	ExtraP29.Data	yes
+ExtraP29.Row22	ExtraP29/Row22.lean	4a6fcf27ffebce5da0ae00d8b6b0828f12610c6428add64c69a6f709bfc5c9f4	match	ExtraP29.Data	yes
+ExtraP29.Row23	ExtraP29/Row23.lean	9d5c10c72345a8fa58f0b710b9f38bad9e156d9c64c9b7f8d68aee3464f1846b	match	ExtraP29.Data	yes
+ExtraP29.Row24	ExtraP29/Row24.lean	e0825a9c9f5f4a9a49bdc192faa0d95863b073c62b6c76567c74109547acab42	match	ExtraP29.Data	yes
+ExtraP29.Row25	ExtraP29/Row25.lean	456d53d83eb147e1100d8ecf6459b4b9aba2c8b8768d9657e290a3e71decf912	match	ExtraP29.Data	yes
+ExtraP29.Row26	ExtraP29/Row26.lean	3a55d4e6124f5b13218a355a60a5be1d9e657f7695b68d5d7ab6ba2584ff7eba	match	ExtraP29.Data	yes
+ExtraP29.Row27	ExtraP29/Row27.lean	d49fe5a15d8a96c4df38427c823be5f645681e77cd09d2edbc0f307004bac694	match	ExtraP29.Data	yes
+ExtraP29.Row28	ExtraP29/Row28.lean	d56d20225ec8405d00b464b2731321f2edcee3c11184e550569241b2212b7fad	match	ExtraP29.Data	yes
+ExtraP29.Row3	ExtraP29/Row3.lean	0b426864a4a0efab895913395c290614efc7a32b69a87712e77d53e02ee8cf40	match	ExtraP29.Data	yes
+ExtraP29.Row4	ExtraP29/Row4.lean	0f201f8f387f17a64fb9ef23ba0d30af53620c303115781f516548c673e84f6a	match	ExtraP29.Data	yes
+ExtraP29.Row5	ExtraP29/Row5.lean	48e6fbdace543ec3e4a6c8eab1424da438326863abc9f3525aa6b4e1db63ed2d	match	ExtraP29.Data	yes
+ExtraP29.Row6	ExtraP29/Row6.lean	6af68dcd2313478c142b97aa6c3a52e5037f805cb141a379a8700563cb677101	match	ExtraP29.Data	yes
+ExtraP29.Row7	ExtraP29/Row7.lean	412338b88b7e2db562607cb95feb327410f814d419e4efd58ee1787553d8d425	match	ExtraP29.Data	yes
+ExtraP29.Row8	ExtraP29/Row8.lean	850e08c527fcffd821c469f2a288737663aad347122a8b99a24965a794509166	match	ExtraP29.Data	yes
+ExtraP29.Row9	ExtraP29/Row9.lean	eb1092301e08a1e3be5e597cc2341dfacaa09c6cda24987c3db7a2746a5a09a2	match	ExtraP29.Data	yes
+ExtraP29.Tree16	ExtraP29/Tree16.lean	a8ef7e6d0ef9a53c3e8f8d282cf538b87a1aa93b3fc0cd7a90b12205adf80177	match	ExtraP29.Data	yes
+ExtraP29.Tree8	ExtraP29/Tree8.lean	33e836c9d44935df23e1b533176370ac3e726f141bc4a23730a2fe659eac92bf	match	ExtraP29.Data	yes
+ExtraP41.Data	ExtraP41/Data.lean	cbf5a0693cbecf5461b5c1ea8f450deac0f75152a6bc1ca0183e43ab8440d615	match	ExtraReader PortableChunks	yes
+ExtraP41.Grid	ExtraP41/Grid.lean	138c53d936b948a5097f76ce9a37416349fdc22bf661fd2d9f512adbb0564b06	match	ExtraP41.Row0 ExtraP41.Row1 ExtraP41.Row2 ExtraP41.Row3 ExtraP41.Row4 ExtraP41.Row5 ExtraP41.Row6 ExtraP41.Row7 ExtraP41.Row8 ExtraP41.Row9 ExtraP41.Row10 ExtraP41.Row11 ExtraP41.Row12 ExtraP41.Row13 ExtraP41.Row14 ExtraP41.Row15 ExtraP41.Row16 ExtraP41.Row17 ExtraP41.Row18 ExtraP41.Row19 ExtraP41.Row20 ExtraP41.Row21 ExtraP41.Row22 ExtraP41.Row23 ExtraP41.Row24 ExtraP41.Row25 ExtraP41.Row26 ExtraP41.Row27 ExtraP41.Row28 ExtraP41.Row29 ExtraP41.Row30 ExtraP41.Row31 ExtraP41.Row32 ExtraP41.Row33 ExtraP41.Row34 ExtraP41.Row35 ExtraP41.Row36 ExtraP41.Row37 ExtraP41.Row38 ExtraP41.Row39 ExtraP41.Row40 ExtraP41.Tree8 ExtraP41.Tree16	yes
+ExtraP41.Row0	ExtraP41/Row0.lean	40a684819c0b5f0a4b6a4f65026a8c4b1b2632016cf1e8028db981d6527430c1	match	ExtraP41.Data	yes
+ExtraP41.Row1	ExtraP41/Row1.lean	4f9252a02d4426e24736a4ed4379bc82aec4e0e0aa5d9a0b454565f6fdb683db	match	ExtraP41.Data	yes
+ExtraP41.Row10	ExtraP41/Row10.lean	7b9a1dbe78855173bb847382c02481843e3c790804bb28a0d67d8c3de017593e	match	ExtraP41.Data	yes
+ExtraP41.Row11	ExtraP41/Row11.lean	73adfd12acbb6303a3846f1b59a9dc6060c7d1ac94b4a6a3e9e08deb66ff475d	match	ExtraP41.Data	yes
+ExtraP41.Row12	ExtraP41/Row12.lean	086d2a42f3ff470906b85d044072c1ef349b1b0624256791db3f796b9b5f44fc	match	ExtraP41.Data	yes
+ExtraP41.Row13	ExtraP41/Row13.lean	4a03a74218e7062ce537511f2a9ddb8b6a4276123170f8556911418d332169bc	match	ExtraP41.Data	yes
+ExtraP41.Row14	ExtraP41/Row14.lean	c81537fca3f21361b29f23a41cc8c1bd0a2c7d7378253c286312be2498a1bf2d	match	ExtraP41.Data	yes
+ExtraP41.Row15	ExtraP41/Row15.lean	38c22adfb198b7dc52736f68a48c824850113e9433e66c48fae6f9b879e21b64	match	ExtraP41.Data	yes
+ExtraP41.Row16	ExtraP41/Row16.lean	3e3f859a9f3bc0a2626aba417ca6a4ca0a296138c0c320182a93d39f959c9a99	match	ExtraP41.Data	yes
+ExtraP41.Row17	ExtraP41/Row17.lean	640487ecb27e76ded1d0f2335b3b11b8afd7f4eccc5ec11b361b45c99ccb44b5	match	ExtraP41.Data	yes
+ExtraP41.Row18	ExtraP41/Row18.lean	848e70000c42a5eaaf4aada7511b9c483d0207c40f16be83528f8c40d3d2c2b5	match	ExtraP41.Data	yes
+ExtraP41.Row19	ExtraP41/Row19.lean	b4d3d44ac601434bdddd12499b1a56627f6e0675061794338c01d6fc4d9ad515	match	ExtraP41.Data	yes
+ExtraP41.Row2	ExtraP41/Row2.lean	c4cc74d437e744196e4b39d09bf4ef89b91c35e0c9698d7cf00810dbd0458c59	match	ExtraP41.Data	yes
+ExtraP41.Row20	ExtraP41/Row20.lean	81ab164f1bfcd4f51cae1a2e7dfe192e78e6db1118d8ae0f65b2ad965452410b	match	ExtraP41.Data	yes
+ExtraP41.Row21	ExtraP41/Row21.lean	bca5f5eb0030270b13502ba23ba6c0057d5fb80be9397c0a02b7f4bf613c27cb	match	ExtraP41.Data	yes
+ExtraP41.Row22	ExtraP41/Row22.lean	e67a0d008a369f41646f45e3a49e2aeccb2c5fa9f66cd862f3292d83e8e52c04	match	ExtraP41.Data	yes
+ExtraP41.Row23	ExtraP41/Row23.lean	aa7db0a2af8ee8165799e7e6cc0bd9bb65b17aac01110cf413d8fa77489d9e99	match	ExtraP41.Data	yes
+ExtraP41.Row24	ExtraP41/Row24.lean	86a50628cb05eebb839327484cd4fbbcd0b5bd7de88b029f700b62f0a725067e	match	ExtraP41.Data	yes
+ExtraP41.Row25	ExtraP41/Row25.lean	708509769765b3a9cb2efc835fb09cd34f04d3e65c62aa4f9a9164461be290db	match	ExtraP41.Data	yes
+ExtraP41.Row26	ExtraP41/Row26.lean	d247ce49d846f1c3e3af71ebfefbe9021eaf51373759b463936e7298d29112a6	match	ExtraP41.Data	yes
+ExtraP41.Row27	ExtraP41/Row27.lean	9d653d6ecb07799342029a841e9b96076fa82db80057c44bc03a9519dbb8ce24	match	ExtraP41.Data	yes
+ExtraP41.Row28	ExtraP41/Row28.lean	74df419b7e8b02ecb0a592bd71099d142e69bec5c63ab6adc1ccbdfecd2ff969	match	ExtraP41.Data	yes
+ExtraP41.Row29	ExtraP41/Row29.lean	1b6d5f1361ac6e482d25db771a919f51815419dce3e929caef8da86c886391e2	match	ExtraP41.Data	yes
+ExtraP41.Row3	ExtraP41/Row3.lean	d4033fc38501c4717e806e401a15b127e19e91e2b7a0d46a8c398f867faca99b	match	ExtraP41.Data	yes
+ExtraP41.Row30	ExtraP41/Row30.lean	293e2a57fd5cba3dde479bfd9c9a06da5420eecf08ff1d1408ae79a5645f4ffa	match	ExtraP41.Data	yes
+ExtraP41.Row31	ExtraP41/Row31.lean	672adbce2d530af0f8cc8dfe3d6d359de07aab62149642957ac32427e37e7a55	match	ExtraP41.Data	yes
+ExtraP41.Row32	ExtraP41/Row32.lean	7519faf5d6e4b6162c83c499d667813ab1d6784a6fcf244f31d44e62be3bcdd3	match	ExtraP41.Data	yes
+ExtraP41.Row33	ExtraP41/Row33.lean	dd989bf96226f336a82ec89d83f08c5e46a1dfb4aee59e9c8b49c48020034433	match	ExtraP41.Data	yes
+ExtraP41.Row34	ExtraP41/Row34.lean	8804d7a7b851f2eef2311b19f419c21095cd7f25197c9f91017b25cf3746afe5	match	ExtraP41.Data	yes
+ExtraP41.Row35	ExtraP41/Row35.lean	683ce3decd864cfdb6e01f18cd2371a8a95cd8c2ed078e361feaa2a0d6a64ea6	match	ExtraP41.Data	yes
+ExtraP41.Row36	ExtraP41/Row36.lean	ad62e9967853ecf5a19ec2c775bc95b68c3546631656eb3a36adf98ef5d71737	match	ExtraP41.Data	yes
+ExtraP41.Row37	ExtraP41/Row37.lean	4974e1eda40b49b8be05c30c4aba1b4d8c4e5471ec6fc4a9f1db43a424f92db2	match	ExtraP41.Data	yes
+ExtraP41.Row38	ExtraP41/Row38.lean	63f55aeb294cc86af174d279b0b2a8e653ab93c0092009616b6bd7ffe9093b4c	match	ExtraP41.Data	yes
+ExtraP41.Row39	ExtraP41/Row39.lean	ced5b9299c7f5d41e0cae8548a52e8909dbfec6393bbdd62d619e3abae7a0057	match	ExtraP41.Data	yes
+ExtraP41.Row4	ExtraP41/Row4.lean	de8fca8b3eebbd44516f4334880b2da8f2d986c72b6071368fb94bd1ac6b1424	match	ExtraP41.Data	yes
+ExtraP41.Row40	ExtraP41/Row40.lean	3eb0c24cc6350e31018b062017b2a66a684f8b367e175c7c1e98e3aa4fa92d80	match	ExtraP41.Data	yes
+ExtraP41.Row5	ExtraP41/Row5.lean	3698d5a8f9b7bb9bc989e6bb704c4760650a6450d727bd67636e80153d898b24	match	ExtraP41.Data	yes
+ExtraP41.Row6	ExtraP41/Row6.lean	f5e4826e393c83b9909c02423e2829a8575e7e144c8b7e5c95a7f5b974d6c057	match	ExtraP41.Data	yes
+ExtraP41.Row7	ExtraP41/Row7.lean	549cd10021e058692f16f409bc2cc5054ec7de993a6d8659c08b88df1f7c16c7	match	ExtraP41.Data	yes
+ExtraP41.Row8	ExtraP41/Row8.lean	c0fe5534605ed853a40b62c1f3e842585481772dd7d575091a0a214ab0b01c8c	match	ExtraP41.Data	yes
+ExtraP41.Row9	ExtraP41/Row9.lean	85f1610ff155ebb1f1becf65f9622e7ef0aa3217d77a12bb50ec7687e6fbd381	match	ExtraP41.Data	yes
+ExtraP41.Tree16	ExtraP41/Tree16.lean	ad21082f30d4eab3bf69d1a2008a87e690e2dd7b1ea615f03f5ed6af593e4240	match	ExtraP41.Data	yes
+ExtraP41.Tree8	ExtraP41/Tree8.lean	d1252d2443449e60d0cd014f8d82acd4b5f649a6e9b42c48c18f149eeaa00008	match	ExtraP41.Data	yes
+ExtraReader	ExtraReader.lean	15eefba9c775357fb4d00ff8fed96443a7fb6cb72a566d84684695601bc970d4	match	ExtraTree	yes
+ExtraTree	ExtraTree.lean	6bf3b480512bb9e12ed6dbee41426e59940d11f0e6033eb5f5b3180d8c111d56	match	CoverTree	yes
+GridDivisor	GridDivisor.lean	62172186e5fb056607e972397b65d1c0f58867b2bdcea24a917bd4ecad7434e5	match	ExtraReader GuardReader EGFew EGMass	yes
+GridReader	GridReader.lean	05e29a42e07a4454e177a2666cb6911ce5616f0285fb6474594a3e37b8d424e4	match	CoverTree	yes
+GridSplit	GridSplit.lean	dda2aae3668284f3dd1e97840d458ad4b1cf9311547ede1fcda4dc7fef05af99	match	LonelyRunner.GcdLift Mathlib.Data.Nat.ModEq	yes
+GuardP11.Data	GuardP11/Data.lean	db9923fbcda0f3b5c9a47166ff1ad28e67f6ed385720a0005a1857b829e0c5f4	match	GuardReader PortableChunks	yes
+GuardP11.Grid	GuardP11/Grid.lean	d75a1fba3fcf1dafcbf0ba758ff5aafdde510bbfcfe9c112d19346eff7fb28c5	match	GuardP11.Row0 GuardP11.Row1 GuardP11.Row2 GuardP11.Row3 GuardP11.Row4 GuardP11.Row5 GuardP11.Row6 GuardP11.Row7 GuardP11.Row8 GuardP11.Row9 GuardP11.Row10 GuardP11.Row11 GuardP11.Row12 GuardP11.Row13 GuardP11.Row14 GuardP11.Row15 GuardP11.Row16 GuardP11.Row17 GuardP11.Row18 GuardP11.Row19 GuardP11.Row20 GuardP11.Row21 GuardP11.Tree8 GuardP11.Tree16 GuardP11.Tree32	yes
+GuardP11.Row0	GuardP11/Row0.lean	c6d4cfe5c05777c907b58c4858e19aa790b9d92cc88e8a6e5292bb9e2a559b6c	match	GuardP11.Data	yes
+GuardP11.Row1	GuardP11/Row1.lean	db6d240619986180ad4d0af4eb890f40113509473f9fc42539e608f45b779fd1	match	GuardP11.Data	yes
+GuardP11.Row10	GuardP11/Row10.lean	1e6b25dd0c3ac539b7a07435d55c6d3cda79ee43fb9580ca23bf4ed46c293a3c	match	GuardP11.Data	yes
+GuardP11.Row11	GuardP11/Row11.lean	1c836e0f7e6fde7fdbcfdf0110f86bf0aacba1d295efaa5d2a1d8f5a04bee617	match	GuardP11.Data	yes
+GuardP11.Row12	GuardP11/Row12.lean	3ae0e82668b332c61f710ae3084a42ac30599a0714bd1e2370283fddf31e5336	match	GuardP11.Data	yes
+GuardP11.Row13	GuardP11/Row13.lean	1ba5d36cd03395896acde3d788d9b83b4b11de2d303ee50012ef2a66f6314106	match	GuardP11.Data	yes
+GuardP11.Row14	GuardP11/Row14.lean	532d7f5749d5ad9ffd04214c8b9f7c03436601ec6c1c77182bac2eb2732a4197	match	GuardP11.Data	yes
+GuardP11.Row15	GuardP11/Row15.lean	9c4c501c1304c87e23e528727ba284bec1a17c50a6740a6cf7b290075fb07cfb	match	GuardP11.Data	yes
+GuardP11.Row16	GuardP11/Row16.lean	746c4723084570120a09cdb877ab1524f15a66e0bd90eaae9463ac0c98e1f76f	match	GuardP11.Data	yes
+GuardP11.Row17	GuardP11/Row17.lean	dd725e0a8d9db367c2c01c0081c10ec7f978778b80f2ad71144d502c53bb5a07	match	GuardP11.Data	yes
+GuardP11.Row18	GuardP11/Row18.lean	2f437fd1c59be652d4a52235aee580ba59bd0aad62329985bc4f74d9fdcc4e0a	match	GuardP11.Data	yes
+GuardP11.Row19	GuardP11/Row19.lean	0c42c9e79548d79c27efb875d5e1fae2756b195531c09be6897b2130874b4b11	match	GuardP11.Data	yes
+GuardP11.Row2	GuardP11/Row2.lean	7b7ee8684a0f6075fd7b547df7170e5eb187d3106e238a808737c1eb420e4a6d	match	GuardP11.Data	yes
+GuardP11.Row20	GuardP11/Row20.lean	59e9f7cc5d0de200191eb206cb4afb71bb446100a5ae1cdacf665e760b63fa50	match	GuardP11.Data	yes
+GuardP11.Row21	GuardP11/Row21.lean	6957933a168144837debb799c18a39474cde96fdbaec87f3f854f5cef7eb9805	match	GuardP11.Data	yes
+GuardP11.Row3	GuardP11/Row3.lean	cea7f1c34c68e5e2f023a59d0a07a19eeb0ebc89c274cd58951759cb157ed7ee	match	GuardP11.Data	yes
+GuardP11.Row4	GuardP11/Row4.lean	d3fb9ed4a5015888154fbf5ba19f7aa1c32e977892ccd35c187ccbd3641462cb	match	GuardP11.Data	yes
+GuardP11.Row5	GuardP11/Row5.lean	b965ddf3819b5cf93776e6c962e949818ff427e56b73a528dd3c9e976cd5a571	match	GuardP11.Data	yes
+GuardP11.Row6	GuardP11/Row6.lean	d140540d6798e0816848454c780ecdcfd7a709cdd4931c300a57a71055368e8f	match	GuardP11.Data	yes
+GuardP11.Row7	GuardP11/Row7.lean	c1b54151102dfd2f3b6af97cffb500c777d039f466f38f16147ef04d1b23a5e1	match	GuardP11.Data	yes
+GuardP11.Row8	GuardP11/Row8.lean	b6255f0ee4d3736302092d0d90cebf55f6fd3e8ba0277efe1fcc8585d94255be	match	GuardP11.Data	yes
+GuardP11.Row9	GuardP11/Row9.lean	d40d3efcf599c6a8b4b7bee4857ee7cf46547f45a2ad5aa7c606e7efa648eb0b	match	GuardP11.Data	yes
+GuardP11.Tree16	GuardP11/Tree16.lean	35e54d0f22a63ffca8a1061fb4c6ea68f8021ceddd6aa36363ff4334c8ec29c2	match	GuardP11.Data	yes
+GuardP11.Tree32	GuardP11/Tree32.lean	92e94a6f16484524ce273f9d53548aaa9be5aacb7fbe5ba8ac7ef4d83dae3c8b	match	GuardP11.Data	yes
+GuardP11.Tree8	GuardP11/Tree8.lean	32d2b7925f7aac98506cb1a6808d32b3343375c319de6a87de508c9d9b243266	match	GuardP11.Data	yes
+GuardP19.Data	GuardP19/Data.lean	1f6dbb4ee5b74ecd3c7bb531b6b4f9bee25d665d14e86c0824a9a524407c2d6b	match	GuardReader PortableChunks	yes
+GuardP19.Grid	GuardP19/Grid.lean	08e6d734a993df687beef311012baaae9678b34d68ae42cb95a81143577f85cf	match	GuardP19.Row0 GuardP19.Row1 GuardP19.Row2 GuardP19.Row3 GuardP19.Row4 GuardP19.Row5 GuardP19.Row6 GuardP19.Row7 GuardP19.Row8 GuardP19.Row9 GuardP19.Row10 GuardP19.Row11 GuardP19.Row12 GuardP19.Row13 GuardP19.Row14 GuardP19.Row15 GuardP19.Row16 GuardP19.Row17 GuardP19.Row18 GuardP19.Tree8 GuardP19.Tree16	yes
+GuardP19.Row0	GuardP19/Row0.lean	29fe696ba1e5e868b17f2f552f6b614b43a3c61db067499201047933802ae6c4	match	GuardP19.Data	yes
+GuardP19.Row1	GuardP19/Row1.lean	92c35abd430326e47077ba3c8e54c383e180f39b7c0ee4c3a83aafa72a0c1e3f	match	GuardP19.Data	yes
+GuardP19.Row10	GuardP19/Row10.lean	f4abaa3b6b80630c944451de866a0bfa19c9337fef71b1739263ad7907984870	match	GuardP19.Data	yes
+GuardP19.Row11	GuardP19/Row11.lean	82ccc522ab417681e107e85d3fd5f980efa585abbc094fd2e593aec3164ddc7a	match	GuardP19.Data	yes
+GuardP19.Row12	GuardP19/Row12.lean	2eacadf89c0993f9e8026e4452b0e326b6c886e9b6baae09276c0b44b7c7b5af	match	GuardP19.Data	yes
+GuardP19.Row13	GuardP19/Row13.lean	63b47633c9310f2c163e09f7cd2eb9815b6a4a1d279183502ec1428eb0033b7e	match	GuardP19.Data	yes
+GuardP19.Row14	GuardP19/Row14.lean	21edc61c2fe65aaedcefc3bea39bea7390ea6dc4bbf64a5bd9cdd96e72cf81b5	match	GuardP19.Data	yes
+GuardP19.Row15	GuardP19/Row15.lean	e24357d0a03c38ce1e6a27848d7c11e2a4a72bf73592f3bfa37dd52abec4c14e	match	GuardP19.Data	yes
+GuardP19.Row16	GuardP19/Row16.lean	f53ac64488bcbbec57884edeab5e666f8aa46cb07d8376c70fa8849bdad75da2	match	GuardP19.Data	yes
+GuardP19.Row17	GuardP19/Row17.lean	9169d9f207f286edc6f84b5f887c542b0d962d36046ca615b1b357d85f581c09	match	GuardP19.Data	yes
+GuardP19.Row18	GuardP19/Row18.lean	5d1e825ae6e9f869f8debc72edecf73acc9226dd282047fa990520d7f8a16339	match	GuardP19.Data	yes
+GuardP19.Row2	GuardP19/Row2.lean	1baf8551f80051ca4bfb093ad9331274fd8a86a8ccdf3a0489c76ccf140e6120	match	GuardP19.Data	yes
+GuardP19.Row3	GuardP19/Row3.lean	e42e20a433a4697b61c87777ea123b3bf57569335a8d16ccb864a2847b2ae6a8	match	GuardP19.Data	yes
+GuardP19.Row4	GuardP19/Row4.lean	81041e0feb2f8c60e61c18d99e0f43cdd383b2845c401da5cf08a4451199c241	match	GuardP19.Data	yes
+GuardP19.Row5	GuardP19/Row5.lean	ead98e89a64fc8ce56a176ba13849dc35740d1903acea768ff70cf75beda6d2c	match	GuardP19.Data	yes
+GuardP19.Row6	GuardP19/Row6.lean	1b9905b7328c3eb3fc9308f8008b604c5d4bd2c008c3b076fe49f0761df6187c	match	GuardP19.Data	yes
+GuardP19.Row7	GuardP19/Row7.lean	f41f0a4bc201297a4d0c2000f01d94f1222432a39d8f76c4b55f79e1a5a1d73f	match	GuardP19.Data	yes
+GuardP19.Row8	GuardP19/Row8.lean	aeb4b941c1c8dad8abcdf586257159bee32fbdc4cf7f796f3a79b6c69fa471a3	match	GuardP19.Data	yes
+GuardP19.Row9	GuardP19/Row9.lean	28fa4489e1640733f56f1531fe38fe3d1ec32dd6d41801de6c1dd48cbde82011	match	GuardP19.Data	yes
+GuardP19.Tree16	GuardP19/Tree16.lean	0cb04ee1bad01eccec7880d01b90bae31a42eefbc92b966bfbc7befe45f9bea7	match	GuardP19.Data	yes
+GuardP19.Tree8	GuardP19/Tree8.lean	0c3b13674e11783bfd6e57f9abf21b84c92dd8dd26f639c43eaf836db5931fda	match	GuardP19.Data	yes
+GuardReader	GuardReader.lean	f690687877c01ffe65e417febf7813b17d6a59afedb7e9c2881d87fef81940af	match	GuardTree	yes
+GuardTree	GuardTree.lean	dcbebfe58983da2e6a0fd8f2a74e4f992b7092d1cd6bbb4bf68493a37fff7e52	match	ExtraTree	yes
+ListBridge	ListBridge.lean	7d3f4e941334b78aa127b15c30999f0258615f185a2e265efd4c895e48a823f0	match	LonelyRunner.Core Conjectures.LonelinessCoalescenceValue	yes
+LonelyRunner.Core	LonelyRunner/Core.lean	5a6092ee4cb4e4cc9ed0e9a8bb56e0ec878d9d50b0a90034174c63895f670c50	match	Mathlib.Analysis.Normed.Group.AddCircle Mathlib.NumberTheory.DiophantineApproximation.Basic Mathlib.Tactic	yes
+LonelyRunner.FiberReduction	LonelyRunner/FiberReduction.lean	4e832eba872567787a22ad13b7a3d95e1c9c5329fee31756c89e579b49d8f74c	match	LonelyRunner.GcdLift LonelyRunner.GateSum	yes
+LonelyRunner.GateSum	LonelyRunner/GateSum.lean	2d41ebe5274d061e2bd2057945b9e89e97bea1c8b5fb55e43923744c3932126d	match	LonelyRunner.Gates Mathlib.Analysis.MeanInequalities	yes
+LonelyRunner.Gates	LonelyRunner/Gates.lean	6be5cdc3a857749e219371c080e8130a006935868644c35a4745fa3cce608a06	match	LonelyRunner.Sieve Mathlib.Analysis.Complex.ExponentialBounds	yes
+LonelyRunner.GcdLift	LonelyRunner/GcdLift.lean	5365fe3d1eaf9951e88b5203b8cd19c54e78ab8a123da9053dedf407c628666d	match	LonelyRunner.Sieve	yes
+LonelyRunner.Main	LonelyRunner/Main.lean	0eb3ce4da171ffe7d10ea7cdf48b425ee82cf9e71c9c24abf92b749eb4b913c1	match	LonelyRunner.Core	yes
+LonelyRunner.RealSpeeds	LonelyRunner/RealSpeeds.lean	3d82c6b563a64df5d76c13bca5268b0f2a10e39dc255121551ac6841217bc289	static-snapshot	Eight BaseFive SixBase Mathlib.LinearAlgebra.Dual.Lemmas Mathlib.NumberTheory.Real.Irrational	yes
+LonelyRunner.Sieve	LonelyRunner/Sieve.lean	33160e4a548140cbfb29cfedc305f93741bc3601b5de3b9b91748dd9bb3ff2c8	match	LonelyRunner.Main	yes
+PlaneCutoff	PlaneCutoff.lean	d09402e38d3164567c6fcc68e9f04bf34963ae48000f40656a82b3b0ba22c3ee	match	Staircase LonelyRunner.FiberReduction	yes
+PortableChunks	PortableChunks.lean	dce5fa1e000a43de86e26e0965ccc4154afe445c59a4a844af1f94860f02cc65	match	GridReader	yes
+Prove2MeBridge	Prove2MeBridge.lean	05a4828dd5a6617234edeb3fe58b6c4a22d2497034d4d8ea53948ca6bbca0ecd	match	Eight Definitions.Def_LonelyRunnerConjecture_Defs	yes
+Read37	Read37.lean	2e6c30059c0bb8c00307be64e494a9549b8abfbdb5c98cf9aec46581a3ca18af	match	GridReader	yes
+Read43	Read43.lean	4a909bd8dff6b8e5697d38d5e1882450a45336a0f17bce8d8833f6f8e163ca86	match	GridReader	yes
+Research07.LRC3.Circ	Research07/LRC3/Circ.lean	3b619f50a344503bb73b4235356012621ff70c13da38e986edc7d40e23e69f2b	match	Mathlib	yes
+Research07.LRC5.Discrete	Research07/LRC5/Discrete.lean	de30b47f94506a48d95a6976162f9a0a78d33923b661811a01e4ccad517d45ee	match	Research07.LRC3.Circ Valuation436	yes
+Research07.LRC7.Carry	Research07/LRC7/Carry.lean	7b5932231e86853e3bdf381495ef3dbab59dd2dbb3e472ef5479161d068bbd2f	match	Research07.LRC7.Discrete	yes
+Research07.LRC7.Case4	Research07/LRC7/Case4.lean	161f858fe203b9fed320df477349a10ad66a5737e380e0304d2d6f34b40d2054	match	Research07.LRC7.Filtering	yes
+Research07.LRC7.Case4Int	Research07/LRC7/Case4Int.lean	28731a70b1dee2bd7d8d05b4def380b2a29afa88d9de9e89d1f9301f62d4055b	match	Research07.LRC7.Case4 Research07.LRC7.NormU Research07.LRC7.Compress	yes
+Research07.LRC7.Case5m	Research07/LRC7/Case5m.lean	14ca691dea7500f1b48df0709b5197fd6a01511827dc3fea105998816cb6cfca	match	Research07.LRC7.Case5mC61 Research07.LRC7.Case5mC62 Research07.LRC7.Case5mC63 Research07.LRC7.Case5mC64 Research07.LRC7.Case5mC65 Research07.LRC7.Case66 Research07.LRC7.Case5mTop Research07.LRC7.Case5mL10	yes
+Research07.LRC7.Case5mBase	Research07/LRC7/Case5mBase.lean	7fcf515b3b57ad362c72efd8cdb374b1fef0b2be3deb921812ee4925eaba9c1a	match	Research07.LRC7.Compress Research07.LRC7.Differences	yes
+Research07.LRC7.Case5mC61	Research07/LRC7/Case5mC61.lean	c9f91788433a97c8c6713438fecb22fc49f849480b16f1df4cb5cd8660d183f9	match	Research07.LRC7.Case5mTop Research07.LRC7.Case5mL9b	yes
+Research07.LRC7.Case5mC62	Research07/LRC7/Case5mC62.lean	782dfa130aaff1435ac60a5232a5bbe4a2c80fcdb60cbfad0533714913a4e1ad	match	Research07.LRC7.Case5mTop Research07.LRC7.Case5mL9b Research07.LRC7.Case5mL10	yes
+Research07.LRC7.Case5mC63	Research07/LRC7/Case5mC63.lean	74097ca50e85889813510ec249ad67bccf6049ee16dcd3948b7146e0cf9bb17c	match	Research07.LRC7.Case5mTop Research07.LRC7.Case5mL9b Research07.LRC7.Case5mL10	yes
+Research07.LRC7.Case5mC64	Research07/LRC7/Case5mC64.lean	34cc9441790c6592c88a6ab452e9051d6bb0b847abb6352afce88c3fd49a4665	match	Research07.LRC7.Case5mTop Research07.LRC7.Case5mL9b Research07.LRC7.Case5mL10	yes
+Research07.LRC7.Case5mC65	Research07/LRC7/Case5mC65.lean	4abea00de3697bf572ead57c41c1f0a54516a4189e4cbd5f81477c159685ddec	match	Research07.LRC7.Case5mTop Research07.LRC7.Case5mL9b Research07.LRC7.Case5mL10	yes
+Research07.LRC7.Case5mCases	Research07/LRC7/Case5mCases.lean	0dd36c3a584d76812acbd0d97db1581d3b8229a2b7a0959cc1d8b36cb91f1101	match	Research07.LRC7.Case5mBase Research07.LRC7.Carry	yes
+Research07.LRC7.Case5mL10	Research07/LRC7/Case5mL10.lean	37b3ce49356683be95c459fa5028cb8a0ad788251b20ed46548e84a2fcfa825f	match	Research07.LRC7.Case5mCases	yes
+Research07.LRC7.Case5mL9	Research07/LRC7/Case5mL9.lean	94c8be02198ccaa0a7d94de1cfe84172ae1b34c095867454c813468b993e1848	match	Research07.LRC7.Case5mCases	yes
+Research07.LRC7.Case5mL9b	Research07/LRC7/Case5mL9b.lean	e3e53b998cc33c27c70dd1a8cc35243d1da0ff88e3a0a179cd5bf5419fe1114b	match	Research07.LRC7.Case5mL9	yes
+Research07.LRC7.Case5mTop	Research07/LRC7/Case5mTop.lean	2cd540a89e1db5383eade25c61c549dfda90ffabb98260579fc9ccf93d4bcd1e	match	Research07.LRC7.Case4Int Research07.LRC7.NormU Research07.LRC7.Case5mBase Research07.LRC7.Case5mCases	yes
+Research07.LRC7.Case66	Research07/LRC7/Case66.lean	ba3b20aa26f0e907a8ae12c30cf5c3ad9497bb25a73725c2c3169e7507a42179	match	Research07.LRC7.Case5mL10 Research07.LRC7.Case5mL9b Research07.LRC7.Case5mTop	yes
+Research07.LRC7.Compress	Research07/LRC7/Compress.lean	7e6936b64e8d9d7e6587776299bcb95fc45cf2b72ffcc0a8e00a79abb31efa81	match	Research07.LRC7.Discrete	yes
+Research07.LRC7.Differences	Research07/LRC7/Differences.lean	7b86a41079d410cbaab2b94067bf1bfe84088a2ad605049f27e61a7e7838322a	match	Research07.LRC7.Filtering	yes
+Research07.LRC7.Discrete	Research07/LRC7/Discrete.lean	ebf4e97db5bd16db46b0130c5af01386a384f11862dbf5bd95bd04336007c33c	match	Research07.LRC5.Discrete	yes
+Research07.LRC7.Filtering	Research07/LRC7/Filtering.lean	df4cbd2f30ac293dec7a61668e7d9da5a688ae29d355fec3fcf89d53ae08627a	match	Research07.LRC7.Discrete	yes
+Research07.LRC7.Finite	Research07/LRC7/Finite.lean	c6929956c10cebb690a497518317923114389c9c22cb5d1ec34de99b7d0560f0	match	Research07.LRC7.FiniteStage1 Research07.LRC7.FiniteStage2	yes
+Research07.LRC7.FiniteBase	Research07/LRC7/FiniteBase.lean	4c7fe58261b5083712cb55d5f356b807a117e0b044bbddf9fed14b9d293fef9e	match	Research07.LRC7.Filtering	yes
+Research07.LRC7.FiniteStage1	Research07/LRC7/FiniteStage1.lean	e99283f57f968558588b9459803364683a9d0dd35a926d209a3e1a6b7fc51bcd	match	Research07.LRC7.FiniteBase	yes
+Research07.LRC7.FiniteStage2	Research07/LRC7/FiniteStage2.lean	b5eecc131adee4569a5d9340489573bc05a7cd9c7ff30aeb9381fa9c4c1cab13	match	Research07.LRC7.FiniteBase	yes
+Research07.LRC7.IntCase	Research07/LRC7/IntCase.lean	8dfc99595045289830a9afd7303acff92e292c29e917e95cd1ff843cff52a1e0	match	Research07.LRC7.Finite Research07.LRC7.Compress	yes
+Research07.LRC7.NormU	Research07/LRC7/NormU.lean	709b6f59dadef0936fdf68cd496efbcc11e4a5b30106c5edb2cebfc768b480b7	match	Research07.LRC7.Discrete	yes
+Seven31	Seven31.lean	132f7966033bd9dc729353b2e4bc2da571cdbc0ca679ed9f45341ec6e53a7111	match	SevenCases Mathlib.Data.Fintype.Fin	yes
+SevenCases	SevenCases.lean	fe31139b5418f49edc72ec8dec465a98f277acc9dd9704bf489c9e3afe9fae86	match	SevenTables	yes
+SevenCheck	SevenCheck.lean	f0bd1b00b590ad064e3d87d82a19a57de02c45ddbdd9028824627cd8ce394272	match	SevenReduction	yes
+SevenCompletion	SevenCompletion.lean	ff2bfe6fd3a0fbfa1a879356a8746083b85e6590dd2e85e33adb3f97cf81aab9	match	ShortSeven127	yes
+SevenReduction	SevenReduction.lean	2edebc7eb0e8f58a20b500d30f375cc03f8f077c01e81a832444f1144f39aefe	match	PlaneCutoff SixBase	yes
+SevenTables	SevenTables.lean	28fbde46b2c6178ba68f299a5dca0ef43f64ccc567a5e80d7d8429b0d690e36c	match	SevenCheck	yes
+ShortSeven127	ShortSeven127.lean	c3fc75d3374f3551fd120fd5bddc4466367d8b7a9102c48dc3d7a24daa593cc6	match	EGMassSix SixExtraMass ExtraP13.Grid ExtraP23.Grid ExtraP29.Grid ExtraP41.Grid GuardP11.Grid GuardP19.Grid Campaign.P73.Seal C1.P79.Grid C1.P83.Grid C1.P89.Grid C1.P97.Grid C1.P101.Grid C1.P103.Grid C1.P107.Grid C1.P109.Grid C1.P113.Grid C1.P127.Grid	yes
+SixBase	SixBase.lean	e5bda870eb8a1ff4f8dc2a0472ad0a5c71d444ba938b3ebd1bfc396fd709e828	match	LonelyRunner.Core Research07.LRC7.IntCase Research07.LRC7.Case4Int Research07.LRC7.Case5m	yes
+SixExtraMass	SixExtraMass.lean	697cad085334bf4729c98437ca7f2d61cbe3c72279529704c3e8a802c59caefb	match	GridDivisor	yes
+Staircase	Staircase.lean	5cc9732710dd7c1b7ef1669ece958aec159286946d1b35f406388fc36b2487c5	match	LonelyRunner.Core Mathlib.RingTheory.PrincipalIdealDomain Mathlib.Data.Fintype.Pigeonhole Mathlib.Data.Fintype.Pi	yes
+Valuation436	Valuation436.lean	6d14bac08117785d89d531e7726a869648c60154695d72261959968dcccbe7dd	match	Mathlib.NumberTheory.Padics.PadicVal.Basic	yes

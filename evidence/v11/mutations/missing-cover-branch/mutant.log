@@ -1,0 +1,11 @@
+✖ [2/3] Building Cover37Cases (30s)
+trace: .> LEAN_PATH=<package-cache>/Cli/.lake/build/lib/lean:<package-cache>/batteries/.lake/build/lib/lean:<package-cache>/Qq/.lake/build/lib/lean:<package-cache>/aesop/.lake/build/lib/lean:<package-cache>/proofwidgets/.lake/build/lib/lean:<package-cache>/importGraph/.lake/build/lib/lean:<package-cache>/LeanSearchClient/.lake/build/lib/lean:<package-cache>/plausible/.lake/build/lib/lean:<package-cache>/mathlib/.lake/build/lib/lean:./.lake/build/lib/lean <toolchain>/lean ./Cover37Cases.lean -o ./.lake/build/lib/lean/Cover37Cases.olean -i ./.lake/build/lib/lean/Cover37Cases.ilean -c ./.lake/build/ir/Cover37Cases.c --setup ./.lake/build/ir/Cover37Cases.setup.json --json
+error: Cover37Cases.lean:22:101: unsolved goals
+⊢ (cover 37 mask (layers 37 mask 3 37) 5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] [2]
+        341611615278671839456373218877779214336 &&
+      true) =
+    true
+Some required targets logged failures:
+- Cover37Cases
+error: build failed
+Command exited with non-zero status 1

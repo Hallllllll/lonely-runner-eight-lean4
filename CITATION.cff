@@ -1,12 +1,18 @@
 cff-version: 1.2.0
-message: "Please cite this repository and the exact release or commit used."
+message: "Please cite the exact release or commit used. The archived v1.0.0 is listed separately."
 title: "Lonely Runner for Eight Runners in Lean 4"
 type: software
 authors:
   - name: "Hallllllll"
 repository-code: "https://github.com/Hallllllll/lonely-runner-eight-lean4"
-version: "1.0.0"
-doi: "10.5281/zenodo.24621366"
-date-released: 2026-11-28
+version: "1.1.0"
 license: Apache-2.0
-url: "https://github.com/Hallllllll/lonely-runner-eight-lean4/releases/tag/v1.0.0"
+references:
+  - type: software
+    title: "Lonely Runner for Eight Runners in Lean 4"
+    authors:
+      - name: "Hallllllll"
+    version: "1.0.0"
+    date-released: 2026-11-28
+    doi: "10.5281/zenodo.24621366"
+    url: "https://github.com/Hallllllll/lonely-runner-eight-lean4/releases/tag/v1.0.0"

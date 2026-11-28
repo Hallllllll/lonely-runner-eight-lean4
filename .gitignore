@@ -5,3 +5,10 @@ __pycache__/
 .DS_Store
 *.tar.gz
 *.zip
+
+# Local Lean and editor artifacts
+*.olean
+*.olean.*
+*.ilean
+*.ilean.*
+*.swp

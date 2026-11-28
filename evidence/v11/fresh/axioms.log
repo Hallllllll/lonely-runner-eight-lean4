@@ -1,0 +1,3 @@
+'LonelyRunner.eight_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunnerConjecture.rosenfeld_eight_runners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunner.eight_real_speeds' depends on axioms: [propext, Classical.choice, Quot.sound]

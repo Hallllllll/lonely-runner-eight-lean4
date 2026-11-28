@@ -1,5 +1,7 @@
 """Check the frozen proof, publication modules, and release evidence."""
+import argparse
 import csv
+import difflib
 import hashlib
 import json
 import os
@@ -12,18 +14,29 @@ import tomllib
 ROOT = Path(__file__).resolve().parent.parent
 FROZEN_OVERRIDES = {
     "README.md": "release-assets/frozen/README.md",
+    "PROOF.md": "release-assets/frozen/PROOF.md",
     "lakefile.toml": "release-assets/frozen/lakefile.toml",
 }
-PUBLICATION_MODULES = {
+BRIDGE_MODULES = {
     "Definitions/Def_LonelyRunnerConjecture_Defs.lean",
     "Prove2MeBridge.lean",
 }
+REAL_SPEEDS_SOURCE = "LonelyRunner/RealSpeeds.lean"
+PUBLICATION_MODULES = BRIDGE_MODULES | {REAL_SPEEDS_SOURCE}
+V11_DOCS = {"README.md", "PROOF.md", "NOTICE", "AUDIT_V11.md"}
+V11_EVIDENCE = ("evidence/v11/fresh/", "evidence/v11/mutations/")
+V10_PUBLICATION = "release-assets/frozen/60f1b6a/"
 TIMING_TABLES = {"replay.tsv", "twenty-heads.tsv"}
 FROZEN_MANIFEST_SHA = "5ccb7f889a41acd9be00c74759a349b653d5ed3e5b892ec83da5d8907248cd87"
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 BRIDGE_METRIC_KEYS = {"wall": "Elapsed (wall clock) time (h:mm:ss or m:ss)",
                       "user_s": "User time (seconds)", "system_s": "System time (seconds)",
                       "peak_KiB": "Maximum resident set size (kbytes)", "exit": "Exit status"}
+FRESH_MODULES = ("Eight", "LonelyRunner.RealSpeeds", "Prove2MeBridge")
+LAKE_MANIFEST_WARNING = (
+    "warning: manifest out of date: git revision of dependency 'mathlib' changed; "
+    "use `lake update mathlib` to update it"
+)
 PROOF_ESCAPE = re.compile(
     r"\b(?:sorry|admit|axiom|unsafe|native_decide|ofReduceBool|sorryAx|mkSorry|"
     r"skipKernelTC|trustLevel|addDeclWithoutChecking|implemented_by)\b"
@@ -42,7 +55,9 @@ EXTRA_PRIVATE = re.compile(
 
 def release_files():
     if (ROOT / ".git").exists():
-        names = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode()
+        names = subprocess.check_output(
+            ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"], cwd=ROOT
+        ).decode()
         return set(filter(None, names.split("\0")))
     names = set()
     for directory, folders, files in os.walk(ROOT):
@@ -115,25 +130,141 @@ def check_axioms(log, expected):
     require(expected <= found and all({a.strip() for a in axioms.split(",")} <= STANDARD_AXIOMS
                                      for _, axioms in reports), f"invalid public axiom receipt: {log}")
 
-def main():
-    assets = verify("publication.sha256")
+def table(name, columns):
+    reader = csv.DictReader(read(name).decode().splitlines(), delimiter="\t")
+    require(reader.fieldnames == list(columns), f"wrong TSV header: {name}")
+    rows = list(reader)
+    require(all(None not in row and None not in row.values() for row in rows), f"malformed TSV: {name}")
+    return rows
+
+def timed(stem, status, commands):
+    metrics = dict(line.strip().split(": ", 1) for line in read(stem + ".time").decode().splitlines()
+                   if ": " in line)
+    require(read(stem + ".exit").strip() == status.encode()
+            and metrics.get("Exit status") == status
+            and metrics.get("Command being timed") in {f'"{cmd}"' for cmd in commands},
+            f"unexpected timed command or exit status: {stem}")
+    return metrics, read(stem + ".log").decode()
+
+def check_mutations():
+    base = "evidence/v11/mutations/"
+    cases = {
+        "missing-cover-branch": ("Cover37Cases.lean", "22:101", "unsolved goals"),
+        "leaf-bit-flip": ("Cover43Tables.lean", "26:2", "Tactic `decide` proved that the proposition"),
+    }
+    phases = {"mutant": "1", "restored": "0"}
+    columns = ("control", "phase", "source_file", "source_sha256", "lake_exit",
+               "wall", "peak_KiB", "error_line_column", "diagnostic")
+    rows = table(base + "verdicts.tsv", columns)
+    verdicts = {(r["control"], r["phase"]): r for r in rows}
+    require(len(rows) == 4 and verdicts.keys() == {(c, p) for c in cases for p in phases},
+            "wrong mutation verdict roster")
+    for case, (source, location, diagnostic) in cases.items():
+        prefix = base + case + "/"
+        original = read(source).decode()
+        if case == "missing-cover-branch":
+            mutant, matches = re.subn(r"\n^theorem branch2 : .*\n +\d+ = true := by decide\n",
+                                      "", original, flags=re.M)
+            require(matches == 1 and mutant.count("[branch2,branch11,") == 1,
+                    "missing mutation target for cover branch")
+            mutant = mutant.replace("[branch2,branch11,", "[branch11,")
+            residual = "341611615278671839456373218877779214336"
+        else:
+            data, separator, tail = original.partition("\ndef mask86")
+            leaves = list(re.finditer(r"\(nat_lit \d+\)", data))
+            leaf = leaves[5]
+            require(separator and leaf[0] == "(nat_lit 0)", "missing residue-zero leaf target")
+            mutant = data[:leaf.start()] + "(nat_lit 1)" + data[leaf.end():] + separator + tail
+            residual = "is false"
+        digests = {phase: hashlib.sha256(text.encode()).hexdigest()
+                   for phase, text in (("frozen", original), ("mutant", mutant), ("restored", original))}
+        hashes = table(prefix + "sources.tsv", ("phase", "sha256", "file"))
+        require(len(hashes) == 3 and {r["phase"]: r["sha256"] for r in hashes} == digests
+                and all(r["file"] == source for r in hashes), f"wrong mutation source hashes: {case}")
+        diff = "".join(difflib.unified_diff(original.splitlines(keepends=True), mutant.splitlines(keepends=True),
+                                           fromfile=source, tofile=source, n=0))
+        require(read(prefix + "mutation.diff").decode() == diff, f"wrong source diff: {case}")
+        for phase, status in phases.items():
+            row = verdicts[case, phase]
+            command = f"lake build +{source[:-5]}"
+            metrics, log = timed(prefix + phase, status, {command, "<toolchain>/" + command})
+            require((row["source_file"], row["source_sha256"], row["lake_exit"],
+                     row["wall"], row["peak_KiB"]) ==
+                    (source, digests[phase], status, metrics[BRIDGE_METRIC_KEYS["wall"]],
+                     metrics[BRIDGE_METRIC_KEYS["peak_KiB"]]), f"wrong mutation verdict: {case} {phase}")
+            errors = [line for line in log.splitlines() if line.startswith("error:")]
+            if phase == "mutant":
+                require(row["error_line_column"] == location and row["diagnostic"] == diagnostic
+                        and errors == [f"error: {source}:{location}: {diagnostic}", "error: build failed"]
+                        and residual in log, f"wrong mutation diagnostic: {case}")
+            else:
+                require(not errors and not row["error_line_column"]
+                        and row["diagnostic"] == "Build completed successfully"
+                        and re.search(r"^Build completed successfully(?: \(\d+ jobs?\))?\.$", log, re.M),
+                        f"failed restoration: {case}")
+    print("Verified four mutation receipts: two expected failures and two byte restorations.")
+
+def check_fresh():
+    base = "evidence/v11/fresh/"
+    rows = table(base + "metrics.tsv", ("module", "stage", *BRIDGE_METRIC_KEYS))
+    expected = {("entries", "build"), *((module, "fresh") for module in FRESH_MODULES)}
+    require(len(rows) == 4 and {(r["module"], r["stage"]) for r in rows} == expected,
+            "wrong v1.1 fresh metrics roster")
+    for row in rows:
+        module, stage, status = row["module"], row["stage"], row["exit"]
+        if stage == "build":
+            require(status == "0", "v1.1 clean build failed")
+            stem = "build"
+            command = "lake build " + " ".join(f"+{name}:olean" for name in FRESH_MODULES)
+        else:
+            require(status == "0", f"stock fresh replay failed: {module} (exit {status})")
+            stem = module
+            command = f"lake env leanchecker --fresh --verbose {module}"
+        metrics, log = timed(base + stem, "0", {command})
+        require(all(row[k] == metrics[v] for k, v in BRIDGE_METRIC_KEYS.items()),
+                f"fresh timing table differs from GNU time: {stem}")
+        if stage == "build":
+            require(re.search(r"^Build completed successfully(?: \(\d+ jobs?\))?\.$", log, re.M),
+                    "clean build receipt lacks success diagnostic")
+        else:
+            replay = f"replaying {module} with --fresh"
+            require(log.splitlines() in ([replay], [LAKE_MANIFEST_WARNING, replay]),
+                    f"wrong stock fresh replay output: {module}")
+    check_axioms(base + "axioms.log", {"LonelyRunner.eight_unconditional",
+                                      "LonelyRunner.eight_real_speeds",
+                                      "LonelyRunnerConjecture.rosenfeld_eight_runners"})
+    print("Verified v1.1 clean build and three stock fresh replay receipts. All exited zero.")
+
+def main(preflight=False):
+    assets = {} if preflight else verify("publication.sha256")
     timing = verify("release-assets/SHA256SUMS", {name: "release-assets/" + name for name in TIMING_TABLES})
-    require(timing.keys() == TIMING_TABLES and
-            all(assets.get("release-assets/" + name) == digest for name, digest in timing.items()),
+    require(timing.keys() == TIMING_TABLES and (preflight or
+            all(assets.get("release-assets/" + name) == digest for name, digest in timing.items())),
             "timing asset checksums differ from publication pins")
-    require({"release-assets/replay.tsv", "release-assets/twenty-heads.tsv", "MANIFEST.sha256",
-             "sources.sha256", "lakefile.toml", "publication-sources.sha256"} <= assets.keys(),
-            "release-asset checksums lack a required pin")
-    require(assets.get("MANIFEST.sha256") == FROZEN_MANIFEST_SHA, "frozen manifest changed")
+    if not preflight:
+        require({"release-assets/replay.tsv", "release-assets/twenty-heads.tsv", "MANIFEST.sha256",
+                 "sources.sha256", "lakefile.toml", "publication-sources.sha256",
+                 *V11_DOCS, *FROZEN_OVERRIDES.values(),
+                 *(V10_PUBLICATION + f for f in ("CITATION.cff", "publication.sha256",
+                                                   "publication-sources.sha256"))} <= assets.keys(),
+                "release-asset checksums lack a required pin")
+    require(hashlib.sha256(read("MANIFEST.sha256")).hexdigest() == FROZEN_MANIFEST_SHA,
+            "frozen manifest changed")
     frozen = verify("MANIFEST.sha256", FROZEN_OVERRIDES)
     sources = verify("sources.sha256")
     require(len(sources) == 728 and all(path.endswith(".lean") and frozen.get(path) == digest
                                        for path, digest in sources.items()), "wrong frozen Lean source set")
-    extra = verify("publication-sources.sha256")
-    require(extra.keys() == PUBLICATION_MODULES and not sources.keys() & extra.keys()
-            and all(assets.get(name) == digest for name, digest in extra.items()),
-            "invalid publication Lean source set")
-    bridge_evidence(extra, assets)
+    bridge = verify(V10_PUBLICATION + "publication-sources.sha256")
+    require(bridge.keys() == BRIDGE_MODULES, "invalid v1.0 bridge source set")
+    if preflight:
+        extra = bridge
+    else:
+        extra = verify("publication-sources.sha256")
+        require(extra.keys() == PUBLICATION_MODULES and not sources.keys() & extra.keys()
+                and all(assets.get(name) == digest for name, digest in extra.items())
+                and all(extra.get(name) == digest for name, digest in bridge.items()),
+                "invalid publication Lean source set")
+        bridge_evidence(bridge, assets)
     check_axioms("evidence/public/axioms.log",
                  {"LonelyRunner.eight_unconditional", "LonelyRunner.eight_strict_gap_impossible"})
     lake = tomllib.loads(read("lakefile.toml").decode())
@@ -148,11 +279,22 @@ def main():
             and pinned["inputRev"] == toolchain.split(":")[-1], "toolchain/Mathlib pin mismatch")
     targets = set(lake["defaultTargets"])
     roots = {name for lib in lake["lean_lib"] if lib["name"] in targets for name in lib["roots"]}
-    require(roots == {path[:-5].replace("/", ".") for path in sources.keys() | extra.keys()},
+    require(roots == {path[:-5].replace("/", ".") for path in sources.keys() | PUBLICATION_MODULES},
             "default Lake roots differ from the pinned module roster")
     names = release_files()
     present = {name for name in names if name.endswith(".lean")}
-    require(present == sources.keys() | extra.keys(), "unpinned Lean source present")
+    expected_sources = sources.keys() | extra.keys()
+    require(present == expected_sources or (preflight and present == expected_sources | {REAL_SPEEDS_SOURCE}),
+            "unexpected Lean source set")
+    if not preflight:
+        for prefix in V11_EVIDENCE:
+            names_in_scope = {name for name in names if name.startswith(prefix)}
+            require(names_in_scope and names_in_scope == {name for name in assets if name.startswith(prefix)},
+                    f"incomplete v1.1 evidence pins: {prefix}")
+    if not preflight or "evidence/v11/mutations/verdicts.tsv" in names:
+        check_mutations()
+    if not preflight or "evidence/v11/fresh/metrics.tsv" in names:
+        check_fresh()
     strip_comments = runpy.run_path(str(ROOT / "provenance/inventory.py"))["code"]
     for name in sorted(names):
         require(".lake" not in PurePosixPath(name).parts and not name.endswith((".tar.gz", ".zip")),
@@ -182,7 +324,14 @@ def main():
         else:
             require(row["scope"] == "independent" and row["exact_module"] not in expected,
                     "wrong independent grid scope")
-    print(f"Verified {len(sources)} frozen Lean sources, {len(extra)} publication Lean sources, and both replay tables.")
+    if preflight:
+        print(f"Preflight passed for {len(sources)} frozen Lean sources, Lake roots, and release hygiene."
+              " Final publication and v1.1 evidence pins were not checked.")
+    else:
+        print(f"Verified {len(sources)} frozen Lean sources, {len(extra)} publication Lean sources,"
+              " and release evidence pins.")
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--preflight", action="store_true", help="check an incomplete v1.1 working tree")
+    main(preflight=parser.parse_args().preflight)
