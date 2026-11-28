@@ -6,6 +6,8 @@ authors:
   - name: "Hallllllll"
 repository-code: "https://github.com/Hallllllll/lonely-runner-eight-lean4"
 version: "1.1.0"
+doi: "10.5281/zenodo.24628242"
+url: "https://github.com/Hallllllll/lonely-runner-eight-lean4/releases/tag/v1.1.0"
 license: Apache-2.0
 references:
   - type: software
