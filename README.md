@@ -73,3 +73,5 @@ GitHub Actions runs the lightweight source, toolchain and checksum audit. The re
 ## Attribution and licensing
 
 The formalization and its audit used multiple AI models. GPT-6.2 Astra coordinated proof integration and verification, GPT-6.2 Sol worked on certificate data, packaging and adversarial review, and DeepSeek V4.1 Flash 1017 worked on finite searches and certificate generation. The recorded acceptance evidence comes from Lean's kernel and stock `leanchecker`. The proof uses Mathlib and credited upstream formalizations for lower-dimensional results. The project provides component-specific licenses and upstream revision records. [Component notices](NOTICE) · [Upstream records](research07-upstream.tsv) · [Citation metadata](CITATION.cff)
+
+The Zenodo archive for v1.0.0 has DOI [10.5281/zenodo.24621366](https://doi.org/10.5281/zenodo.24621366).
